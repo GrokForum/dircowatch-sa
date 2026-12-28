@@ -1,0 +1,3978 @@
+{
+ "schema": "dircowatch.missions/v1",
+ "as_of": "2026-12-28",
+ "source_id": "dirco-missions",
+ "note": "As listed by DIRCO on the date checked. Entries under International Organisations and Other may repeat a mission also listed under its host country.",
+ "entries": [
+  {
+   "country": "Afghanistan (Transitional Islamic State of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Islamabad, Pakistan."
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad/"
+  },
+  {
+   "country": "Albania (Republic of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Rome, Italy."
+   ],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Honorary Consulate – Tirana",
+     "mission_type": "Honorary consulate",
+     "city": "Tirana",
+     "head_title": "Honorary Consul",
+     "head_name": "Mr Z Hoxha",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad/"
+  },
+  {
+   "country": "Algeria (People's Democratic Republic of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Algiers",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": "HE Mr N N Ntshinga",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad/"
+  },
+  {
+   "country": "Andorra (Principality of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Madrid, Spain."
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad/"
+  },
+  {
+   "country": "Angola (Republic of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Luanda",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": "HE Mr T W T Nxesi",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad/"
+  },
+  {
+   "country": "Antigua and Barbuda",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Kingston, Jamaica."
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad/"
+  },
+  {
+   "country": "Argentine Republic",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Buenos Aires",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": null,
+     "head_status": "vacant",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad/"
+  },
+  {
+   "country": "Armenia (Republic of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Kyiv, Ukraine."
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad/"
+  },
+  {
+   "country": "Australia (Commonwealth of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African High Commission",
+     "mission_type": "High Commission",
+     "city": "Canberra",
+     "head_title": "High Commissioner",
+     "head_name": null,
+     "head_status": "vacant",
+     "note": null
+    },
+    {
+     "mission": "South African Honorary Consulate in Perth, Western Australia",
+     "mission_type": "Honorary consulate",
+     "city": "Perth",
+     "head_title": "Honorary Consul",
+     "head_name": "Mr B. Repard",
+     "head_status": "listed",
+     "note": null
+    },
+    {
+     "mission": "South African Honorary Consulate in Melbourne, Victoria",
+     "mission_type": "Honorary consulate",
+     "city": "Melbourne",
+     "head_title": "Honorary Consul",
+     "head_name": "Mr R. Geminder",
+     "head_status": "listed",
+     "note": null
+    },
+    {
+     "mission": "South African Honorary Consulate in Adelaide, South Australia",
+     "mission_type": "Honorary consulate",
+     "city": "Adelaide",
+     "head_title": "Honorary Consul",
+     "head_name": null,
+     "head_status": "vacant",
+     "note": null
+    },
+    {
+     "mission": "South African Honorary Consulate in Brisbane",
+     "mission_type": "Honorary consulate",
+     "city": "Brisbane",
+     "head_title": "Honorary Consul",
+     "head_name": null,
+     "head_status": "vacant",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad/"
+  },
+  {
+   "country": "Austria (Republic of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "Embassy of South Africa & Permanent Mission to the UN & International Organisations",
+     "mission_type": "Permanent mission",
+     "city": "Vienna",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": "HE Mr R S Molekane",
+     "head_status": "listed",
+     "note": null
+    },
+    {
+     "mission": "South African Honorary Consulate – Graz",
+     "mission_type": "Honorary consulate",
+     "city": "Graz",
+     "head_title": "Honorary Consul",
+     "head_name": "Priv.Doz. Dr H Clar",
+     "head_status": "listed",
+     "note": null
+    },
+    {
+     "mission": "South African Honorary Consulate – Salzburg",
+     "mission_type": "Honorary consulate",
+     "city": "Salzburg",
+     "head_title": "Honorary Consul",
+     "head_name": null,
+     "head_status": "vacant",
+     "note": null
+    },
+    {
+     "mission": "South African Honorary Consulate – Linz",
+     "mission_type": "Honorary consulate",
+     "city": "Linz",
+     "head_title": "Honorary Consul",
+     "head_name": null,
+     "head_status": "vacant",
+     "note": null
+    },
+    {
+     "mission": "South African Honorary Consulate Innsbruck",
+     "mission_type": "Honorary consulate",
+     "city": "Innsbruck",
+     "head_title": "Honorary Consul",
+     "head_name": "KommRat C Grassmayr",
+     "head_status": "listed",
+     "note": null
+    },
+    {
+     "mission": "South African Honorary Consulate St Pölten",
+     "mission_type": "Honorary consulate",
+     "city": "St Pölten",
+     "head_title": "Honorary Consul",
+     "head_name": "Ms L Dyk",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad/"
+  },
+  {
+   "country": "Azerbaijan (Republic of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Ankara, Türkiye."
+   ],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Ankara",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": "HE Ms B D Letsatsi-Duba",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad/"
+  },
+  {
+   "country": "African Union (AU) and United Nations Economic Commission for Africa",
+   "section": "international_organisation",
+   "accredited_from": [
+    "non-resident, accredited from Addis Ababa, Ethiopia"
+   ],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Addis Ababa",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": "HE Ms N N Losi",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad/"
+  },
+  {
+   "country": "Belgium (Kingdom of)",
+   "section": "international_organisation",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Brussels",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": "HE Ms M S M Mabitje-Thompson",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad/"
+  },
+  {
+   "country": "United Nations",
+   "section": "international_organisation",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "SA Permanent Mission",
+     "mission_type": "Permanent mission",
+     "city": "New York",
+     "head_title": "Permanent Representative",
+     "head_name": "HE Mr M Nkosi",
+     "head_status": "listed",
+     "note": null
+    },
+    {
+     "mission": "Embassy of South Africa & Permanent Mission to the UN & International Organisations",
+     "mission_type": "Permanent mission",
+     "city": "Vienna",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": "HE Mr R S Molekane",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad/"
+  },
+  {
+   "country": "Switzerland (Swiss Confederation)",
+   "section": "international_organisation",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Permanent Mission to the UN and other International Organisations",
+     "mission_type": "Permanent mission",
+     "city": "Geneva",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary (Permanent Representative)",
+     "head_name": "HE Mr Z Laher",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad/"
+  },
+  {
+   "country": "Liaison Office of South Africa in Taipei (LOSA)",
+   "section": "other",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "Liaison Office of South Africa in Taipei (LOSA)",
+     "mission_type": "Liaison office",
+     "city": "Taipei",
+     "head_title": "Representative (Head)",
+     "head_name": "Mr Z S Mnisi",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad/"
+  },
+  {
+   "country": "Bahamas (The Commonwealth of the)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Kingston, Jamaica."
+   ],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Consulate – Nassau",
+     "mission_type": "Honorary consulate",
+     "city": "Nassau",
+     "head_title": "Honorary Consul",
+     "head_name": "Mr W Gruner",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-b/"
+  },
+  {
+   "country": "Bahrain (Kingdom of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Riyadh, Saudi Arabia."
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-b/"
+  },
+  {
+   "country": "Bangladesh (People’s Republic of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from New Delhi, India."
+   ],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Honorary Consulate",
+     "mission_type": "Honorary consulate",
+     "city": "Chittagong",
+     "head_title": "Honorary Consul",
+     "head_name": "Mr S A Seth",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-b/"
+  },
+  {
+   "country": "Barbados",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Kingston, Jamaica."
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-b/"
+  },
+  {
+   "country": "Belarus (Republic of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Moscow, Russia."
+   ],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Honorary Consulate Minsk",
+     "mission_type": "Honorary consulate",
+     "city": "Minsk",
+     "head_title": "Honorary Consul",
+     "head_name": null,
+     "head_status": "vacant",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-b/"
+  },
+  {
+   "country": "Belgium (Kingdom of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Brussels",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": "HE Ms M S M Mabitje-Thompson",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-b/"
+  },
+  {
+   "country": "Belize",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Kingston, Jamaica."
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-b/"
+  },
+  {
+   "country": "Benin (Republic of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Cotonou",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": "HE Dr B T Buthelezi",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-b/"
+  },
+  {
+   "country": "Bosnia-Herzegovina",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Athens, Hellenic Republic (Greece)."
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-b/"
+  },
+  {
+   "country": "Botswana (Republic of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African High Commission",
+     "mission_type": "High Commission",
+     "city": "Gaborone",
+     "head_title": "High Commissioner",
+     "head_name": null,
+     "head_status": "vacant",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-b/"
+  },
+  {
+   "country": "Brazil (Federative Republic of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Brasília",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": null,
+     "head_status": "vacant",
+     "note": null
+    },
+    {
+     "mission": "South African Consulate-General",
+     "mission_type": "Consulate",
+     "city": "São Paulo",
+     "head_title": "Consul General",
+     "head_name": "R J S Lebelo (Ms)",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-b/"
+  },
+  {
+   "country": "Brunei Darussalam",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Kuala Lumpur, Malaysia."
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-b/"
+  },
+  {
+   "country": "Bulgaria (Republic of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Athens, Hellenic Republic (Greece)."
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-b/"
+  },
+  {
+   "country": "Burkina Faso",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Ouaga 2000",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": null,
+     "head_status": "vacant",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-b/"
+  },
+  {
+   "country": "Burundi (Republic of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Bujumbura",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": "HE Mr M S Bungane",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-b/"
+  },
+  {
+   "country": "Cambodia (Kingdom of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Bangkok, Thailand"
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-c/"
+  },
+  {
+   "country": "Cameroon (Republic of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African High Commission",
+     "mission_type": "High Commission",
+     "city": "Yaoundé",
+     "head_title": "High Commissioner Extraordinary and Plenipotentiary",
+     "head_name": "HE Mr M Langa",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-c/"
+  },
+  {
+   "country": "Canada",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African High Commission",
+     "mission_type": "High Commission",
+     "city": "Ottawa",
+     "head_title": "High Commissioner Extraordinary and Plenipotentiary",
+     "head_name": "HE Mr R Shaik",
+     "head_status": "listed",
+     "note": null
+    },
+    {
+     "mission": "South African Consulate General",
+     "mission_type": "Consulate",
+     "city": "Toronto",
+     "head_title": "Consul-General",
+     "head_name": "Ms T B Sunduza",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-c/"
+  },
+  {
+   "country": "Cabo Verde (Republic of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Dakar, Senegal"
+   ],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Honorary Consulate",
+     "mission_type": "Honorary consulate",
+     "city": "Praia",
+     "head_title": "Honorary Consul",
+     "head_name": "Mr I A da Cruz",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-c/"
+  },
+  {
+   "country": "Central African Republic",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Bangui",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": "HE Mr W M P Whitehead",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-c/"
+  },
+  {
+   "country": "Chad (Republic of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "N’Djaména",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": "HE Mr M J K Nkosi",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-c/"
+  },
+  {
+   "country": "Chile (Republic of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Santiago",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": "HE Mr G M Monyemangene",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-c/"
+  },
+  {
+   "country": "China (People's Republic of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Beijing",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": "HE Ms D B Letsatsi-Duba",
+     "head_status": "listed",
+     "note": null
+    },
+    {
+     "mission": "South African Tourism",
+     "mission_type": "Other office",
+     "city": "Beijing",
+     "head_title": "Regional Manager (Asia Pacific)",
+     "head_name": null,
+     "head_status": "vacant",
+     "note": null
+    },
+    {
+     "mission": "South African Consulate-General",
+     "mission_type": "Consulate",
+     "city": "Shanghai",
+     "head_title": "Consul-General",
+     "head_name": "Ms P J Tsipa",
+     "head_status": "listed",
+     "note": null
+    },
+    {
+     "mission": "South African Consulate-General in Hong Kong",
+     "mission_type": "Consulate",
+     "city": "Hong Kong",
+     "head_title": "Consul-General",
+     "head_name": "Mr M Mogono",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-c/"
+  },
+  {
+   "country": "Colombia (Republic of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Caracas, Venezuela"
+   ],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Honorary Consulate",
+     "mission_type": "Honorary consulate",
+     "city": "Bogota",
+     "head_title": "Honorary Consul",
+     "head_name": "Mr F E Jacobsen",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-c/"
+  },
+  {
+   "country": "Comoros (Union of the)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Moroni",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": null,
+     "head_status": "vacant",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-c/"
+  },
+  {
+   "country": "Congo (Democratic Republic of the)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Kinshasa",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": "HE Mr K L Chabane",
+     "head_status": "listed",
+     "note": null
+    },
+    {
+     "mission": "South African Consulate General",
+     "mission_type": "Consulate",
+     "city": "Lubumbashi",
+     "head_title": "Consul-General",
+     "head_name": "Mr T M S Kupa",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-c/"
+  },
+  {
+   "country": "Congo (Republic of the)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Brazzaville",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": "HE Mr L M U Kalako",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-c/"
+  },
+  {
+   "country": "Cook Islands",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Wellington, New Zealand."
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-c/"
+  },
+  {
+   "country": "Costa Rica (Republic of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Mexico City, Mexico"
+   ],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Honorary Consulate",
+     "mission_type": "Honorary consulate",
+     "city": "San José",
+     "head_title": "Honorary Consul",
+     "head_name": "Mr R B Gallegos",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-c/"
+  },
+  {
+   "country": "Côte d’Ivoire (Republic of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Abidjan",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": null,
+     "head_status": "vacant",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-c/"
+  },
+  {
+   "country": "Croatia (Republic of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Budapest, Hungary"
+   ],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Honorary Consulate",
+     "mission_type": "Honorary consulate",
+     "city": "Zagreb",
+     "head_title": "Honorary Consul",
+     "head_name": "Mr B Mikša",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-c/"
+  },
+  {
+   "country": "Cuba (Republic of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Havana",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": "HE Ms Y N Phosa",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-c/"
+  },
+  {
+   "country": "Cyprus (Republic of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Athens, Greece"
+   ],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Honorary Consulate",
+     "mission_type": "Honorary consulate",
+     "city": null,
+     "head_title": "Honorary Consul",
+     "head_name": null,
+     "head_status": "vacant",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-c/"
+  },
+  {
+   "country": "Czech Republic",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Prague",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": "HE Ms M D Sejosingoe",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-c/"
+  },
+  {
+   "country": "Denmark (Kingdom of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Copenhagen",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": "HE Ms N M Lallie",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-d/"
+  },
+  {
+   "country": "Djibouti (Republic of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Addis Ababa, Ethiopia"
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-d/"
+  },
+  {
+   "country": "Dominica (Commonwealth of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Kingston, Jamaica"
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-d/"
+  },
+  {
+   "country": "Dominican Republic",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Havana, Cuba"
+   ],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Honorary Consulate",
+     "mission_type": "Honorary consulate",
+     "city": "Santo Domingo",
+     "head_title": "Honorary Consul",
+     "head_name": "Dr N G De Castro",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-d/"
+  },
+  {
+   "country": "East Timor (Republic of Timor Leste)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Jakarta, Indonesia"
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-e/"
+  },
+  {
+   "country": "Egypt (Arab Republic of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Cairo",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": "HE Mr A J Nyambi",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-e/"
+  },
+  {
+   "country": "El Salvador (Republic of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Mexico City, Mexico"
+   ],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Honorary Consul",
+     "mission_type": "Honorary consulate",
+     "city": "Antiguo Cuscatlán",
+     "head_title": "Honorary Consul",
+     "head_name": "Dr J C Bonilla",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-e/"
+  },
+  {
+   "country": "Equatorial Guinea (Republic of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Malabo",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": "HE Ms M N Dwabayo",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-e/"
+  },
+  {
+   "country": "Eritrea (State of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Asmara",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": "HE Mr P M P Modise",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-e/"
+  },
+  {
+   "country": "Estonia (Republic of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Stockholm, Sweden"
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-e/"
+  },
+  {
+   "country": "Eswatini (Kingdom of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African High Commission",
+     "mission_type": "High Commission",
+     "city": "Mbabane",
+     "head_title": "High Commissioner Extraordinary and Plenipotentiary",
+     "head_name": "HE Ms M M Dube",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-e/"
+  },
+  {
+   "country": "Ethiopia (Federal Democratic Republic of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Addis Ababa",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": "HE Ms N N Losi",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-e/"
+  },
+  {
+   "country": "Fiji (Republic of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Wellington, New Zealand."
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-f/"
+  },
+  {
+   "country": "Finland (Republic of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Stockholm, Sweden."
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-f/"
+  },
+  {
+   "country": "France (Republic of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Paris",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": "HE Ms A Dlodlo",
+     "head_status": "listed",
+     "note": null
+    },
+    {
+     "mission": "South African Honorary Consulate in Rennes",
+     "mission_type": "Honorary consulate",
+     "city": "Rennes",
+     "head_title": "Honorary Consul",
+     "head_name": "Mr J-P Tromeur",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-f/"
+  },
+  {
+   "country": "Gabon (Republic of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African High Commission",
+     "mission_type": "High Commission",
+     "city": "Libreville",
+     "head_title": "High Commissioner Extraordinary and Plenipotentiary",
+     "head_name": "H E Ms N P Notutela-Mthabela",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-g/"
+  },
+  {
+   "country": "The Gambia (Republic of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Dakar, Senegal."
+   ],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South Africa Honorary Consulate",
+     "mission_type": "Honorary consulate",
+     "city": "Bakau",
+     "head_title": "Honorary Consul",
+     "head_name": "Mr Modou S B Taal",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-g/"
+  },
+  {
+   "country": "Georgia (Republic of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Kyiv, Ukraine."
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-g/"
+  },
+  {
+   "country": "Germany (Federal Republic of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Berlin",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": null,
+     "head_status": "vacant",
+     "note": null
+    },
+    {
+     "mission": "South African Consulate-General",
+     "mission_type": "Consulate",
+     "city": "Munich",
+     "head_title": "Consul-General",
+     "head_name": "Ms M B Makoko",
+     "head_status": "listed",
+     "note": null
+    },
+    {
+     "mission": "South Africa Honorary Consulate",
+     "mission_type": "Honorary consulate",
+     "city": "Stuttgart",
+     "head_title": "Honorary Consul",
+     "head_name": "Mr J E Scrempp",
+     "head_status": "listed",
+     "note": null
+    },
+    {
+     "mission": "South Africa Honorary Consulate",
+     "mission_type": "Honorary consulate",
+     "city": "Dortmund",
+     "head_title": "Honorary Consul",
+     "head_name": "Mr H-J Hübner",
+     "head_status": "listed",
+     "note": null
+    },
+    {
+     "mission": "South Africa Honorary Consulate",
+     "mission_type": "Honorary consulate",
+     "city": "Hamburg",
+     "head_title": "Honorary Consul",
+     "head_name": "Dr E Von Rantzau",
+     "head_status": "listed",
+     "note": null
+    },
+    {
+     "mission": "South Africa Honorary Consulate",
+     "mission_type": "Honorary consulate",
+     "city": "Frankfurt",
+     "head_title": "Honorary Consul",
+     "head_name": "Dr h.c. M Kohlhaussen",
+     "head_status": "listed",
+     "note": null
+    },
+    {
+     "mission": "South Africa Honorary Consulate",
+     "mission_type": "Honorary consulate",
+     "city": "Bremen",
+     "head_title": "Honorary Consul",
+     "head_name": "Mr V Schütte",
+     "head_status": "listed",
+     "note": null
+    },
+    {
+     "mission": "South Africa Honorary Consulate",
+     "mission_type": "Honorary consulate",
+     "city": "Kiel",
+     "head_title": "Honorary Consul",
+     "head_name": "Mr E H Eymer",
+     "head_status": "listed",
+     "note": null
+    },
+    {
+     "mission": "South Africa Honorary Consulate",
+     "mission_type": "Honorary consulate",
+     "city": "Hannover",
+     "head_title": "Honorary Consul",
+     "head_name": "Mr C E Daun",
+     "head_status": "listed",
+     "note": null
+    },
+    {
+     "mission": "South Africa Honorary Consulate",
+     "mission_type": "Honorary consulate",
+     "city": "Lichtenau",
+     "head_title": "Honorary Consul",
+     "head_name": "Prof. Dr W Scharff",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-g/"
+  },
+  {
+   "country": "Ghana (Republic of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African High Commission",
+     "mission_type": "High Commission",
+     "city": "Accra",
+     "head_title": "High Commissioner",
+     "head_name": "HE Ms L V Shongwe",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-g/"
+  },
+  {
+   "country": "Greece (Hellenic Republic)",
+   "section": "country",
+   "accredited_from": [
+    "Refer to the Hellenic Republic (Greece)."
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-g/"
+  },
+  {
+   "country": "Grenada",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Kingston, Jamaica."
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-g/"
+  },
+  {
+   "country": "Guatemala (Republic of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Mexico City, Mexico."
+   ],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Honorary Consul",
+     "mission_type": "Honorary consulate",
+     "city": "Guatemala Ciudad",
+     "head_title": "Honorary Consul",
+     "head_name": "Prof. Fernando Monterrosso",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-g/"
+  },
+  {
+   "country": "Guinea (Republic of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Conakry",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": null,
+     "head_status": "vacant",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-g/"
+  },
+  {
+   "country": "Guinea-Bissau (Republic of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Bissau",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": "H E Mr M N Mbete",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-g/"
+  },
+  {
+   "country": "Guyana (Republic of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Kingston, Jamaica."
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-g/"
+  },
+  {
+   "country": "Haiti (Republic of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Kingston, Jamaica."
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-h/"
+  },
+  {
+   "country": "Hellenic Republic (Greece)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Athens",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": "HE Dr L G Msengana-Ndlela",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-h/"
+  },
+  {
+   "country": "Honduras (Republic of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Mexico City, Mexico."
+   ],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Honorary Consul",
+     "mission_type": "Honorary consulate",
+     "city": "San Pedro Sula",
+     "head_title": "Honorary Consul",
+     "head_name": "Mr J B Membreño Marchetti",
+     "head_status": "listed",
+     "note": null
+    },
+    {
+     "mission": "South Africa Honorary Consulate",
+     "mission_type": "Honorary consulate",
+     "city": "Tegucigalpa",
+     "head_title": "Honorary Consul",
+     "head_name": "Mr J B Membreño Marchetti",
+     "head_status": "listed",
+     "note": null
+    },
+    {
+     "mission": "South Africa Honorary Consulate",
+     "mission_type": "Honorary consulate",
+     "city": "San Pedro Sula",
+     "head_title": "Honorary Consul",
+     "head_name": "Mr J B Membreño Marchetti",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-h/"
+  },
+  {
+   "country": "Hungary (Republic of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Budapest",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": "HE Mr G M Tsengiwe",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-h/"
+  },
+  {
+   "country": "Iceland (Republic of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Oslo, Norway"
+   ],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Honorary Consulate General – Reykjavik",
+     "mission_type": "Honorary consulate",
+     "city": "Reykjavik",
+     "head_title": "Honorary Consul",
+     "head_name": "Mr A Ú Visage",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-i/"
+  },
+  {
+   "country": "India (Republic of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African High Commission",
+     "mission_type": "High Commission",
+     "city": "New Delhi",
+     "head_title": "High Commissioner Extraordinary and Plenipotentiary",
+     "head_name": "HE Prof. A Sooklal",
+     "head_status": "listed",
+     "note": null
+    },
+    {
+     "mission": "South African Consulate-General",
+     "mission_type": "Consulate",
+     "city": "Mumbai",
+     "head_title": "Consul-General",
+     "head_name": "G E Labane",
+     "head_status": "listed",
+     "note": null
+    },
+    {
+     "mission": "South African Honorary Consulate – Kolkata, Calcutta",
+     "mission_type": "Honorary consulate",
+     "city": "Kolkata",
+     "head_title": "Honorary Consul",
+     "head_name": null,
+     "head_status": "vacant",
+     "note": null
+    },
+    {
+     "mission": "South African Honorary Consulate – Tamil Nadu",
+     "mission_type": "Honorary consulate",
+     "city": "Chennai",
+     "head_title": "Honorary Consul",
+     "head_name": "Mr M M Murugappan",
+     "head_status": "listed",
+     "note": null
+    },
+    {
+     "mission": "South African Honorary Consulate – Union Territory of Chandigarh",
+     "mission_type": "Honorary consulate",
+     "city": "Chandigarh",
+     "head_title": "Honorary Consul",
+     "head_name": "Mr V S Sahney",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-i/"
+  },
+  {
+   "country": "Indonesia (Republic of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Jakarta",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": "HE Mr M K Lekgoro",
+     "head_status": "listed",
+     "note": null
+    },
+    {
+     "mission": "South African Honorary Consulate – Bali",
+     "mission_type": "Honorary consulate",
+     "city": "Bali",
+     "head_title": "Honorary Consul",
+     "head_name": "Mr B Sudibya",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-i/"
+  },
+  {
+   "country": "Iran (Islamic Republic of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Tehran",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": "HE Dr S F Moloi",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-i/"
+  },
+  {
+   "country": "Iraq (Republic of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Amman, Jordan"
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-i/"
+  },
+  {
+   "country": "Ireland",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Dublin",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": "HE Ms N Schreiber",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-i/"
+  },
+  {
+   "country": "Israel (State of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Ramat Gan",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": null,
+     "head_status": "vacant",
+     "note": "Embassy is closed"
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-i/"
+  },
+  {
+   "country": "Italy (Republic of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Rome",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": null,
+     "head_status": "vacant",
+     "note": null
+    },
+    {
+     "mission": "South African Honorary Consulate – Bologna",
+     "mission_type": "Honorary consulate",
+     "city": "Bologna",
+     "head_title": "Honorary Consul",
+     "head_name": "Mr L Belvederi",
+     "head_status": "listed",
+     "note": null
+    },
+    {
+     "mission": "South African Honorary Consulate – Trieste",
+     "mission_type": "Honorary consulate",
+     "city": "Trieste",
+     "head_title": "Honorary Consul",
+     "head_name": "Mr L Ferlat",
+     "head_status": "listed",
+     "note": null
+    },
+    {
+     "mission": "South African Honorary Consulate – Bari",
+     "mission_type": "Honorary consulate",
+     "city": "Bari",
+     "head_title": "Honorary Consul",
+     "head_name": "Mr A Morfini",
+     "head_status": "listed",
+     "note": null
+    },
+    {
+     "mission": "South African Honorary Consulate – Florence",
+     "mission_type": "Honorary consulate",
+     "city": "Florence",
+     "head_title": "Honorary Consul",
+     "head_name": "Eng R Sarra",
+     "head_status": "listed",
+     "note": null
+    },
+    {
+     "mission": "South African Honorary Consulate – Napoli",
+     "mission_type": "Honorary consulate",
+     "city": "Napoli",
+     "head_title": "Honorary Consul",
+     "head_name": "Mr G G d’Aragona",
+     "head_status": "listed",
+     "note": null
+    },
+    {
+     "mission": "South African Honorary Consulate – Venice",
+     "mission_type": "Honorary consulate",
+     "city": "Venice",
+     "head_title": "Honorary Consul",
+     "head_name": "Ms F Bortolotto",
+     "head_status": "listed",
+     "note": null
+    },
+    {
+     "mission": "South African Honorary Consulate – Milan",
+     "mission_type": "Honorary consulate",
+     "city": "Milan",
+     "head_title": "Honorary Consul",
+     "head_name": "Dr A Moretti",
+     "head_status": "listed",
+     "note": null
+    },
+    {
+     "mission": "South African Honorary Consulate – Genoa",
+     "mission_type": "Honorary consulate",
+     "city": "Genoa",
+     "head_title": "Honorary Consul",
+     "head_name": null,
+     "head_status": "vacant",
+     "note": null
+    },
+    {
+     "mission": "South African Honorary Consulate – Palermo",
+     "mission_type": "Honorary consulate",
+     "city": "Palermo",
+     "head_title": "Honorary Consul",
+     "head_name": null,
+     "head_status": "vacant",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-i/"
+  },
+  {
+   "country": "Jamaica",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African High Commission",
+     "mission_type": "High Commission",
+     "city": "Kingston",
+     "head_title": "High Commissioner Extraordinary and Plenipotentiary",
+     "head_name": "Ms L E Yengeni",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-j/"
+  },
+  {
+   "country": "Japan",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Tokyo",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": null,
+     "head_status": "vacant",
+     "note": null
+    },
+    {
+     "mission": "Economic Office",
+     "mission_type": "Other office",
+     "city": "Tokyo",
+     "head_title": "Counsellor (Economic)",
+     "head_name": null,
+     "head_status": "vacant",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-j/"
+  },
+  {
+   "country": "Jordan (Hashemite Kingdom of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Amman",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": "H E Ms T Mokuena",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-j/"
+  },
+  {
+   "country": "Kazakhstan (Republic of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Astana",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": "HE Mr L D Ntombela",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-k/"
+  },
+  {
+   "country": "Kenya (Republic of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African High Commission",
+     "mission_type": "High Commission",
+     "city": "Nairobi",
+     "head_title": "High Commissioner",
+     "head_name": "HE Ms S Z Baloi-Mmola",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-k/"
+  },
+  {
+   "country": "Kiribati (Republic of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Canberra, Australia"
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-k/"
+  },
+  {
+   "country": "Korea (Democratic People’s Republic of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Beijing, China"
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-k/"
+  },
+  {
+   "country": "Korea (Republic of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Seoul",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": null,
+     "head_status": "vacant",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-k/"
+  },
+  {
+   "country": "Kuwait (State of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Kuwait City",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": "HE Mr R M Medhurst",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-k/"
+  },
+  {
+   "country": "Kyrgyz Republic",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Astana, Kazakhstan"
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-k/"
+  },
+  {
+   "country": "Lao People’s Democratic Republic",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Bangkok, Thailand"
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-l/"
+  },
+  {
+   "country": "Latvia (Republic of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from the South African Embassy in Stockholm, Sweden"
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-l/"
+  },
+  {
+   "country": "Lebanon (Republic of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Damascus, Syria"
+   ],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Honorary Consulate",
+     "mission_type": "Honorary consulate",
+     "city": "Beirut",
+     "head_title": "Honorary Consul",
+     "head_name": "Mr W Bizri",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-l/"
+  },
+  {
+   "country": "Lesotho (Kingdom of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African High Commission",
+     "mission_type": "High Commission",
+     "city": "Maseru",
+     "head_title": "High Commissioner Extraordinary and Plenipotentiary",
+     "head_name": "HE Ms C Seoposengwe",
+     "head_status": "listed",
+     "note": null
+    },
+    {
+     "mission": "Immigration and Civic Affairs Section",
+     "mission_type": "Other office",
+     "city": null,
+     "head_title": null,
+     "head_name": null,
+     "head_status": "not_listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-l/"
+  },
+  {
+   "country": "Liberia (Republic of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Monrovia",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": "HE Ms N N Mafu",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-l/"
+  },
+  {
+   "country": "Libya (State of)",
+   "section": "country",
+   "accredited_from": [
+    "Tunis, Tunisia takes care of matters related to Libya."
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-l/"
+  },
+  {
+   "country": "Liechtenstein (Principality of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Bern, Switzerland"
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-l/"
+  },
+  {
+   "country": "Lithuania (Republic of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from SA Embassy in Stockholm, Sweden."
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-l/"
+  },
+  {
+   "country": "Luxembourg (Grand Duchy of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Brussels, Belgium"
+   ],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Honorary Consulate",
+     "mission_type": "Honorary consulate",
+     "city": "Luxembourg",
+     "head_title": "Honorary Consul",
+     "head_name": "Mr C Cravat",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-l/"
+  },
+  {
+   "country": "Madagascar (Republic of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Antananarivo",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": null,
+     "head_status": "vacant",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-m/"
+  },
+  {
+   "country": "Malawi (Republic of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African High Commission",
+     "mission_type": "High Commission",
+     "city": "Lilongwe",
+     "head_title": "High Commissioner",
+     "head_name": "HE Ms Y L Myakayaka-Manzini",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-m/"
+  },
+  {
+   "country": "Malaysia (Federation of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African High Commission",
+     "mission_type": "High Commission",
+     "city": "Kaula Lumpur",
+     "head_title": "High Commissioner Extraordinary and Plenipotentiary",
+     "head_name": "HE Ms V M Dlomo",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-m/"
+  },
+  {
+   "country": "Maldives (Republic of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Colombo, Sri Lanka"
+   ],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Honorary Consulate",
+     "mission_type": "Honorary consulate",
+     "city": "Malé",
+     "head_title": "Honorary Consul",
+     "head_name": "Mr M Ali Manik",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-m/"
+  },
+  {
+   "country": "Mali (Republic of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Bamako",
+     "head_title": "Chargé d’Affaires a.i.",
+     "head_name": "Ms P L M Masisi",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-m/"
+  },
+  {
+   "country": "Malta",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Rome, Italy"
+   ],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Honorary Consul",
+     "mission_type": "Honorary consulate",
+     "city": "Marsa",
+     "head_title": "Honorary Consul",
+     "head_name": "Mr I Mifsud M.A. (Oxon.)",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-m/"
+  },
+  {
+   "country": "Marshall Islands (Republic of the)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Canberra, Australia"
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-m/"
+  },
+  {
+   "country": "Mauritania (Islamic Republic of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Nouakchott",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": "HE Mr P A Sifuba",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-m/"
+  },
+  {
+   "country": "Mauritius (Republic of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African High Commission",
+     "mission_type": "High Commission",
+     "city": "Port Louis",
+     "head_title": "High Commissioner Extraordinary and Plenipotentiary",
+     "head_name": "HE Mr H G April",
+     "head_status": "listed",
+     "note": null
+    },
+    {
+     "mission": "IORA Secretariat",
+     "mission_type": "Other office",
+     "city": "Ebene",
+     "head_title": "IORA Secretariat",
+     "head_name": "G Rees",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-m/"
+  },
+  {
+   "country": "Mexico (United Mexican States)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Mexico DF",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": "HE Ms B R Sisulu",
+     "head_status": "listed",
+     "note": null
+    },
+    {
+     "mission": "South African Honorary Consul in Guadalajara, Jalisco",
+     "mission_type": "Honorary consulate",
+     "city": "Guadalajara",
+     "head_title": "Honorary Consul",
+     "head_name": "Mr J C Gibsone",
+     "head_status": "listed",
+     "note": null
+    },
+    {
+     "mission": "South African Honorary Consul in Cancún, Quintana Roo",
+     "mission_type": "Honorary consulate",
+     "city": "Cancún",
+     "head_title": "Honorary Consul",
+     "head_name": "Mr B S de la Peña Mora",
+     "head_status": "listed",
+     "note": null
+    },
+    {
+     "mission": "South African Honorary Consul in Monterrey",
+     "mission_type": "Honorary consulate",
+     "city": "Monterrey",
+     "head_title": "Honorary Consul",
+     "head_name": "Ms A S Loreto Castellanos",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-m/"
+  },
+  {
+   "country": "Micronesia (Federated States of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Canberra, Australia"
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-m/"
+  },
+  {
+   "country": "Moldova (Republic of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Kyiv, Ukraine"
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-m/"
+  },
+  {
+   "country": "Monaco (Principality of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Paris, France"
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-m/"
+  },
+  {
+   "country": "Mongolia",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Beijing, People’s Republic of China (PRC)"
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-m/"
+  },
+  {
+   "country": "Montenegro (Former Serbia and Montenegro)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Athens, Hellenic Republic (Greece)"
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-m/"
+  },
+  {
+   "country": "Morocco (Kingdom of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Rabat",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": null,
+     "head_status": "vacant",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-m/"
+  },
+  {
+   "country": "Mozambique (Republic of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African High Commission",
+     "mission_type": "High Commission",
+     "city": "Maputo",
+     "head_title": "High Commissioner",
+     "head_name": "HE Dr J T Pitswane",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-m/"
+  },
+  {
+   "country": "Myanmar (The Union of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Bangkok, Thailand"
+   ],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South Africa Honorary Consulate",
+     "mission_type": "Honorary consulate",
+     "city": "Yangon",
+     "head_title": "Honorary Consul",
+     "head_name": "Mr U Myint Htay",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-m/"
+  },
+  {
+   "country": "Namibia (Republic of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African High Commission",
+     "mission_type": "High Commission",
+     "city": "Windhoek",
+     "head_title": "High Commissioner",
+     "head_name": null,
+     "head_status": "vacant",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-n/"
+  },
+  {
+   "country": "Nauru (Republic of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Canberra, Australia"
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-n/"
+  },
+  {
+   "country": "Nepal (Kingdom of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from New Delhi, India"
+   ],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Honorary Consulate",
+     "mission_type": "Honorary consulate",
+     "city": "Lalitpur",
+     "head_title": "Honorary Consul",
+     "head_name": "Mr P K Shrestha",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-n/"
+  },
+  {
+   "country": "Netherlands (The Kingdom of the)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "The Hague",
+     "head_title": "Ambassador and Extraordinary Plenipotentiary",
+     "head_name": "HE Mr V P Madonsela",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-n/"
+  },
+  {
+   "country": "New Zealand",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African High Commission",
+     "mission_type": "High Commission",
+     "city": "Wellington",
+     "head_title": "High Commissioner",
+     "head_name": "H E Mr J Sexwale",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-n/"
+  },
+  {
+   "country": "Nicaragua",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Mexico City, Mexico"
+   ],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South Africa Honorary Consulate",
+     "mission_type": "Honorary consulate",
+     "city": "Managua",
+     "head_title": "Honorary Consul",
+     "head_name": "Dr Otto F Lopez Okrassa",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-n/"
+  },
+  {
+   "country": "Niger (Republic of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Niamey",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": null,
+     "head_status": "vacant",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-n/"
+  },
+  {
+   "country": "Nigeria (Federal Republic of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African High Commission",
+     "mission_type": "High Commission",
+     "city": "Abuja",
+     "head_title": "High Commissioner",
+     "head_name": null,
+     "head_status": "vacant",
+     "note": null
+    },
+    {
+     "mission": "South African Consulate General",
+     "mission_type": "Consulate",
+     "city": "Lagos",
+     "head_title": "Consul-General",
+     "head_name": "Dr B J Moroe",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-n/"
+  },
+  {
+   "country": "Niue",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Canberra, Australia"
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-n/"
+  },
+  {
+   "country": "Norfolk Island",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Canberra, Australia"
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-n/"
+  },
+  {
+   "country": "North Macedonia (Republic of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Athens, Hellenic Republic (Greece)"
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-n/"
+  },
+  {
+   "country": "Norway (Kingdom of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Oslo",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": "HE Ms D C Kotze",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-n/"
+  },
+  {
+   "country": "Oman (Sultanate of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Riyadh, Kingdom of Saudi Arabia"
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-o/"
+  },
+  {
+   "country": "Pakistan (Islamic Republic of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African High Commission",
+     "mission_type": "High Commission",
+     "city": "Islamabad",
+     "head_title": "High Commissioner",
+     "head_name": null,
+     "head_status": "vacant",
+     "note": null
+    },
+    {
+     "mission": "South African Honorary Consulate – Karachi",
+     "mission_type": "Honorary consulate",
+     "city": "Karachi",
+     "head_title": "Honorary Consul",
+     "head_name": "Mr Majid Bashir Ahmed",
+     "head_status": "listed",
+     "note": null
+    },
+    {
+     "mission": "South African Honorary Consulate – Lahore",
+     "mission_type": "Honorary consulate",
+     "city": "Lahore",
+     "head_title": "Honorary Consul",
+     "head_name": "Mr Syed Shahid Ali",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-p/"
+  },
+  {
+   "country": "Palestine (State of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Representative Office",
+     "mission_type": "Representative office",
+     "city": "Ramallah",
+     "head_title": "Representative",
+     "head_name": "HE Mr S E Byneveldt",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-p/"
+  },
+  {
+   "country": "Palau (Republic of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Manila, Philippines"
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-p/"
+  },
+  {
+   "country": "Panama (Republic of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Mexico City, Mexico"
+   ],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South Africa Honorary Consulate",
+     "mission_type": "Honorary consulate",
+     "city": "Panama City",
+     "head_title": "Honorary Consul",
+     "head_name": "Mr Julio Augusto Anzola Mantovani",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-p/"
+  },
+  {
+   "country": "Papua New Guinea",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Canberra, Australia"
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-p/"
+  },
+  {
+   "country": "Paraguay (Republic of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Buenos Aires, Argentine"
+   ],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Honorary Consulate",
+     "mission_type": "Honorary consulate",
+     "city": "Asunción",
+     "head_title": "Honorary Consul",
+     "head_name": "Mr A Auad",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-p/"
+  },
+  {
+   "country": "Philippines (Republic of the)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Makati City",
+     "head_title": "Ambassador and Extraordinary Plenipotentiary",
+     "head_name": "HE Ms B N Radebe-Netshitenzhe",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-p/"
+  },
+  {
+   "country": "Poland (Republic of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Warsaw",
+     "head_title": "Ambassador and Extraordinary Plenipotentiary",
+     "head_name": "HE Ms N J Radebe-Fargo",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-p/"
+  },
+  {
+   "country": "Portugal (Republic of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Lisbon",
+     "head_title": "Ambassador and Extraordinary Plenipotentiary",
+     "head_name": null,
+     "head_status": "vacant",
+     "note": null
+    },
+    {
+     "mission": "South African Honorary Consulate – Madeira",
+     "mission_type": "Honorary consulate",
+     "city": "Ribeira Brava",
+     "head_title": "Honorary Consul",
+     "head_name": "Mr G N dos Santos",
+     "head_status": "listed",
+     "note": null
+    },
+    {
+     "mission": "South African Honorary Consulate – Porto",
+     "mission_type": "Honorary consulate",
+     "city": "Porto",
+     "head_title": "Honorary Consul",
+     "head_name": "Mr D Schneider",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-p/"
+  },
+  {
+   "country": "Qatar (State of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Doha",
+     "head_title": "Ambassador and Extraordinary Plenipotentiary",
+     "head_name": "HE Mr G H Asmal",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-q/"
+  },
+  {
+   "country": "Romania",
+   "section": "country",
+   "accredited_from": [
+    "Political Representation accredited from Berlin, Germany",
+    "Civic and Immigration Representation accredited from Budapest, Hungary"
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-r/"
+  },
+  {
+   "country": "Russian Federation",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Moscow",
+     "head_title": "Ambassador and Extraordinary Plenipotentiary",
+     "head_name": "HE Mr M J Maqetuka",
+     "head_status": "listed",
+     "note": null
+    },
+    {
+     "mission": "Economic Office",
+     "mission_type": "Other office",
+     "city": null,
+     "head_title": null,
+     "head_name": null,
+     "head_status": "not_listed",
+     "note": null
+    },
+    {
+     "mission": "South African Honorary Consulate St Petersburg and Leningrad",
+     "mission_type": "Honorary consulate",
+     "city": "St Petersburg",
+     "head_title": "Honorary Consul",
+     "head_name": "Mr V Borisenko, Ph.D.",
+     "head_status": "listed",
+     "note": null
+    },
+    {
+     "mission": "South African Honorary Consulate Vladivostok",
+     "mission_type": "Honorary consulate",
+     "city": "Vladivostok",
+     "head_title": "Honorary Consul",
+     "head_name": "Mr Y Sivachenko",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-r/"
+  },
+  {
+   "country": "Rwanda (Republic of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African High Commission",
+     "mission_type": "High Commission",
+     "city": "Kigali",
+     "head_title": "High Commissioner Extraordinary and Plenipotentiary",
+     "head_name": "HE Mr T G Hlungwane",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-r/"
+  },
+  {
+   "country": "Saint Kitts and Nevis (Federation of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Kingston, Jamaica"
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-s/"
+  },
+  {
+   "country": "Saint Lucia",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Kingston, Jamaica"
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-s/"
+  },
+  {
+   "country": "Saint Vincent and the Grenadines",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Kingston, Jamaica."
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-s/"
+  },
+  {
+   "country": "Sahrawi Arab Democratic Republic (SADR)",
+   "section": "country",
+   "accredited_from": [
+    "Non-resident Ambassador, accredited from Algiers, Algeria"
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-s/"
+  },
+  {
+   "country": "Samoa (Independent State of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Wellington, New Zealand."
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-s/"
+  },
+  {
+   "country": "San Marino (Republic of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Rome, Italy"
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-s/"
+  },
+  {
+   "country": "Saudi Arabia (Kingdom of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Riyadh",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": "HE Mr M D Magabe",
+     "head_status": "listed",
+     "note": null
+    },
+    {
+     "mission": "South African Consulate-General and Trade Office",
+     "mission_type": "Consulate",
+     "city": "Jeddah",
+     "head_title": "Consul-General",
+     "head_name": null,
+     "head_status": "vacant",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-s/"
+  },
+  {
+   "country": "São Tomé and Príncipe (Democratic Republic of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Libreville, Gabon."
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-s/"
+  },
+  {
+   "country": "Senegal (Republic of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Dakar",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": null,
+     "head_status": "vacant",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-s/"
+  },
+  {
+   "country": "Serbia (Former Serbia & Montenegro)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Athens, Hellenic Republic (Greece)"
+   ],
+   "notes": [
+    "The consular jurisdiction servicing Serbia was moved from the South African Embassy in Sofia, Bulgaria, to the South African Embassy in Athens, Hellenic Republic (Greece), with effect from 1 July 2025. The South African Ambassador in Athens, Hellenic Republic (Greece), HE Dr L G Msengana-Ndlela still remains accredited to Serbia as a non-resident Ambassador."
+   ],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-s/"
+  },
+  {
+   "country": "Seychelles (Republic of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Port Louis, Mauritius"
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-s/"
+  },
+  {
+   "country": "Sierra Leone (Republic of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Accra, Ghana"
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-s/"
+  },
+  {
+   "country": "Singapore (Republic of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African High Commission",
+     "mission_type": "High Commission",
+     "city": "Singapore",
+     "head_title": "High Commissioner Extraordinary and Plenipotentiary",
+     "head_name": "HE Ms M C Lobe",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-s/"
+  },
+  {
+   "country": "Slovak Republic",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Vienna, Austria"
+   ],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Honorary Consulate – Bratislava",
+     "mission_type": "Honorary consulate",
+     "city": "Bratislava",
+     "head_title": "Honorary Consul",
+     "head_name": "Dr M Lopašovský",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-s/"
+  },
+  {
+   "country": "Slovenia (Republic of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Vienna, Austria"
+   ],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Honorary Consulate",
+     "mission_type": "Honorary consulate",
+     "city": null,
+     "head_title": "Honorary Consul",
+     "head_name": null,
+     "head_status": "vacant",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-s/"
+  },
+  {
+   "country": "Solomon Islands",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Canberra, Australia"
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-s/"
+  },
+  {
+   "country": "Somalia (Federal Republic of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Nairobi, Kenya"
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-s/"
+  },
+  {
+   "country": "South Sudan (Republic of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Juba",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": "HE Adv M S Muofhe",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-s/"
+  },
+  {
+   "country": "Spain (Kingdom of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Madrid",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": "HE Ms S D Mthembi-Mahanyele",
+     "head_status": "listed",
+     "note": null
+    },
+    {
+     "mission": "South African Honorary Consulate-General – Bilbao",
+     "mission_type": "Honorary consulate",
+     "city": "Bilbao",
+     "head_title": "Honorary Consulate-General",
+     "head_name": "Mr C Lerchundi",
+     "head_status": "listed",
+     "note": null
+    },
+    {
+     "mission": "South African Honorary Consulate-General – Barcelona",
+     "mission_type": "Honorary consulate",
+     "city": "Barcelona",
+     "head_title": "Honorary Consulate-General",
+     "head_name": "Mr E Quingles",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-s/"
+  },
+  {
+   "country": "Sri Lanka (Democratic Socialist Republic of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African High Commission",
+     "mission_type": "High Commission",
+     "city": "Colombo",
+     "head_title": "High Commissioner Extraordinary and Plenipotentiary",
+     "head_name": "HE Mr S E Schalk",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-s/"
+  },
+  {
+   "country": "Sudan (Republic of the)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Khartoum",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": null,
+     "head_status": "vacant",
+     "note": "Embassy is closed"
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-s/"
+  },
+  {
+   "country": "Suriname (Republic of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Kingston, Jamaica"
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-s/"
+  },
+  {
+   "country": "Sweden (Kingdom of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Stockholm",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": "HE H R H Princess Z N Dlamini",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-s/"
+  },
+  {
+   "country": "Switzerland (Swiss Confederation)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Berne",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": "HE Mr P C S Moloto",
+     "head_status": "listed",
+     "note": null
+    },
+    {
+     "mission": "South African Permanent Mission to the UN and other International Organisations",
+     "mission_type": "Permanent mission",
+     "city": "Geneva",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary (Permanent Representative)",
+     "head_name": "HE Mr Z Laher",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-s/"
+  },
+  {
+   "country": "Syria (Republic of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Damascus",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": "Mr A Y Suliman",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-s/"
+  },
+  {
+   "country": "Tajikistan (United Republic of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Nur-Sultan, Kazakhstan."
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-t/"
+  },
+  {
+   "country": "Tanzania (United Republic of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African High Commission",
+     "mission_type": "High Commission",
+     "city": "Dar es Salaam",
+     "head_title": "High Commissioner Extraordinary and Plenipotentiary",
+     "head_name": "HE Ms N Mayende-Malepe",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-t/"
+  },
+  {
+   "country": "Thailand (Kingdom of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Bangkok",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary and Perm Observer to ESCAP",
+     "head_name": "HE Mr D E Africa",
+     "head_status": "listed",
+     "note": null
+    },
+    {
+     "mission": "South African Honorary Consulate",
+     "mission_type": "Honorary consulate",
+     "city": "Chiangmai",
+     "head_title": "Honorary Consul",
+     "head_name": "Mr S Crueaviwatanakul",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-t/"
+  },
+  {
+   "country": "Timor-Leste (Republic of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Jakarta, Indonesia."
+   ],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Honorary Consulate – Dili",
+     "mission_type": "Honorary consulate",
+     "city": "Dili",
+     "head_title": "Honorary Consul",
+     "head_name": "Mr F G Gancalves Da Costa",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-t/"
+  },
+  {
+   "country": "Togolese Republic (Togo)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Cotonou, Benin."
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-t/"
+  },
+  {
+   "country": "Tonga (Kingdom of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Canberra, Australia."
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-t/"
+  },
+  {
+   "country": "Trinidad and Tobago (Republic of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Kingston, Jamaica."
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-t/"
+  },
+  {
+   "country": "Tunisia (Republic of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Tunis",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": "HE Ms L B Hendricks",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-t/"
+  },
+  {
+   "country": "Türkiye (Republic of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Ankara",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": null,
+     "head_status": "vacant",
+     "note": null
+    },
+    {
+     "mission": "South African Honorary Consulate",
+     "mission_type": "Honorary consulate",
+     "city": "Izmir",
+     "head_title": "Honorary Consul",
+     "head_name": "Mr T Taskin",
+     "head_status": "listed",
+     "note": null
+    },
+    {
+     "mission": "South African Honorary Consulate",
+     "mission_type": "Honorary consulate",
+     "city": "Istanbul",
+     "head_title": "Honorary Consul",
+     "head_name": "Mr R Gur",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-t/"
+  },
+  {
+   "country": "Turkmenistan (Republic of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Nur-Sultan, Kazakhstan."
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-t/"
+  },
+  {
+   "country": "Tuvalu",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Canberra, Australia."
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-t/"
+  },
+  {
+   "country": "Uganda (Republic of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African High Commission",
+     "mission_type": "High Commission",
+     "city": "Kampala",
+     "head_title": "High Commissioner",
+     "head_name": "HE Mr Z S Makhubele",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-u/"
+  },
+  {
+   "country": "Ukraine",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Kyiv",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": "HE Mr S Casoo",
+     "head_status": "listed",
+     "note": "Temporary address"
+    },
+    {
+     "mission": "South African Honorary Consulate – Odessa",
+     "mission_type": "Honorary consulate",
+     "city": "Odessa",
+     "head_title": "Honorary Consul",
+     "head_name": "Ms L M Poplavskaya",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-u/"
+  },
+  {
+   "country": "United Arab Emirates",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Abu Dhabi",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": "HE Mr G Magwanishe",
+     "head_status": "listed",
+     "note": null
+    },
+    {
+     "mission": "South African Consulate General",
+     "mission_type": "Consulate",
+     "city": "Dubai",
+     "head_title": "Consul-General",
+     "head_name": null,
+     "head_status": "vacant",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-u/"
+  },
+  {
+   "country": "United Kingdom of Great Britain & Northern Ireland",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African High Commission",
+     "mission_type": "High Commission",
+     "city": "London",
+     "head_title": "High Commissioner",
+     "head_name": "HE Mr J N Mamabolo",
+     "head_status": "listed",
+     "note": null
+    },
+    {
+     "mission": "Immigration Division",
+     "mission_type": "Other office",
+     "city": "London",
+     "head_title": "Counsellor (Immigration & Civic Services)",
+     "head_name": "R Gabriel",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-u/"
+  },
+  {
+   "country": "United Republic of Tanzania",
+   "section": "country",
+   "accredited_from": [
+    "Refer to Tanzania (United Republic of)"
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-u/"
+  },
+  {
+   "country": "United States of America",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Washington, DC",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": "HE Mr R P Meyer",
+     "head_status": "listed",
+     "note": null
+    },
+    {
+     "mission": "South African Consulate-General",
+     "mission_type": "Consulate",
+     "city": "New York",
+     "head_title": "Consul-General",
+     "head_name": "Mr S A Cardy",
+     "head_status": "listed",
+     "note": null
+    },
+    {
+     "mission": "South African Consulate-General",
+     "mission_type": "Consulate",
+     "city": "Los Angeles",
+     "head_title": "Consul-General",
+     "head_name": null,
+     "head_status": "vacant",
+     "note": null
+    },
+    {
+     "mission": "South African Honorary Consulate",
+     "mission_type": "Honorary consulate",
+     "city": "Wisconsin",
+     "head_title": "Honorary Consul",
+     "head_name": "Mr A J Davis, Sr",
+     "head_status": "listed",
+     "note": null
+    },
+    {
+     "mission": "South African Honorary Consulate",
+     "mission_type": "Honorary consulate",
+     "city": "Minnesota",
+     "head_title": "Honorary Consul",
+     "head_name": "Judge L Lange (ret.)",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-u/"
+  },
+  {
+   "country": "Uruguay (Oriental Republic of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Buenos Aires, Argentine"
+   ],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Honorary Consulate",
+     "mission_type": "Honorary consulate",
+     "city": "Montevideo",
+     "head_title": "Honorary Consul",
+     "head_name": "Mr S Bañales",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-u/"
+  },
+  {
+   "country": "Uzbekistan (Republic of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Ankara, Türkiye."
+   ],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Honorary Consulate",
+     "mission_type": "Honorary consulate",
+     "city": "Tashkent",
+     "head_title": "Honorary Consul",
+     "head_name": null,
+     "head_status": "vacant",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-u/"
+  },
+  {
+   "country": "Vanuatu (Republic of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Wellington, New Zealand."
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-v/"
+  },
+  {
+   "country": "Venezuela (Bolivarian Republic of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Caracas",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": "HE Adv L M Maseko",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-v/"
+  },
+  {
+   "country": "Vietnam (Socialist Republic of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Hanoi",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": "HE Ms V G Tulelo",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-v/"
+  },
+  {
+   "country": "Yemen (Republic of)",
+   "section": "country",
+   "accredited_from": [
+    "Representation accredited from Riyadh, Kingdom of Saudi Arabia"
+   ],
+   "notes": [],
+   "missions": [],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-y/"
+  },
+  {
+   "country": "Zambia (Republic of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African High Commission",
+     "mission_type": "High Commission",
+     "city": "Lusaka",
+     "head_title": "High Commissioner",
+     "head_name": "HE Mr S Cachalia",
+     "head_status": "listed",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-z/"
+  },
+  {
+   "country": "Zimbabwe (Republic of)",
+   "section": "country",
+   "accredited_from": [],
+   "notes": [],
+   "missions": [
+    {
+     "mission": "South African Embassy",
+     "mission_type": "Embassy",
+     "city": "Harare",
+     "head_title": "Ambassador Extraordinary and Plenipotentiary",
+     "head_name": null,
+     "head_status": "vacant",
+     "note": null
+    }
+   ],
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/south-african-representation-abroad-z/"
+  }
+ ]
+}

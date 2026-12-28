@@ -1,0 +1,374 @@
+"""Schema checks for the DIRCO Watch SA data files."""
+import re
+from urllib.parse import urlsplit
+
+from dw_common import LABELS
+
+DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+ALLOWED_HOSTS = {
+    "dirco.gov.za", "www.dirco.gov.za", "treaties.dirco.gov.za", "pmg.org.za",
+    "www.treasury.gov.za", "www.agsa.co.za", "treaties.un.org", "documents.un.org",
+    "digitallibrary.un.org", "www.un.org", "dataverse.harvard.edu", "www.etenders.gov.za",
+}
+SOURCE_STATUSES = {"ok", "unavailable"}
+SOURCE_USES = {"wave1", "wave2", "reference"}
+MISSION_TYPES = {"Embassy", "High Commission", "Consulate", "Honorary consulate", "Permanent mission",
+                 "Representative office", "Liaison office", "Other office"}
+HEAD_STATUSES = {"listed", "vacant", "not_listed"}
+SECTIONS = {"country", "international_organisation", "other"}
+FINDING_CATEGORIES = {"audit", "expenditure", "property", "governance", "staffing"}
+UNITS = {"ZAR", "percent", "count"}
+QUESTION_RE = re.compile(r"^(NW|NO|CW|CO)\d+$")
+
+
+class Checker:
+    def __init__(self, name):
+        self.name = name
+        self.errors = []
+
+    def err(self, where, msg):
+        self.errors.append(f"{self.name}{where}: {msg}")
+
+    def obj(self, v, where, keys):
+        if not isinstance(v, dict):
+            self.err(where, "expected object")
+            return False
+        extra = set(v) - set(keys)
+        missing = set(keys) - set(v)
+        if extra:
+            self.err(where, f"unexpected fields {sorted(extra)}")
+        if missing:
+            self.err(where, f"missing fields {sorted(missing)}")
+            return False
+        return True
+
+    def text(self, v, where, nullable=False):
+        if v is None and nullable:
+            return
+        if not isinstance(v, str) or not v.strip():
+            self.err(where, "expected non-empty text")
+
+    def num(self, v, where):
+        if isinstance(v, bool) or not isinstance(v, (int, float)):
+            self.err(where, "expected number")
+            return False
+        return True
+
+    def date(self, v, where):
+        if not isinstance(v, str) or not DATE_RE.match(v):
+            self.err(where, "expected YYYY-MM-DD")
+
+    def url(self, v, where):
+        if not isinstance(v, str):
+            self.err(where, "expected URL")
+            return
+        parts = urlsplit(v)
+        if parts.scheme != "https" or parts.hostname not in ALLOWED_HOSTS or parts.username or parts.password:
+            self.err(where, "URL is not an https link to a registered source host")
+
+    def label(self, v, where):
+        if v not in LABELS:
+            self.err(where, "unknown fact label")
+
+    def one_of(self, v, where, allowed):
+        if v not in allowed:
+            self.err(where, "value not allowed")
+
+    def items(self, v, where, allow_empty=False):
+        if not isinstance(v, list) or (not v and not allow_empty):
+            self.err(where, "expected a list of items")
+            return []
+        return [(f"{where}[{i}]", x) for i, x in enumerate(v)]
+
+    def head(self, doc, schema, keys):
+        if not self.obj(doc, "", ("schema", "as_of", *keys)):
+            return False
+        if doc["schema"] != schema:
+            self.err(".schema", "wrong schema id")
+        self.date(doc["as_of"], ".as_of")
+        return True
+
+
+def validate_sources(doc):
+    c = Checker("sources.json")
+    if not c.head(doc, "dircowatch.sources/v1", ("sources",)):
+        return c.errors
+    seen = set()
+    keys = ("id", "name", "url", "extra_urls", "format", "cadence", "used_in", "last_checked",
+            "http_status", "status", "unavailable_reason", "notes")
+    for w, s in c.items(doc["sources"], ".sources"):
+        if not c.obj(s, w, keys):
+            continue
+        for k in ("id", "name", "format", "cadence", "notes"):
+            c.text(s[k], f"{w}.{k}")
+        if s["id"] in seen:
+            c.err(w, "duplicate id")
+        seen.add(s["id"])
+        c.url(s["url"], f"{w}.url")
+        for ew, u in c.items(s["extra_urls"], f"{w}.extra_urls", allow_empty=True):
+            c.url(u, ew)
+        c.one_of(s["used_in"], f"{w}.used_in", SOURCE_USES)
+        c.date(s["last_checked"], f"{w}.last_checked")
+        c.num(s["http_status"], f"{w}.http_status")
+        c.one_of(s["status"], f"{w}.status", SOURCE_STATUSES)
+        if s["status"] == "unavailable":
+            c.text(s["unavailable_reason"], f"{w}.unavailable_reason")
+        elif s["unavailable_reason"] is not None:
+            c.err(w, "reachable source has an unavailable reason")
+        elif s["http_status"] != 200:
+            c.err(w, "reachable source without HTTP 200")
+    return c.errors
+
+
+def _quote(c, q, where, nullable=False):
+    if q is None and nullable:
+        return
+    if c.obj(q, where, ("text", "page", "source_url")):
+        c.text(q["text"], f"{where}.text")
+        c.num(q["page"], f"{where}.page")
+        c.url(q["source_url"], f"{where}.source_url")
+
+
+def validate_audits(doc):
+    c = Checker("audits_budget.json")
+    keys = ("period", "coverage_note", "findings", "expenditure", "budget", "performance", "activities")
+    if not c.head(doc, "dircowatch.audits_budget/v1", keys):
+        return c.errors
+    c.text(doc["period"], ".period")
+    c.text(doc["coverage_note"], ".coverage_note")
+    fkeys = ("id", "category", "title", "label", "summary", "source_id", "page", "source_url", "finding_by",
+             "finding_quote", "explanation_by", "explanation_quote", "figures", "figures_page", "note")
+    ids = set()
+    for w, f in c.items(doc["findings"], ".findings"):
+        if not c.obj(f, w, fkeys):
+            continue
+        for k in ("id", "title", "summary", "source_id", "finding_by", "explanation_by"):
+            c.text(f[k], f"{w}.{k}")
+        if f["id"] in ids:
+            c.err(w, "duplicate id")
+        ids.add(f["id"])
+        c.one_of(f["category"], f"{w}.category", FINDING_CATEGORIES)
+        c.label(f["label"], f"{w}.label")
+        c.url(f["source_url"], f"{w}.source_url")
+        c.num(f["page"], f"{w}.page")
+        c.num(f["figures_page"], f"{w}.figures_page")
+        c.text(f["note"], f"{w}.note", nullable=True)
+        _quote(c, f["finding_quote"], f"{w}.finding_quote", nullable=True)
+        _quote(c, f["explanation_quote"], f"{w}.explanation_quote")
+        for fw, g in c.items(f["figures"], f"{w}.figures", allow_empty=True):
+            if c.obj(g, fw, ("name", "value", "unit")):
+                c.text(g["name"], f"{fw}.name")
+                c.num(g["value"], f"{fw}.value")
+                c.one_of(g["unit"], f"{fw}.unit", UNITS)
+    x = doc["expenditure"]
+    xkeys = ("source_id", "page", "source_url", "label", "unit", "final_appropriation", "actual_expenditure",
+             "variance", "summary_quote", "programmes")
+    if c.obj(x, ".expenditure", xkeys):
+        c.url(x["source_url"], ".expenditure.source_url")
+        c.label(x["label"], ".expenditure.label")
+        c.text(x["summary_quote"], ".expenditure.summary_quote")
+        totals = [0, 0, 0]
+        ok = all(c.num(x[k], f".expenditure.{k}") for k in ("final_appropriation", "actual_expenditure", "variance"))
+        for w, p in c.items(x["programmes"], ".expenditure.programmes"):
+            if not c.obj(p, w, ("programme", "final_appropriation", "actual_expenditure", "variance", "explanation")):
+                ok = False
+                continue
+            c.text(p["programme"], f"{w}.programme")
+            c.text(p["explanation"], f"{w}.explanation")
+            if all(c.num(p[k], f"{w}.{k}") for k in ("final_appropriation", "actual_expenditure", "variance")):
+                if p["final_appropriation"] - p["actual_expenditure"] != p["variance"]:
+                    c.err(w, "variance does not reconcile")
+                totals[0] += p["final_appropriation"]
+                totals[1] += p["actual_expenditure"]
+                totals[2] += p["variance"]
+            else:
+                ok = False
+        if ok and totals != [x["final_appropriation"], x["actual_expenditure"], x["variance"]]:
+            c.err(".expenditure", "programme figures do not add up to the totals")
+    b = doc["budget"]
+    years = ("y2026_27", "y2027_28", "y2028_29")
+    if c.obj(b, ".budget", ("source_id", "source_url", "label", "unit", "vote", "total", "programmes")):
+        c.url(b["source_url"], ".budget.source_url")
+        c.label(b["label"], ".budget.label")
+        if c.obj(b["total"], ".budget.total", years):
+            sums = dict.fromkeys(years, 0.0)
+            ok = all(c.num(b["total"][y], f".budget.total.{y}") for y in years)
+            for w, p in c.items(b["programmes"], ".budget.programmes"):
+                if not c.obj(p, w, ("programme", *years)):
+                    ok = False
+                    continue
+                c.text(p["programme"], f"{w}.programme")
+                for y in years:
+                    if c.num(p[y], f"{w}.{y}"):
+                        sums[y] += p[y]
+                    else:
+                        ok = False
+            # Printed figures are rounded to one decimal place.
+            if ok and any(abs(sums[y] - b["total"][y]) > 0.25 for y in years):
+                c.err(".budget", "programme allocations do not add up to the total")
+    p = doc["performance"]
+    pkeys = ("source_id", "label", "targets_total", "targets_achieved", "achievement_percent",
+             "overall_source_url", "overall_note", "targets", "consular_cases")
+    if c.obj(p, ".performance", pkeys):
+        c.label(p["label"], ".performance.label")
+        c.url(p["overall_source_url"], ".performance.overall_source_url")
+        c.text(p["overall_note"], ".performance.overall_note")
+        rows = c.items(p["targets"], ".performance.targets")
+        achieved = 0
+        for w, t in rows:
+            if not c.obj(t, w, ("programme", "indicator", "target", "actual", "status", "reason", "page", "source_url")):
+                continue
+            for k in ("indicator", "target", "actual"):
+                c.text(t[k], f"{w}.{k}")
+            c.one_of(t["status"], f"{w}.status", {"achieved", "not_achieved"})
+            c.url(t["source_url"], f"{w}.source_url")
+            if t["status"] == "achieved":
+                achieved += 1
+                c.text(t["reason"], f"{w}.reason", nullable=True)
+            else:
+                c.text(t["reason"], f"{w}.reason")
+        if len(rows) != p["targets_total"] or achieved != p["targets_achieved"]:
+            c.err(".performance", "target rows do not match the stated totals")
+        elif rows and round(100 * achieved / len(rows)) != p["achievement_percent"]:
+            c.err(".performance", "achievement percentage does not match")
+        cc = p["consular_cases"]
+        if c.obj(cc, ".performance.consular_cases", ("page", "source_url", "total", "breakdown")):
+            c.url(cc["source_url"], ".performance.consular_cases.source_url")
+            total = 0
+            for w, r in c.items(cc["breakdown"], ".performance.consular_cases.breakdown"):
+                if c.obj(r, w, ("type", "count")) and c.num(r["count"], f"{w}.count"):
+                    c.text(r["type"], f"{w}.type")
+                    total += r["count"]
+            if total != cc["total"]:
+                c.err(".performance.consular_cases", "breakdown does not add up to the total")
+    for w, a in c.items(doc["activities"], ".activities"):
+        if c.obj(a, w, ("id", "title", "summary", "label", "quote", "page", "source_url")):
+            for k in ("id", "title", "summary"):
+                c.text(a[k], f"{w}.{k}")
+            c.label(a["label"], f"{w}.label")
+            c.url(a["source_url"], f"{w}.source_url")
+            _quote(c, a["quote"], f"{w}.quote", nullable=True)
+    return c.errors
+
+
+def _period(c, block, where):
+    c.date(block["period_start"], f"{where}.period_start")
+    c.date(block["period_end"], f"{where}.period_end")
+    return str(block["period_start"]), str(block["period_end"])
+
+
+def validate_oversight(doc):
+    c = Checker("oversight.json")
+    if not c.head(doc, "dircowatch.oversight/v1", ("committee", "questions")):
+        return c.errors
+    urls = set()
+
+    def common(item, w, start, end):
+        c.date(item["date"], f"{w}.date")
+        if isinstance(item["date"], str) and not start <= item["date"] <= end:
+            c.err(w, "date outside the covered period")
+        c.label(item["label"], f"{w}.label")
+        c.url(item["source_url"], f"{w}.source_url")
+        if item["source_url"] in urls:
+            c.err(w, "duplicate source URL")
+        urls.add(item["source_url"])
+
+    com = doc["committee"]
+    if c.obj(com, ".committee", ("name", "source_id", "source_url", "period_start", "period_end", "meetings")):
+        c.text(com["name"], ".committee.name")
+        c.url(com["source_url"], ".committee.source_url")
+        start, end = _period(c, com, ".committee")
+        for w, m in c.items(com["meetings"], ".committee.meetings"):
+            if c.obj(m, w, ("date", "title", "label", "source_url")):
+                c.text(m["title"], f"{w}.title")
+                common(m, w, start, end)
+    qs = doc["questions"]
+    if c.obj(qs, ".questions", ("source_id", "source_url", "period_start", "period_end", "items")):
+        c.url(qs["source_url"], ".questions.source_url")
+        start, end = _period(c, qs, ".questions")
+        codes = set()
+        qkeys = ("code", "date", "type", "questioner", "addressed_to", "topic", "reply_summary", "label",
+                 "source_url", "document_url")
+        for w, q in c.items(qs["items"], ".questions.items"):
+            if not c.obj(q, w, qkeys):
+                continue
+            for k in ("code", "type", "questioner", "addressed_to", "topic", "reply_summary"):
+                c.text(q[k], f"{w}.{k}")
+            if not isinstance(q["code"], str) or not QUESTION_RE.match(q["code"]):
+                c.err(w, "bad question code")
+            if q["code"] in codes:
+                c.err(w, "duplicate question code")
+            codes.add(q["code"])
+            c.url(q["document_url"], f"{w}.document_url")
+            common(q, w, start, end)
+    return c.errors
+
+
+def validate_leadership(doc):
+    c = Checker("leadership.json")
+    if not c.head(doc, "dircowatch.leadership/v1", ("source_id", "people")):
+        return c.errors
+    for w, p in c.items(doc["people"], ".people"):
+        if c.obj(p, w, ("name", "role", "profile_url", "label", "source_url")):
+            c.text(p["name"], f"{w}.name")
+            c.text(p["role"], f"{w}.role")
+            c.url(p["profile_url"], f"{w}.profile_url")
+            c.url(p["source_url"], f"{w}.source_url")
+            c.label(p["label"], f"{w}.label")
+    return c.errors
+
+
+def validate_missions(doc):
+    c = Checker("missions.json")
+    if not c.head(doc, "dircowatch.missions/v1", ("source_id", "note", "entries")):
+        return c.errors
+    c.text(doc["note"], ".note")
+    mkeys = ("mission", "mission_type", "city", "head_title", "head_name", "head_status", "note")
+    for w, e in c.items(doc["entries"], ".entries"):
+        if not c.obj(e, w, ("country", "section", "accredited_from", "notes", "missions", "label", "source_url")):
+            continue
+        c.text(e["country"], f"{w}.country")
+        c.one_of(e["section"], f"{w}.section", SECTIONS)
+        c.label(e["label"], f"{w}.label")
+        c.url(e["source_url"], f"{w}.source_url")
+        for k in ("accredited_from", "notes"):
+            for iw, s in c.items(e[k], f"{w}.{k}", allow_empty=True):
+                c.text(s, iw)
+        missions = c.items(e["missions"], f"{w}.missions", allow_empty=True)
+        if not missions and not e["accredited_from"]:
+            c.err(w, "entry has neither a mission nor an accreditation")
+        for mw, m in missions:
+            if not c.obj(m, mw, mkeys):
+                continue
+            c.text(m["mission"], f"{mw}.mission")
+            c.one_of(m["mission_type"], f"{mw}.mission_type", MISSION_TYPES)
+            c.one_of(m["head_status"], f"{mw}.head_status", HEAD_STATUSES)
+            c.text(m["city"], f"{mw}.city", nullable=True)
+            c.text(m["note"], f"{mw}.note", nullable=True)
+            c.text(m["head_title"], f"{mw}.head_title", nullable=m["head_status"] == "not_listed")
+            if m["head_status"] == "listed":
+                c.text(m["head_name"], f"{mw}.head_name")
+            elif m["head_name"] is not None:
+                c.err(mw, "head name given for an unfilled post")
+    return c.errors
+
+
+VALIDATORS = {
+    "sources.json": validate_sources,
+    "audits_budget.json": validate_audits,
+    "oversight.json": validate_oversight,
+    "leadership.json": validate_leadership,
+    "missions.json": validate_missions,
+}
+
+
+def source_ids_used(doc):
+    if isinstance(doc, dict):
+        for k, v in doc.items():
+            if k == "source_id":
+                yield v
+            else:
+                yield from source_ids_used(v)
+    elif isinstance(doc, list):
+        for v in doc:
+            yield from source_ids_used(v)

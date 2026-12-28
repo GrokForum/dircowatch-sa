@@ -14,7 +14,26 @@ DIRCO Watch SA covers the department as an institution: leadership, missions abr
 
 ## Status
 
-This repository is at the scoping stage. The draft site at dircowatch.grokforum.site is a placeholder and is not indexed.
+Wave 1 adds the source register, the 2025/26 audit, budget and performance baseline, parliamentary oversight, and the leadership and missions directory. The generated site is a DRAFT and is not indexed.
+
+## Layout
+
+- `data/`: source register and datasets
+- `pipeline/`: parsers, schemas, data gate, site builder and site gate
+- `tests/`: pytest suite
+- `changes/`: change records
+
+## Build and check
+
+```
+python -m pip install -r requirements.txt
+python pipeline/popia_gate.py data
+python pipeline/build_site.py build/site
+python pipeline/site_gate.py build/site
+python -m pytest -q
+```
+
+To refresh the missions directory, download the pages with `python pipeline/parse_missions.py --fetch raw/missions` and parse them with `python pipeline/parse_missions.py raw/missions data/missions.json --as-of YYYY-MM-DD`.
 
 ## Change control
 

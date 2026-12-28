@@ -1,0 +1,35 @@
+{
+ "schema": "dircowatch.leadership/v1",
+ "as_of": "2026-12-28",
+ "source_id": "dirco-leadership",
+ "people": [
+  {
+   "name": "Mr Ronald Lamola",
+   "role": "Minister",
+   "profile_url": "https://dirco.gov.za/min-ronald-lamola/",
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/ministry/"
+  },
+  {
+   "name": "Mr Alvin Botes",
+   "role": "Deputy Minister",
+   "profile_url": "https://www.dirco.gov.za/mr-alvin-botes/",
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/ministry/"
+  },
+  {
+   "name": "Ms Thandi Moraka",
+   "role": "Deputy Minister",
+   "profile_url": "https://dirco.gov.za/deputy-minister-thandi-moraka/",
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/ministry/"
+  },
+  {
+   "name": "Mr Zane Dangor",
+   "role": "Director-General",
+   "profile_url": "https://www.dirco.gov.za/mr-zane-dangor-2",
+   "label": "Proven",
+   "source_url": "https://dirco.gov.za/ministry/"
+  }
+ ]
+}
