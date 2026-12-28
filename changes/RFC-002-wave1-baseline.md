@@ -2,7 +2,7 @@
 
 - **Date:** 28 Dec 2026
 - **Environment:** DEV (branch `rfc/002-wave1-baseline`, draft PR)
-- **Status:** PENDING REVIEW
+- **Status:** SUCCEEDED (merged and published; see Close-out)
 - **Pre-change commit:** `bbc9ca414d35bec9fa14e79cd77a3c37daf3f1b5`
 - **Owner GO:** GO DW-ALL (t1429u, 28 Dec 2026), covering DW-4 (Wave 1 scope and zero-bias mandate). Merging and publishing need a separate GO.
 
@@ -39,7 +39,7 @@ For each covered category and period, every item in the source is included. Find
 
 ## What stays
 
-`LICENSE`, `COMMERCIAL.md`, `.gitignore` and `changes/RFC-001-scoping.md` are unchanged. Nothing is merged or published. The site repository keeps its placeholder.
+`LICENSE`, `COMMERCIAL.md`, `.gitignore` and `changes/RFC-001-scoping.md` are unchanged. At the time of writing, nothing was merged or published and the site repository kept its placeholder. See Close-out for what followed.
 
 ## Success
 
@@ -59,3 +59,14 @@ Revert the merge commit. Git history is the rollback.
 ## Seen, not touched
 
 - No geography-key pin is added, because this dataset has no South African province or municipality keys.
+
+## Close-out
+
+- Pull request #1 (`rfc/002-wave1-baseline`), bound head `a524253051abc77a5b97264d649722c9bc9f697b`.
+- Reviewer A: PASS_WITH_CONCERNS, 0 must-fix.
+- Independent second reviewer: PASS_WITH_CONCERNS, 0 must-fix.
+- Owner merge and publish GO: GO DW-PR1, 28 Dec 2026.
+- Squash-merged to `main` as `89b737d5c738ab4b5988d68b0e12df9217c7f773`.
+- Initial site publish: `GrokForum/dircowatch-site` `a016a142c9b72ddf646db1e8f488cc9a95f95c93` (the site repository no longer keeps its placeholder).
+- HTTPS on `dircowatch.grokforum.site` live and enforced at `GrokForum/dircowatch-site` `6824ec37`, with a Let's Encrypt certificate through 2027-03-28.
+- Pre-directory tidy-up items are handled in `changes/RFC-003-pre-directory-tidy-up.md`.

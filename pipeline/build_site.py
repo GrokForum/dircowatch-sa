@@ -124,7 +124,7 @@ def page(path: str, title: str, body: str) -> str:
 <footer><p>Fact labels: Proven, Established, Alleged, Disputed, Not established (<a href="/method/">Method</a>). <a href="/privacy/">Privacy notice</a>.</p>
 <p>Privacy contact: <a href="mailto:{PRIVACY_EMAIL}">{PRIVACY_EMAIL}</a>.</p>
 <p>Sister sites: {siblings}</p>
-<p>E&amp;OE. Findings are subject to the source data. Report errors to <a href="mailto:{PRIVACY_EMAIL}">{PRIVACY_EMAIL}</a>; confirmed errors will be corrected.</p></footer>
+<p>E&amp;OE. Findings are subject to the source data. Report errors to <a href="mailto:{PRIVACY_EMAIL}">{PRIVACY_EMAIL}</a>; confirmed errors will be retracted.</p></footer>
 </body>
 </html>
 """
@@ -305,6 +305,12 @@ def privacy_page() -> str:
 <p>Corrections, privacy questions and removal requests go to <a href="mailto:{PRIVACY_EMAIL}">{PRIVACY_EMAIL}</a>.</p>"""
 
 
+def not_found_page() -> str:
+    """Custom 404 page: same head, DRAFT banner, navigation and footer as every other page."""
+    body = '<h1>Page not found</h1>\n<p>The page you asked for does not exist on this site. <a href="/">Back to the home page</a>.</p>'
+    return page("/404.html", "Page not found", body)
+
+
 def sitemap(as_of: str) -> str:
     urls = "".join(f"  <url>\n    <loc>{SITE_URL}{p}</loc>\n    <lastmod>{as_of}</lastmod>\n  </url>\n" for p, _ in PAGES)
     return f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>\n'
@@ -327,6 +333,7 @@ def manifest(data_dir: Path, as_of: str) -> dict:
         "name": SITE_NAME,
         "status": "DRAFT",
         "data_as_of": as_of,
+        "cadence_days": None,
         "indexable": False,
         "methodology_url": f"{SITE_URL}/method/",
         "privacy_url": f"{SITE_URL}/privacy/",
@@ -369,6 +376,7 @@ def build(out: Path = DEFAULT_OUT, data_dir: Path = DATA_DIR) -> Path:
         "sitemap.xml": sitemap(as_of),
         "llms.txt": llms(),
         "manifest.json": json.dumps(manifest(data_dir, as_of), indent=2) + "\n",
+        "404.html": not_found_page(),
     })
     if out.exists():
         if not (out / "robots.txt").is_file() and any(out.iterdir()):
@@ -383,7 +391,7 @@ def build(out: Path = DEFAULT_OUT, data_dir: Path = DATA_DIR) -> Path:
 
 def main(argv) -> int:
     out = build(Path(argv[1]) if len(argv) > 1 else DEFAULT_OUT)
-    print(f"built {len(PAGES)} pages in {out.name}")
+    print(f"built {len(PAGES)} pages and 404.html in {out.name}")
     return 0
 
 
