@@ -5,6 +5,9 @@ Usage: python pipeline/site_gate.py [site_dir]   (default: build/site)
 Fails closed (exit 1) if a required file is missing; a page lacks an effective
 noindex, nofollow robots meta in <head> or a visible DRAFT banner; robots.txt
 does not disallow all crawling; the privacy rules are not word for word;
+a page lacks the standard footer notice or uses the old "corrected" wording;
+the custom 404 page does not link back to the home page; manifest.json lacks
+cadence_days or gives it as anything but null or a positive whole number;
 changes/ or STATUS.md is in the site; JSON or XML is invalid; an internal link
 is broken or an external link is unsafe; or any text holds personal contact
 details, company-disclosure wording, a local path or an internal name.
@@ -37,7 +40,11 @@ from dw_common import (
 DEFAULT_SITE = ROOT / "build" / "site"
 PAGES = ("/", "/audits/", "/oversight/", "/leadership/", "/missions/", "/sources/", "/method/", "/privacy/")
 HTML_PAGES = tuple(p.lstrip("/") + "index.html" for p in PAGES)
-REQUIRED_FILES = HTML_PAGES + ("robots.txt", "sitemap.xml", "llms.txt", "manifest.json", "assets/site.css")
+NOT_FOUND_PAGE = "404.html"
+REQUIRED_FILES = HTML_PAGES + (NOT_FOUND_PAGE, "robots.txt", "sitemap.xml", "llms.txt", "manifest.json", "assets/site.css")
+# Standard footer notice (owner rule t70u, shared site kit RFC-WD-006).
+FOOTER_NOTICE = "confirmed errors will be retracted."
+OLD_FOOTER_WORDING = "confirmed errors will be corrected"
 TEXT_SUFFIXES = {".html", ".css", ".txt", ".json", ".xml"}
 SCRIPT_TAG_RE = re.compile(r"<\s*/?\s*script\b", re.I)
 HANDLER_RE = re.compile(r"<[^>]*\son[a-z]+\s*=", re.I)
@@ -183,6 +190,10 @@ def check_html(rel: str, text: str) -> tuple:
             failures.append(f"{rel}: an indexable robots meta is present")
     if not any(t.upper().startswith("DRAFT") for t in p.draft_texts):
         failures.append(f"{rel}: visible DRAFT banner missing")
+    if FOOTER_NOTICE not in " ".join(" ".join(p.text_parts).split()):
+        failures.append(f"{rel}: standard footer notice '{FOOTER_NOTICE}' missing")
+    if OLD_FOOTER_WORDING in " ".join(text.split()).lower():
+        failures.append(f"{rel}: footer uses the old wording '{OLD_FOOTER_WORDING}'")
     if re.search(r"http-equiv\s*=\s*[\"']?refresh", text, re.I):
         failures.append(f"{rel}: meta refresh present")
     # The site is static and script-free: any <script> tag fails closed.
@@ -259,6 +270,12 @@ def check_groundwork(site: Path) -> list:
             failures.append("manifest.json: must be a non-indexable DRAFT")
         if doc.get("pages") != list(PAGES) or not doc.get("datasets"):
             failures.append("manifest.json: pages or datasets missing")
+        cadence = doc.get("cadence_days", "missing")
+        if cadence != "missing" and cadence is not None and not (
+                isinstance(cadence, int) and not isinstance(cadence, bool) and cadence > 0):
+            failures.append("manifest.json: cadence_days must be null or a positive whole number of days")
+        if cadence == "missing":
+            failures.append("manifest.json: cadence_days missing")
     except (OSError, ValueError, AttributeError):
         failures.append("manifest.json: missing or invalid JSON")
     try:
@@ -289,6 +306,9 @@ def check_site(site: Path = DEFAULT_SITE, changes_dir: Path = CHANGES_DIR) -> li
     except (OSError, ValueError) as exc:
         return failures + [f"banned-terms list unusable: {exc} (fails closed)"]
     failures.extend(check_robots_txt(site))
+    nf = site / NOT_FOUND_PAGE
+    if nf.is_file() and '<a href="/">Back to the home page</a>' not in nf.read_text(encoding="utf-8", errors="replace"):
+        failures.append(f"{NOT_FOUND_PAGE}: no link back to the home page")
     failures.extend(check_groundwork(site))
     for path in files:
         rel = path.relative_to(site).as_posix()
