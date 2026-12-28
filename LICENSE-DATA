@@ -30,6 +30,7 @@ still stay under the source's terms:
 - `STATUS.md`
 - `changes/`
 - `data/sources.json` (editorial notes, status descriptions and arrangement only)
+- `data/audits_budget.json`, `data/oversight.json`, `data/leadership.json`, `data/missions.json` (editorial summaries and arrangement only)
 
 ## Official and third-party material (not under this licence)
 

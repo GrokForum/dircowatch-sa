@@ -1,0 +1,859 @@
+{
+ "schema": "dircowatch.audits_budget/v1",
+ "as_of": "2026-12-28",
+ "period": "2025/26",
+ "coverage_note": "The published 2025/26 Annual Report PDF ends at page 275. Part F, which its contents list as the Auditor-General's report and the annual financial statements, is not in that file. Audit findings here come from the Audit Committee report in Part C.",
+ "findings": [
+  {
+   "id": "audit-opinion-2025-26",
+   "category": "audit",
+   "title": "2025/26 audit opinion",
+   "label": "Proven",
+   "summary": "The Auditor-General issued a qualified opinion on the 2025/26 annual financial statements, relating to movable tangible capital assets understated by R119.5 million.",
+   "source_id": "dirco-ar-2025-26",
+   "page": 223,
+   "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=223",
+   "finding_by": "Audit Committee report",
+   "finding_quote": {
+    "text": "The Auditor-General of South Africa (AGSA) issued a qualified opinion on the Department’s 2025/26 annual financial statements, with the qualification relating to movable tangible capital assets. AGSA reported that the Department did not record all movable tangible capital assets, resulting in an understatement of R119.5 million, and was unable to obtain sufficient appropriate audit evidence regarding the completeness, accuracy and reliability of the asset register.",
+    "page": 223,
+    "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=223"
+   },
+   "explanation_by": "DIRCO",
+   "explanation_quote": {
+    "text": "The department remains committed to improving audit outcomes through the development, implementation, and continuous monitoring of a comprehensive Audit Action Plan aimed at addressing identified audit findings, strengthening internal controls, and enhancing overall governance and compliance processes.",
+    "page": 35,
+    "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=35"
+   },
+   "figures": [
+    {
+     "name": "Understatement of movable tangible capital assets",
+     "value": 119500000,
+     "unit": "ZAR"
+    }
+   ],
+   "figures_page": 223,
+   "note": null
+  },
+  {
+   "id": "audit-opinion-2024-25",
+   "category": "audit",
+   "title": "2024/25 audit qualification",
+   "label": "Proven",
+   "summary": "The department was qualified on capital assets in 2024/25.",
+   "source_id": "dirco-ar-2025-26",
+   "page": 217,
+   "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=217",
+   "finding_by": "DIRCO prior modifications table",
+   "finding_quote": {
+    "text": "The department was qualified on capital assets.",
+    "page": 217,
+    "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=217"
+   },
+   "explanation_by": "DIRCO",
+   "explanation_quote": {
+    "text": "Asset verifications at missions and head office have commenced. It is anticipated that by 28 February 2027, all issues would have been resolved.",
+    "page": 217,
+    "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=217"
+   },
+   "figures": [],
+   "figures_page": 217,
+   "note": null
+  },
+  {
+   "id": "unauthorised-expenditure",
+   "category": "expenditure",
+   "title": "Unauthorised expenditure",
+   "label": "Proven",
+   "summary": "R159.595 million of unauthorised expenditure was confirmed in 2025/26. The closing balance was R1,413.407 million.",
+   "source_id": "dirco-ar-2025-26",
+   "page": 266,
+   "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=266",
+   "finding_by": "DIRCO PFMA compliance report",
+   "finding_quote": {
+    "text": "Unauthorised expenditure of R160 million for the 2025/26 financial year is in the process of determination.",
+    "page": 266,
+    "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=266"
+   },
+   "explanation_by": "DIRCO",
+   "explanation_quote": {
+    "text": "Unauthorised expenditure in the 2025/26 financial year is due to unavoidable expenditure relating to the implementation of the GWAN security solution, foreign exchange fluctuations, G20 expenditure, and activities associated with South Africa’s SADC Chairship, as well as high-level engagements.",
+    "page": 266,
+    "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=266"
+   },
+   "figures": [
+    {
+     "name": "Opening balance",
+     "value": 1253812000,
+     "unit": "ZAR"
+    },
+    {
+     "name": "Confirmed in 2025/26",
+     "value": 159595000,
+     "unit": "ZAR"
+    },
+    {
+     "name": "Closing balance",
+     "value": 1413407000,
+     "unit": "ZAR"
+    },
+    {
+     "name": "Under investigation",
+     "value": 159595000,
+     "unit": "ZAR"
+    }
+   ],
+   "figures_page": 266,
+   "note": "The reconciling notes record the R159.595 million as relating to the prior year and identified in the current year."
+  },
+  {
+   "id": "irregular-expenditure",
+   "category": "expenditure",
+   "title": "Irregular expenditure",
+   "label": "Proven",
+   "summary": "The irregular expenditure closing balance was R2,193.139 million, after R11.150 million was confirmed in 2025/26.",
+   "source_id": "dirco-ar-2025-26",
+   "page": 261,
+   "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=261",
+   "finding_by": "Accounting Officer's report",
+   "finding_quote": {
+    "text": "The department started the financial year with irregular expenditure of over R2 billion.",
+    "page": 18,
+    "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=18"
+   },
+   "explanation_by": "DIRCO",
+   "explanation_quote": {
+    "text": "Efforts have continuously been made by the department to investigation reported irregular expenditures and the request for condonement from the relevant treasury.",
+    "page": 18,
+    "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=18"
+   },
+   "figures": [
+    {
+     "name": "Opening balance",
+     "value": 2159241000,
+     "unit": "ZAR"
+    },
+    {
+     "name": "Adjustment to opening balance",
+     "value": 22748000,
+     "unit": "ZAR"
+    },
+    {
+     "name": "Opening balance as restated",
+     "value": 2181989000,
+     "unit": "ZAR"
+    },
+    {
+     "name": "Confirmed in 2025/26",
+     "value": 11150000,
+     "unit": "ZAR"
+    },
+    {
+     "name": "Closing balance",
+     "value": 2193139000,
+     "unit": "ZAR"
+    }
+   ],
+   "figures_page": 261,
+   "note": "Disciplinary steps taken as a result of irregular expenditure are recorded as \"None\" (page 263)."
+  },
+  {
+   "id": "fruitless-expenditure",
+   "category": "expenditure",
+   "title": "Fruitless and wasteful expenditure",
+   "label": "Proven",
+   "summary": "R1.469 million of fruitless and wasteful expenditure was confirmed in 2025/26. The closing balance was R37.910 million.",
+   "source_id": "dirco-ar-2025-26",
+   "page": 264,
+   "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=264",
+   "finding_by": "DIRCO PFMA compliance report",
+   "finding_quote": null,
+   "explanation_by": "DIRCO",
+   "explanation_quote": {
+    "text": "Fruitless and Wasteful Expenditure relating mostly to penalty charges for breach of contract and cancellation of travel cancellations.",
+    "page": 264,
+    "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=264"
+   },
+   "figures": [
+    {
+     "name": "Opening balance as restated",
+     "value": 36441000,
+     "unit": "ZAR"
+    },
+    {
+     "name": "Confirmed in 2025/26",
+     "value": 1469000,
+     "unit": "ZAR"
+    },
+    {
+     "name": "Closing balance",
+     "value": 37910000,
+     "unit": "ZAR"
+    }
+   ],
+   "figures_page": 264,
+   "note": null
+  },
+  {
+   "id": "property-material-irregularity",
+   "category": "property",
+   "title": "Material irregularity on immovable properties",
+   "label": "Proven",
+   "summary": "The Auditor-General identified a material irregularity on immovable properties that were not adequately maintained.",
+   "source_id": "dirco-ar-2025-26",
+   "page": 224,
+   "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=224",
+   "finding_by": "Audit Committee report",
+   "finding_quote": {
+    "text": "A material irregularity was also identified in respect of immovable properties not being adequately maintained. AGSA reported that a number of the Department’s properties, including official residences, staff residences and chancery buildings, had not been adequately maintained, resulting in significant deterioration and rendering some properties unsuitable for occupation or no longer habitable.",
+    "page": 224,
+    "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=224"
+   },
+   "explanation_by": "DIRCO",
+   "explanation_quote": {
+    "text": "The property portfolio has a huge maintenance backlog due to a lack of proper planned maintenance.",
+    "page": 210,
+    "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=210"
+   },
+   "figures": [
+    {
+     "name": "Missions with state-owned properties whose condition assessments are complete",
+     "value": 80,
+     "unit": "percent"
+    }
+   ],
+   "figures_page": 211,
+   "note": "Condition assessments have been completed for 80% of missions with state-owned properties (page 211). The Audit Committee notes that the Auditor-General concluded that appropriate actions were being taken by management to address the material irregularity (page 224)."
+  },
+  {
+   "id": "consequence-management",
+   "category": "governance",
+   "title": "Audit Committee on consequence management",
+   "label": "Proven",
+   "summary": "The Audit Committee reported a lack of consequence management against officials responsible for misconduct.",
+   "source_id": "dirco-ar-2025-26",
+   "page": 223,
+   "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=223",
+   "finding_by": "Audit Committee report",
+   "finding_quote": {
+    "text": "Finally, there was a lack of consequence management against officials responsible for misconduct.",
+    "page": 223,
+    "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=223"
+   },
+   "explanation_by": "DIRCO human resources report (related text on disciplinary matters)",
+   "explanation_quote": {
+    "text": "Disciplinary hearings had to be postponed numerous times due to clashes on dates of availability of the panel members, parties involved and change of representation. There was an increase in finalisation of all cases during the year under review.",
+    "page": 230,
+    "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=230"
+   },
+   "figures": [],
+   "figures_page": 223,
+   "note": null
+  },
+  {
+   "id": "vacancy-rate",
+   "category": "staffing",
+   "title": "Vacancy rate",
+   "label": "Proven",
+   "summary": "The vacancy rate was 26.3%, up from 24.6% in the previous financial year.",
+   "source_id": "dirco-ar-2025-26",
+   "page": 35,
+   "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=35",
+   "finding_by": "DIRCO Annual Report",
+   "finding_quote": {
+    "text": "During the reporting period the department had a vacancy rate of 26.3%, which is above the national average vacancy rate of 10%. The vacancy rate increased from the previous financial year (24.6%).",
+    "page": 35,
+    "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=35"
+   },
+   "explanation_by": "DIRCO",
+   "explanation_quote": {
+    "text": "Due to the shortfall on the Compensation of Employees (COE) budget, only identified critical vacancies were targeted for filling by the department. An additional list of identified critical vacancies has been categorised in phases to be advertised in a staggered manner, subject to availability of funds.",
+    "page": 35,
+    "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=35"
+   },
+   "figures": [
+    {
+     "name": "Vacancy rate 2025/26",
+     "value": 26.3,
+     "unit": "percent"
+    },
+    {
+     "name": "Vacancy rate 2024/25",
+     "value": 24.6,
+     "unit": "percent"
+    },
+    {
+     "name": "Posts on approved establishment, 31 March 2026",
+     "value": 2369,
+     "unit": "count"
+    },
+    {
+     "name": "Posts filled, 31 March 2026",
+     "value": 1745,
+     "unit": "count"
+    }
+   ],
+   "figures_page": 233,
+   "note": null
+  }
+ ],
+ "expenditure": {
+  "source_id": "dirco-ar-2025-26",
+  "page": 16,
+  "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=16",
+  "label": "Proven",
+  "unit": "ZAR",
+  "final_appropriation": 7309129000,
+  "actual_expenditure": 7412854000,
+  "variance": -103725000,
+  "summary_quote": "The department’s expenditure amounts to R 7.413 billion compared to the adjusted budget of R 7.309 billion, representing 101.4% of the budget.",
+  "programmes": [
+   {
+    "programme": "Administration",
+    "final_appropriation": 1868439000,
+    "actual_expenditure": 1962142000,
+    "variance": -93703000,
+    "explanation": "Higher spending is mainly attributable to unavoidable expenditure relating to the implementation of the Global Wide Area Network (GWAN) security solution, which includes hardware, software licenses, and network monitoring tools required to mitigate cybersecurity risks."
+   },
+   {
+    "programme": "International Relations",
+    "final_appropriation": 3395018000,
+    "actual_expenditure": 3391334000,
+    "variance": 3684000,
+    "explanation": "Expenditure is in line with the budget."
+   },
+   {
+    "programme": "International Cooperation",
+    "final_appropriation": 599696000,
+    "actual_expenditure": 601327000,
+    "variance": -1631000,
+    "explanation": "Higher spending is mainly attributable to Forex loss."
+   },
+   {
+    "programme": "Public Diplomacy and Protocol Services",
+    "final_appropriation": 624079000,
+    "actual_expenditure": 688340000,
+    "variance": -64261000,
+    "explanation": "Higher spending is mainly attributable to G20 expenditure, activities associated with South Africa’s SADC Chairship as well as high-level engagements."
+   },
+   {
+    "programme": "International Transfers",
+    "final_appropriation": 821897000,
+    "actual_expenditure": 769711000,
+    "variance": 52186000,
+    "explanation": "Lower spending is mainly attributable to the reduction in African Union membership fees, as South Africa has fully paid its endowment towards the African Union Peace Fund, as well as reduction on UN membership contribution."
+   }
+  ]
+ },
+ "budget": {
+  "source_id": "treasury-vote6-2026",
+  "source_url": "https://www.treasury.gov.za/documents/national%20budget/2026/ene/Vote%2006%20International%20Relations%20and%20Cooperation.pdf",
+  "label": "Proven",
+  "unit": "ZAR million",
+  "vote": 6,
+  "total": {
+   "y2026_27": 7227.1,
+   "y2027_28": 7475.6,
+   "y2028_29": 7707.9
+  },
+  "programmes": [
+   {
+    "programme": "Administration",
+    "y2026_27": 1831.7,
+    "y2027_28": 1849.8,
+    "y2028_29": 1888.9
+   },
+   {
+    "programme": "International Relations",
+    "y2026_27": 3570.9,
+    "y2027_28": 3688.5,
+    "y2028_29": 3803.4
+   },
+   {
+    "programme": "International Cooperation",
+    "y2026_27": 608.8,
+    "y2027_28": 633.2,
+    "y2028_29": 674.5
+   },
+   {
+    "programme": "Public Diplomacy and Protocol Services",
+    "y2026_27": 331,
+    "y2027_28": 342.4,
+    "y2028_29": 349.5
+   },
+   {
+    "programme": "International Transfers",
+    "y2026_27": 884.8,
+    "y2027_28": 961.7,
+    "y2028_29": 991.6
+   }
+  ]
+ },
+ "performance": {
+  "source_id": "dirco-ar-2025-26",
+  "label": "Proven",
+  "targets_total": 34,
+  "targets_achieved": 32,
+  "achievement_percent": 94,
+  "overall_source_url": "https://pmg.org.za/committee-question/41701/",
+  "overall_note": "The overall count of 32 of 34 targets (94%) is as stated in the Minister's reply to NW4747. Each target below is checked against the Annual Report page linked.",
+  "targets": [
+   {
+    "programme": 1,
+    "indicator": "Business processes automated",
+    "target": "2",
+    "actual": "2",
+    "status": "achieved",
+    "reason": null,
+    "page": 43,
+    "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=43"
+   },
+   {
+    "programme": 1,
+    "indicator": "Progress reports on the implementation of the Digital Strategy",
+    "target": "4",
+    "actual": "4",
+    "status": "achieved",
+    "reason": null,
+    "page": 44,
+    "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=44"
+   },
+   {
+    "programme": 1,
+    "indicator": "Audit Action Plan implemented",
+    "target": "100%",
+    "actual": "80%",
+    "status": "not_achieved",
+    "reason": "The remaining 20% of unresolved findings was not achieved due to dependency on external factors",
+    "page": 45,
+    "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=45"
+   },
+   {
+    "programme": 1,
+    "indicator": "Youth employed through development programmes",
+    "target": "90",
+    "actual": "99",
+    "status": "achieved",
+    "reason": null,
+    "page": 45,
+    "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=45"
+   },
+   {
+    "programme": 1,
+    "indicator": "Programmes conducted in line with the Workplace Skills Plan",
+    "target": "20",
+    "actual": "26",
+    "status": "achieved",
+    "reason": null,
+    "page": 45,
+    "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=45"
+   },
+   {
+    "programme": 1,
+    "indicator": "Reports on maintaining the ISO-certified quality management system",
+    "target": "1",
+    "actual": "1",
+    "status": "achieved",
+    "reason": null,
+    "page": 46,
+    "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=46"
+   },
+   {
+    "programme": 1,
+    "indicator": "Progress reports on the delivery of AU/UN languages",
+    "target": "2",
+    "actual": "2",
+    "status": "achieved",
+    "reason": null,
+    "page": 47,
+    "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=47"
+   },
+   {
+    "programme": 1,
+    "indicator": "Progress reports on collaboration with partners to enrich academy training programmes",
+    "target": "2",
+    "actual": "2",
+    "status": "achieved",
+    "reason": null,
+    "page": 48,
+    "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=48"
+   },
+   {
+    "programme": 1,
+    "indicator": "Initiatives to advance gender equality and women’s empowerment",
+    "target": "4",
+    "actual": "6",
+    "status": "achieved",
+    "reason": null,
+    "page": 49,
+    "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=49"
+   },
+   {
+    "programme": 1,
+    "indicator": "Initiatives to advance youth development and empowerment",
+    "target": "2",
+    "actual": "2",
+    "status": "achieved",
+    "reason": null,
+    "page": 50,
+    "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=50"
+   },
+   {
+    "programme": 1,
+    "indicator": "Initiatives to mainstream the rights of persons with disabilities",
+    "target": "2",
+    "actual": "3",
+    "status": "achieved",
+    "reason": null,
+    "page": 51,
+    "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=51"
+   },
+   {
+    "programme": 1,
+    "indicator": "Legal advice and services rendered",
+    "target": "100%",
+    "actual": "100% (400)",
+    "status": "achieved",
+    "reason": null,
+    "page": 51,
+    "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=51"
+   },
+   {
+    "programme": 2,
+    "indicator": "Structured bilateral mechanisms and high-level engagements",
+    "target": "60",
+    "actual": "69",
+    "status": "achieved",
+    "reason": null,
+    "page": 53,
+    "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=53"
+   },
+   {
+    "programme": 2,
+    "indicator": "Economic Diplomacy activities and initiatives",
+    "target": "60",
+    "actual": "118",
+    "status": "achieved",
+    "reason": null,
+    "page": 59,
+    "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=59"
+   },
+   {
+    "programme": 2,
+    "indicator": "Tourism-promotion events",
+    "target": "60",
+    "actual": "68",
+    "status": "achieved",
+    "reason": null,
+    "page": 66,
+    "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=66"
+   },
+   {
+    "programme": 2,
+    "indicator": "Engagements to facilitate financing opportunities for South African DFIs",
+    "target": "20",
+    "actual": "21",
+    "status": "achieved",
+    "reason": null,
+    "page": 71,
+    "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=71"
+   },
+   {
+    "programme": 2,
+    "indicator": "Reports on human development partnership engagements",
+    "target": "2",
+    "actual": "2",
+    "status": "achieved",
+    "reason": null,
+    "page": 73,
+    "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=73"
+   },
+   {
+    "programme": 2,
+    "indicator": "SADC statutory, sectoral and senior officials’ meetings",
+    "target": "10",
+    "actual": "12",
+    "status": "achieved",
+    "reason": null,
+    "page": 87,
+    "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=87"
+   },
+   {
+    "programme": 2,
+    "indicator": "SACU statutory meetings",
+    "target": "6",
+    "actual": "4",
+    "status": "not_achieved",
+    "reason": "Meetings were postponed by stakeholders",
+    "page": 99,
+    "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=99"
+   },
+   {
+    "programme": 3,
+    "indicator": "Summits and high-level meetings of the UN system and international organisations (UNGA, G20, BRICS)",
+    "target": "3",
+    "actual": "3",
+    "status": "achieved",
+    "reason": null,
+    "page": 106,
+    "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=106"
+   },
+   {
+    "programme": 3,
+    "indicator": "Reports on outcomes of multilateral and multistate organisations",
+    "target": "12",
+    "actual": "12",
+    "status": "achieved",
+    "reason": null,
+    "page": 109,
+    "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=109"
+   },
+   {
+    "programme": 3,
+    "indicator": "Reports on the plan of action for hosting the 2025 G20 Summit",
+    "target": "4",
+    "actual": "4",
+    "status": "achieved",
+    "reason": null,
+    "page": 163,
+    "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=163"
+   },
+   {
+    "programme": 3,
+    "indicator": "Reports on South Africa’s international reporting obligations",
+    "target": "2",
+    "actual": "2",
+    "status": "achieved",
+    "reason": null,
+    "page": 163,
+    "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=163"
+   },
+   {
+    "programme": 3,
+    "indicator": "Assessment reports on AU structures, processes and Agenda 2063",
+    "target": "2",
+    "actual": "2",
+    "status": "achieved",
+    "reason": null,
+    "page": 164,
+    "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=164"
+   },
+   {
+    "programme": 3,
+    "indicator": "Reports on commitments and efforts towards peace and stability on the continent",
+    "target": "2",
+    "actual": "2",
+    "status": "achieved",
+    "reason": null,
+    "page": 170,
+    "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=170"
+   },
+   {
+    "programme": 3,
+    "indicator": "Reports on outcomes of South-South engagements",
+    "target": "4",
+    "actual": "4",
+    "status": "achieved",
+    "reason": null,
+    "page": 174,
+    "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=174"
+   },
+   {
+    "programme": 3,
+    "indicator": "Reports on outcomes of North-South engagements",
+    "target": "2",
+    "actual": "2",
+    "status": "achieved",
+    "reason": null,
+    "page": 188,
+    "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=188"
+   },
+   {
+    "programme": 4,
+    "indicator": "Key messages distributed to missions",
+    "target": "80",
+    "actual": "91",
+    "status": "achieved",
+    "reason": null,
+    "page": 204,
+    "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=204"
+   },
+   {
+    "programme": 4,
+    "indicator": "Public participation programmes",
+    "target": "12",
+    "actual": "15",
+    "status": "achieved",
+    "reason": null,
+    "page": 204,
+    "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=204"
+   },
+   {
+    "programme": 4,
+    "indicator": "Opinion pieces published",
+    "target": "12",
+    "actual": "13",
+    "status": "achieved",
+    "reason": null,
+    "page": 204,
+    "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=204"
+   },
+   {
+    "programme": 4,
+    "indicator": "Protocol services rendered to incoming and outgoing visits",
+    "target": "100%",
+    "actual": "100% (47)",
+    "status": "achieved",
+    "reason": null,
+    "page": 205,
+    "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=205"
+   },
+   {
+    "programme": 4,
+    "indicator": "Consular cases responded to",
+    "target": "100%",
+    "actual": "100% (1 349)",
+    "status": "achieved",
+    "reason": null,
+    "page": 205,
+    "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=205"
+   },
+   {
+    "programme": 4,
+    "indicator": "Documents legalised",
+    "target": "100%",
+    "actual": "100% (41 777)",
+    "status": "achieved",
+    "reason": null,
+    "page": 205,
+    "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=205"
+   },
+   {
+    "programme": 5,
+    "indicator": "Membership contributions to identified international organisations paid",
+    "target": "100%",
+    "actual": "100% (R769.7 million)",
+    "status": "achieved",
+    "reason": null,
+    "page": 206,
+    "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=206"
+   }
+  ],
+  "consular_cases": {
+   "page": 205,
+   "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=205",
+   "total": 1349,
+   "breakdown": [
+    {
+     "type": "Citizens in distress",
+     "count": 705
+    },
+    {
+     "type": "Whereabouts",
+     "count": 24
+    },
+    {
+     "type": "Mortal remains",
+     "count": 259
+    },
+    {
+     "type": "Adoptions",
+     "count": 1
+    },
+    {
+     "type": "Abductions",
+     "count": 2
+    },
+    {
+     "type": "Detainees/prisoners",
+     "count": 101
+    },
+    {
+     "type": "Services of civil process",
+     "count": 224
+    },
+    {
+     "type": "Extraditions",
+     "count": 33
+    }
+   ]
+  }
+ },
+ "activities": [
+  {
+   "id": "g20",
+   "title": "G20 Leaders’ Summit",
+   "summary": "South Africa hosted the G20 Leaders’ Summit in Johannesburg in November 2025.",
+   "label": "Proven",
+   "quote": {
+    "text": "A historic milestone in these efforts was South Africa’s hosting of the G20 Leaders’ Summit in Johannesburg in November 2025.",
+    "page": 10,
+    "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=10"
+   },
+   "page": 10,
+   "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=10"
+  },
+  {
+   "id": "lesotho-bnc",
+   "title": "South Africa-Lesotho Bi-National Commission",
+   "summary": "DIRCO reports that the commission yielded six agreements across economic, social development and defence sectors.",
+   "label": "Proven",
+   "quote": null,
+   "page": 37,
+   "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=37"
+  },
+  {
+   "id": "china-bnc",
+   "title": "9th South Africa-China Bi-National Commission",
+   "summary": "The 9th South Africa-China Bi-National Commission was hosted in Cape Town.",
+   "label": "Proven",
+   "quote": null,
+   "page": 37,
+   "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=37"
+  },
+  {
+   "id": "brics",
+   "title": "XVII BRICS Summit",
+   "summary": "Leaders adopted the Rio de Janeiro Declaration at the XVII BRICS Summit.",
+   "label": "Proven",
+   "quote": {
+    "text": "During the XVII BRICS Summit, leaders adopted the consensus-based Rio de Janeiro Declaration.",
+    "page": 13,
+    "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=13"
+   },
+   "page": 13,
+   "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=13"
+  },
+  {
+   "id": "consular",
+   "title": "Consular services",
+   "summary": "All 1 349 consular cases reported during 2025/26 were attended to.",
+   "label": "Proven",
+   "quote": {
+    "text": "All 1 349 consular cases reported during the period were attended to, reflecting a 100% response rate.",
+    "page": 203,
+    "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=203"
+   },
+   "page": 203,
+   "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=203"
+  },
+  {
+   "id": "protocol",
+   "title": "Protocol services",
+   "summary": "Protocol services supported 47 State, Official and Working Visits: 11 incoming and 36 outgoing.",
+   "label": "Proven",
+   "quote": null,
+   "page": 205,
+   "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=205"
+  },
+  {
+   "id": "suppliers",
+   "title": "Supplier payments",
+   "summary": "All 7 653 valid invoices received were paid within 30 days or the agreed period.",
+   "label": "Proven",
+   "quote": null,
+   "page": 268,
+   "source_url": "https://dirco.gov.za/wp-content/uploads/2026/12/6EDDES-14.12.2026-DEPARTMENTAL-DIRCO-ANNUAL-REPORT-2025-2026.pdf#page=268"
+  }
+ ]
+}

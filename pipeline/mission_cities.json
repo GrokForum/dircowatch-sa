@@ -1,0 +1,453 @@
+{
+ "Albania (Republic of)": [
+  "Tirana"
+ ],
+ "Algeria (People's Democratic Republic of)": [
+  "Algiers"
+ ],
+ "Angola (Republic of)": [
+  "Luanda"
+ ],
+ "Argentine Republic": [
+  "Buenos Aires"
+ ],
+ "Australia (Commonwealth of)": [
+  "Canberra",
+  "Perth",
+  "Melbourne",
+  "Adelaide",
+  "Brisbane"
+ ],
+ "Austria (Republic of)": [
+  "Vienna",
+  "Graz",
+  "Salzburg",
+  "Linz",
+  "Innsbruck",
+  "St Pölten"
+ ],
+ "Azerbaijan (Republic of)": [
+  "Ankara"
+ ],
+ "African Union (AU) and United Nations Economic Commission for Africa": [
+  "Addis Ababa"
+ ],
+ "Belgium (Kingdom of)": [
+  "Brussels"
+ ],
+ "United Nations": [
+  "New York",
+  "Vienna"
+ ],
+ "Switzerland (Swiss Confederation)": [
+  "Geneva",
+  "Berne"
+ ],
+ "Liaison Office of South Africa in Taipei (LOSA)": [
+  "Taipei"
+ ],
+ "Bahamas (The Commonwealth of the)": [
+  "Nassau"
+ ],
+ "Bangladesh (People’s Republic of)": [
+  "Chittagong"
+ ],
+ "Belarus (Republic of)": [
+  "Minsk"
+ ],
+ "Benin (Republic of)": [
+  "Cotonou"
+ ],
+ "Botswana (Republic of)": [
+  "Gaborone"
+ ],
+ "Brazil (Federative Republic of)": [
+  "Brasília",
+  "São Paulo"
+ ],
+ "Burkina Faso": [
+  "Ouaga 2000"
+ ],
+ "Burundi (Republic of)": [
+  "Bujumbura"
+ ],
+ "Cameroon (Republic of)": [
+  "Yaoundé"
+ ],
+ "Canada": [
+  "Ottawa",
+  "Toronto"
+ ],
+ "Cabo Verde (Republic of)": [
+  "Praia"
+ ],
+ "Central African Republic": [
+  "Bangui"
+ ],
+ "Chad (Republic of)": [
+  "N’Djaména"
+ ],
+ "Chile (Republic of)": [
+  "Santiago"
+ ],
+ "China (People's Republic of)": [
+  "Beijing",
+  "Shanghai",
+  "Hong Kong"
+ ],
+ "Colombia (Republic of)": [
+  "Bogota"
+ ],
+ "Comoros (Union of the)": [
+  "Moroni"
+ ],
+ "Congo (Democratic Republic of the)": [
+  "Kinshasa",
+  "Lubumbashi"
+ ],
+ "Congo (Republic of the)": [
+  "Brazzaville"
+ ],
+ "Costa Rica (Republic of)": [
+  "San José"
+ ],
+ "Côte d’Ivoire (Republic of)": [
+  "Abidjan"
+ ],
+ "Croatia (Republic of)": [
+  "Zagreb"
+ ],
+ "Cuba (Republic of)": [
+  "Havana"
+ ],
+ "Czech Republic": [
+  "Prague"
+ ],
+ "Denmark (Kingdom of)": [
+  "Copenhagen"
+ ],
+ "Dominican Republic": [
+  "Santo Domingo"
+ ],
+ "Egypt (Arab Republic of)": [
+  "Cairo"
+ ],
+ "El Salvador (Republic of)": [
+  "Antiguo Cuscatlán"
+ ],
+ "Equatorial Guinea (Republic of)": [
+  "Malabo"
+ ],
+ "Eritrea (State of)": [
+  "Asmara"
+ ],
+ "Eswatini (Kingdom of)": [
+  "Mbabane"
+ ],
+ "Ethiopia (Federal Democratic Republic of)": [
+  "Addis Ababa"
+ ],
+ "France (Republic of)": [
+  "Paris",
+  "Rennes"
+ ],
+ "Gabon (Republic of)": [
+  "Libreville"
+ ],
+ "The Gambia (Republic of)": [
+  "Bakau"
+ ],
+ "Germany (Federal Republic of)": [
+  "Berlin",
+  "Munich",
+  "Stuttgart",
+  "Dortmund",
+  "Hamburg",
+  "Frankfurt",
+  "Bremen",
+  "Kiel",
+  "Hannover",
+  "Lichtenau"
+ ],
+ "Ghana (Republic of)": [
+  "Accra"
+ ],
+ "Guatemala (Republic of)": [
+  "Guatemala Ciudad"
+ ],
+ "Guinea (Republic of)": [
+  "Conakry"
+ ],
+ "Guinea-Bissau (Republic of)": [
+  "Bissau"
+ ],
+ "Hellenic Republic (Greece)": [
+  "Athens"
+ ],
+ "Honduras (Republic of)": [
+  "San Pedro Sula",
+  "Tegucigalpa"
+ ],
+ "Hungary (Republic of)": [
+  "Budapest"
+ ],
+ "Iceland (Republic of)": [
+  "Reykjavik"
+ ],
+ "India (Republic of)": [
+  "New Delhi",
+  "Mumbai",
+  "Kolkata",
+  "Chennai",
+  "Chandigarh"
+ ],
+ "Indonesia (Republic of)": [
+  "Jakarta",
+  "Bali"
+ ],
+ "Iran (Islamic Republic of)": [
+  "Tehran"
+ ],
+ "Ireland": [
+  "Dublin"
+ ],
+ "Israel (State of)": [
+  "Ramat Gan"
+ ],
+ "Italy (Republic of)": [
+  "Rome",
+  "Bologna",
+  "Trieste",
+  "Bari",
+  "Florence",
+  "Napoli",
+  "Venice",
+  "Milan",
+  "Genoa",
+  "Palermo"
+ ],
+ "Jamaica": [
+  "Kingston"
+ ],
+ "Japan": [
+  "Tokyo"
+ ],
+ "Jordan (Hashemite Kingdom of)": [
+  "Amman"
+ ],
+ "Kenya (Republic of)": [
+  "Nairobi"
+ ],
+ "Korea (Republic of)": [
+  "Seoul"
+ ],
+ "Kuwait (State of)": [
+  "Kuwait City"
+ ],
+ "Lebanon (Republic of)": [
+  "Beirut"
+ ],
+ "Lesotho (Kingdom of)": [
+  "Maseru"
+ ],
+ "Liberia (Republic of)": [
+  "Monrovia"
+ ],
+ "Luxembourg (Grand Duchy of)": [
+  "Luxembourg"
+ ],
+ "Madagascar (Republic of)": [
+  "Antananarivo"
+ ],
+ "Malawi (Republic of)": [
+  "Lilongwe"
+ ],
+ "Malaysia (Federation of)": [
+  "Kaula Lumpur"
+ ],
+ "Maldives (Republic of)": [
+  "Malé"
+ ],
+ "Mali (Republic of)": [
+  "Bamako"
+ ],
+ "Malta": [
+  "Marsa"
+ ],
+ "Mauritania (Islamic Republic of)": [
+  "Nouakchott"
+ ],
+ "Mauritius (Republic of)": [
+  "Port Louis",
+  "Ebene"
+ ],
+ "Mexico (United Mexican States)": [
+  "Mexico DF",
+  "Guadalajara",
+  "Cancún",
+  "Monterrey"
+ ],
+ "Morocco (Kingdom of)": [
+  "Rabat"
+ ],
+ "Mozambique (Republic of)": [
+  "Maputo"
+ ],
+ "Myanmar (The Union of)": [
+  "Yangon"
+ ],
+ "Namibia (Republic of)": [
+  "Windhoek"
+ ],
+ "Nepal (Kingdom of)": [
+  "Lalitpur"
+ ],
+ "Netherlands (The Kingdom of the)": [
+  "The Hague"
+ ],
+ "New Zealand": [
+  "Wellington"
+ ],
+ "Nicaragua": [
+  "Managua"
+ ],
+ "Niger (Republic of)": [
+  "Niamey"
+ ],
+ "Nigeria (Federal Republic of)": [
+  "Abuja",
+  "Lagos"
+ ],
+ "Norway (Kingdom of)": [
+  "Oslo"
+ ],
+ "Pakistan (Islamic Republic of)": [
+  "Islamabad",
+  "Karachi",
+  "Lahore"
+ ],
+ "Palestine (State of)": [
+  "Ramallah"
+ ],
+ "Panama (Republic of)": [
+  "Panama City"
+ ],
+ "Paraguay (Republic of)": [
+  "Asunción"
+ ],
+ "Philippines (Republic of the)": [
+  "Makati City"
+ ],
+ "Poland (Republic of)": [
+  "Warsaw"
+ ],
+ "Portugal (Republic of)": [
+  "Lisbon",
+  "Ribeira Brava",
+  "Porto"
+ ],
+ "Qatar (State of)": [
+  "Doha"
+ ],
+ "Russian Federation": [
+  "Moscow",
+  "St Petersburg",
+  "Vladivostok"
+ ],
+ "Rwanda (Republic of)": [
+  "Kigali"
+ ],
+ "Saudi Arabia (Kingdom of)": [
+  "Riyadh",
+  "Jeddah"
+ ],
+ "Senegal (Republic of)": [
+  "Dakar"
+ ],
+ "Singapore (Republic of)": [
+  "Singapore"
+ ],
+ "Slovak Republic": [
+  "Bratislava"
+ ],
+ "South Sudan (Republic of)": [
+  "Juba"
+ ],
+ "Spain (Kingdom of)": [
+  "Madrid",
+  "Bilbao",
+  "Barcelona"
+ ],
+ "Sri Lanka (Democratic Socialist Republic of)": [
+  "Colombo"
+ ],
+ "Sudan (Republic of the)": [
+  "Khartoum"
+ ],
+ "Sweden (Kingdom of)": [
+  "Stockholm"
+ ],
+ "Syria (Republic of)": [
+  "Damascus"
+ ],
+ "Tanzania (United Republic of)": [
+  "Dar es Salaam"
+ ],
+ "Thailand (Kingdom of)": [
+  "Bangkok",
+  "Chiangmai"
+ ],
+ "Timor-Leste (Republic of)": [
+  "Dili"
+ ],
+ "Tunisia (Republic of)": [
+  "Tunis"
+ ],
+ "Türkiye (Republic of)": [
+  "Ankara",
+  "Izmir",
+  "Istanbul"
+ ],
+ "Uganda (Republic of)": [
+  "Kampala"
+ ],
+ "Ukraine": [
+  "Kyiv",
+  "Odessa"
+ ],
+ "United Arab Emirates": [
+  "Abu Dhabi",
+  "Dubai"
+ ],
+ "United Kingdom of Great Britain & Northern Ireland": [
+  "London"
+ ],
+ "United States of America": [
+  "Washington, DC",
+  "New York",
+  "Los Angeles",
+  "Wisconsin",
+  "Minnesota"
+ ],
+ "Uruguay (Oriental Republic of)": [
+  "Montevideo"
+ ],
+ "Uzbekistan (Republic of)": [
+  "Tashkent"
+ ],
+ "Venezuela (Bolivarian Republic of)": [
+  "Caracas"
+ ],
+ "Vietnam (Socialist Republic of)": [
+  "Hanoi"
+ ],
+ "Zambia (Republic of)": [
+  "Lusaka"
+ ],
+ "Zimbabwe (Republic of)": [
+  "Harare"
+ ],
+ "Kazakhstan (Republic of)": [
+  "Astana"
+ ]
+}

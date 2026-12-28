@@ -1,0 +1,699 @@
+{
+ "schema": "dircowatch.oversight/v1",
+ "as_of": "2026-12-28",
+ "committee": {
+  "name": "International Relations",
+  "source_id": "pmg-committee-49",
+  "source_url": "https://pmg.org.za/committee/49/",
+  "period_start": "2026-01-01",
+  "period_end": "2026-12-28",
+  "meetings": [
+   {
+    "date": "2026-12-17",
+    "title": "Update on South Africa–US Trade Negotiations and Reported Proposed Trade Concessions (with Ministers)",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-meeting/44251/"
+   },
+   {
+    "date": "2026-12-02",
+    "title": "Committee Report on DIRCO & ARF Quarter 1 2026/27 Performance; AfriForum UN complaint about Committee Chair",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-meeting/44172/"
+   },
+   {
+    "date": "2026-11-27",
+    "title": "Dialogue commemorating the UN’s recognition of apartheid as a crime against humanity",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-meeting/44141/"
+   },
+   {
+    "date": "2026-11-25",
+    "title": "Progress on the ICT Modernisation Project in the Virtual Missions abroad",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-meeting/44118/"
+   },
+   {
+    "date": "2026-11-18",
+    "title": "DIRCO and ARF Q1 2026/27 Performance; Outcomes of 81st UNGA Session",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-meeting/44053/"
+   },
+   {
+    "date": "2026-11-11",
+    "title": "Parliament's role in international agreements",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-meeting/43987/"
+   },
+   {
+    "date": "2026-10-14",
+    "title": "DIRCO Budgetary Review and Recommendations Report; Resolution on Taipei Commercial Office",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-meeting/43891/"
+   },
+   {
+    "date": "2026-10-07",
+    "title": "International Relations Portfolio Audit Outcomes; DIRCO & ARF 2025/26 Annual Reports; Circumstances of US Ambassador's three démarches (with Ministry)",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-meeting/43819/"
+   },
+   {
+    "date": "2026-09-23",
+    "title": "Introduction of the SA Council on International Relations; Committee Annual Performance Plan and Programme",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-meeting/43704/"
+   },
+   {
+    "date": "2026-08-26",
+    "title": "Report on Virtual Regional Oversight of South African Missions in the Americas",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-meeting/43619/"
+   },
+   {
+    "date": "2026-08-19",
+    "title": "Workshop with International Organisation for Migration",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-meeting/43575/"
+   },
+   {
+    "date": "2026-08-12",
+    "title": "Dialogue on South Africa-Cuba Relations",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-meeting/43519/"
+   },
+   {
+    "date": "2026-08-05",
+    "title": "Symposium on Migration and Social Cohesion Report",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-meeting/43482/"
+   },
+   {
+    "date": "2026-08-05",
+    "title": "Virtual Regional Oversight of South African Missions in the Americas (with Minister)",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-meeting/43453/"
+   },
+   {
+    "date": "2026-06-24",
+    "title": "ICRC on regional operations, humanitarian activities, and current humanitarian developments affecting the region",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-meeting/43354/"
+   },
+   {
+    "date": "2026-06-17",
+    "title": "African Union Institutional Reform: DIRCO briefing (with Deputy Minister)",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-meeting/43322/"
+   },
+   {
+    "date": "2026-06-10",
+    "title": "Postponed: DIRCO briefing on African Union Institutional Reform (with Deputy Minister)",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-meeting/43276/"
+   },
+   {
+    "date": "2026-06-03",
+    "title": "Migration Challenges; DIRCO & ARF 2025/26 Quarterly Performance (with Deputy Minister)",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-meeting/43205/"
+   },
+   {
+    "date": "2026-05-13",
+    "title": "International Relations and Cooperation Budget Vote Report",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-meeting/42977/"
+   },
+   {
+    "date": "2026-05-06",
+    "title": "DIRCO and African Renaissance Fund Annual Performance Plans 2026/27; with Deputy Minister",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-meeting/42915/"
+   },
+   {
+    "date": "2026-04-29",
+    "title": "South Africa treaty-making process and Parliament’s role; Outcome of AU Retreat (with Deputy Minister)",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-meeting/42850/"
+   },
+   {
+    "date": "2026-03-25",
+    "title": "South Africa's contribution to the outcomes of the 39th Ordinary Session of the African Union Assembly; with Deputy Minister",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-meeting/42708/"
+   },
+   {
+    "date": "2026-03-18",
+    "title": "Implementation of South Africa’s Foreign Policy in North and Central Africa; with Deputy Minister",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-meeting/42635/"
+   },
+   {
+    "date": "2026-03-11",
+    "title": "African Renaissance Fund 2025/26 progress report (Deputy Minister)",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-meeting/42569/"
+   },
+   {
+    "date": "2026-03-04",
+    "title": "Implementation of South Africa’s Foreign Policy in East and West Africa; with the Deputy Minister",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-meeting/42507/"
+   },
+   {
+    "date": "2026-02-25",
+    "title": "Summary of Bilateral Meetings",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-meeting/42445/"
+   },
+   {
+    "date": "2026-02-18",
+    "title": "SA election to the UN Human Rights Council for 2026 - 2028; with Minister",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-meeting/42388/"
+   },
+   {
+    "date": "2026-02-11",
+    "title": "SA’s implementation of the 38th AU Summit theme for 2025: Justice for Africans and People of African Descent through Reparation; with the Deputy Minister",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-meeting/42351/"
+   },
+   {
+    "date": "2026-01-28",
+    "title": "Outcomes of the Structured Bilateral Mechanism with Mozambique",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-meeting/42303/"
+   }
+  ]
+ },
+ "questions": {
+  "source_id": "pmg-questions",
+  "source_url": "https://pmg.org.za/question_replies/?filter%5Bminister%5D=16",
+  "period_start": "2026-11-01",
+  "period_end": "2026-12-28",
+  "items": [
+   {
+    "code": "NW5923",
+    "date": "2026-12-11",
+    "type": "National Assembly written",
+    "questioner": "Nchabeleng, Mr A",
+    "addressed_to": "Minister of International Relations and Cooperation",
+    "topic": "Reparations and relations with European states",
+    "reply_summary": "DIRCO says South Africa has not formally approached individual European governments to seek reparations and advances the matter through the African Union and other multilateral processes. There is no present intention to table a separate reparatory justice strategy in Parliament.",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-question/42590/",
+    "document_url": "https://pmg.org.za/files/RNW5923-261211.docx"
+   },
+   {
+    "code": "NW6030",
+    "date": "2026-12-11",
+    "type": "National Assembly written",
+    "questioner": "Douglas, Mr WM",
+    "addressed_to": "Minister of International Relations and Cooperation",
+    "topic": "Diplomatic initiatives on Iran and the Russia-Ukraine war",
+    "reply_summary": "DIRCO lists consultations on Iran with Gulf Cooperation Council ambassadors and Iran's ambassador, and says it promoted the African Peace Initiative and a negotiated settlement on Russia and Ukraine.",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-question/42581/",
+    "document_url": "https://pmg.org.za/files/RNW6030-261211.docx"
+   },
+   {
+    "code": "NW6029",
+    "date": "2026-12-11",
+    "type": "National Assembly written",
+    "questioner": "Douglas, Mr WM",
+    "addressed_to": "Minister of International Relations and Cooperation",
+    "topic": "Relocation of the Taipei Commercial Office",
+    "reply_summary": "DIRCO says the relocation decision is non-negotiable and that it is exploring options to finalise the move. It describes the 1997 Exchange of Notes as the applicable framework for engagement with Taiwan and says its contents are to remain confidential.",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-question/42580/",
+    "document_url": "https://pmg.org.za/files/RNW6029-261211.docx"
+   },
+   {
+    "code": "NW6130",
+    "date": "2026-12-11",
+    "type": "National Assembly written",
+    "questioner": "Manyi, Mr M",
+    "addressed_to": "Minister of International Relations and Cooperation",
+    "topic": "Review of agrément for Nigeria's High Commissioner",
+    "reply_summary": "DIRCO does not at this stage intend to recommend a review of the agrément granted to Nigeria's High Commissioner, as diplomatic engagements remain ongoing. The Director-General met the High Commissioner on 17 November 2026.",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-question/42571/",
+    "document_url": "https://pmg.org.za/files/RNW6130-261211.docx"
+   },
+   {
+    "code": "NW6128",
+    "date": "2026-12-11",
+    "type": "National Assembly written",
+    "questioner": "Manyi, Mr M",
+    "addressed_to": "Minister of International Relations and Cooperation",
+    "topic": "Vetting before agrément for Nigeria's High Commissioner",
+    "reply_summary": "DIRCO says agrément requests go to the responsible bilateral mission, Interpol and the State Security Agency for due diligence, and that vetting is done by Interpol and the State Security Agency.",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-question/42570/",
+    "document_url": "https://pmg.org.za/files/RNW6128-261211.docx"
+   },
+   {
+    "code": "NW6078",
+    "date": "2026-12-11",
+    "type": "National Assembly written",
+    "questioner": "Smith, Mr R",
+    "addressed_to": "Minister of International Relations and Cooperation",
+    "topic": "Economic commitments at the Third Russia-Africa Summit",
+    "reply_summary": "The Minister did not attend the summit in Moscow from 28 to 29 October 2026 and therefore secured no commitments there.",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-question/42569/",
+    "document_url": "https://pmg.org.za/files/RNW6078-261211.docx"
+   },
+   {
+    "code": "NW6077",
+    "date": "2026-12-11",
+    "type": "National Assembly written",
+    "questioner": "Smith, Mr R",
+    "addressed_to": "Minister of International Relations and Cooperation",
+    "topic": "Recruitment of South Africans into the Ukraine conflict",
+    "reply_summary": "The Minister did not attend the Russia-Africa Summit, so no engagement with President Putin took place. DIRCO says South Africans should not participate in foreign armed conflicts.",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-question/42568/",
+    "document_url": "https://pmg.org.za/files/RNW6077-261211.docx"
+   },
+   {
+    "code": "NW6070",
+    "date": "2026-12-11",
+    "type": "National Assembly written",
+    "questioner": "Daniels, Mr M V",
+    "addressed_to": "Minister of International Relations and Cooperation",
+    "topic": "Diplomatic initiatives on conflicts in the Middle East, Ukraine and Sudan",
+    "reply_summary": "DIRCO says South Africa continued diplomatic initiatives on dialogue, peaceful resolution and civilian protection in relation to these conflicts.",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-question/42567/",
+    "document_url": "https://pmg.org.za/files/RNW6070-261211.docx"
+   },
+   {
+    "code": "NW6223",
+    "date": "2026-12-11",
+    "type": "National Assembly written",
+    "questioner": "Mhlongo, Ms N",
+    "addressed_to": "Minister of International Relations and Cooperation",
+    "topic": "Implementation of the African Union's Agenda 2063",
+    "reply_summary": "DIRCO says South Africa supports Agenda 2063 by aligning national priorities with continental objectives and taking part in African Union and SADC processes.",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-question/42550/",
+    "document_url": "https://pmg.org.za/files/RNW6223-261211.docx"
+   },
+   {
+    "code": "NW6199",
+    "date": "2026-12-11",
+    "type": "National Assembly written",
+    "questioner": "Douglas, Mr WM",
+    "addressed_to": "Minister of International Relations and Cooperation",
+    "topic": "Permanent African representation on the UN Security Council",
+    "reply_summary": "DIRCO says South Africa engages UN member states, including the five permanent members, through the intergovernmental negotiations on Security Council reform and advocates the Common African Position.",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-question/42549/",
+    "document_url": "https://pmg.org.za/files/RNW6199-261211.docx"
+   },
+   {
+    "code": "NW5983",
+    "date": "2026-12-11",
+    "type": "National Assembly written",
+    "questioner": "Nolutshungu, Ms N",
+    "addressed_to": "Minister of International Relations and Cooperation",
+    "topic": "Proposed withdrawal of AGOA benefits",
+    "reply_summary": "DIRCO says a letter dated 28 October 2026 notified the intention to end South Africa's AGOA designation from 1 January 2027. The letter did not explicitly cite foreign policy positions and instead cited alleged failures on corruption and barriers to US trade and investment.",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-question/42592/",
+    "document_url": "https://pmg.org.za/files/RNW5983-261211.docx"
+   },
+   {
+    "code": "NW5900",
+    "date": "2026-12-11",
+    "type": "National Assembly written",
+    "questioner": "Mulder, Dr CP",
+    "addressed_to": "Minister of International Relations and Cooperation",
+    "topic": "US visa restrictions and the Minister's September 2026 visit",
+    "reply_summary": "DIRCO says no formal engagements with the US administration took place during the visit and that requests for meetings were declined.",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-question/42589/",
+    "document_url": "https://pmg.org.za/files/RNW5900-261211.docx"
+   },
+   {
+    "code": "NW6129",
+    "date": "2026-12-11",
+    "type": "National Assembly written",
+    "questioner": "Manyi, Mr M",
+    "addressed_to": "Minister of International Relations and Cooperation",
+    "topic": "Criteria for vetting heads of mission-designate",
+    "reply_summary": "DIRCO describes the agrément process: requests and supporting documents are sent to the responsible bilateral mission, Interpol and the State Security Agency.",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-question/42574/",
+    "document_url": "https://pmg.org.za/files/RNW6129-261211.docx"
+   },
+   {
+    "code": "NO990",
+    "date": "2026-12-09",
+    "type": "National Assembly oral",
+    "questioner": "Kumbaca, Ms AN",
+    "addressed_to": "Minister of International Relations and Cooperation",
+    "topic": "International law and UN Security Council reform",
+    "reply_summary": "DIRCO says South Africa advocates adherence to the UN Charter in multilateral forums and supports international courts and tribunals.",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-question/42417/",
+    "document_url": "https://pmg.org.za/files/RNO990-261209.docx"
+   },
+   {
+    "code": "NO991",
+    "date": "2026-11-26",
+    "type": "National Assembly oral",
+    "questioner": "Modise-Mpya, Ms M",
+    "addressed_to": "Minister of International Relations and Cooperation",
+    "topic": "African Union Peace and Security Council term 2026-2028",
+    "reply_summary": "DIRCO says South Africa will use and strengthen existing African mechanisms for conflict resolution, including the AU Ad Hoc Committee on South Sudan.",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-question/42067/",
+    "document_url": "https://pmg.org.za/files/RNO991-2026-11-26.docx"
+   },
+   {
+    "code": "NO916",
+    "date": "2026-11-26",
+    "type": "National Assembly oral",
+    "questioner": "Ismail-Moosa, Mr I",
+    "addressed_to": "Minister of International Relations and Cooperation",
+    "topic": "Cost of hosting the Pan-African Parliament",
+    "reply_summary": "The reply gives a monthly rental of R4,087,442.27 and a total hosting cost since 2004 of R230,843,241.49. Leasing and management of the accommodation are the responsibility of the Department of Public Works and Infrastructure.",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-question/42076/",
+    "document_url": "https://pmg.org.za/files/RNO916-2026-11-26.docx"
+   },
+   {
+    "code": "NO921",
+    "date": "2026-11-26",
+    "type": "National Assembly oral",
+    "questioner": "Chetty, Mr M",
+    "addressed_to": "Minister of International Relations and Cooperation",
+    "topic": "Implementation of the 2018 High-Level Review Panel report on the State Security Agency",
+    "reply_summary": "The reply says a progress report on the panel's recommendations was given to the Joint Standing Committee on Intelligence in November 2025.",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-question/42077/",
+    "document_url": "https://pmg.org.za/files/RNO921-2026-11-26.docx"
+   },
+   {
+    "code": "NW4979",
+    "date": "2026-11-24",
+    "type": "National Assembly written",
+    "questioner": "Douglas, Mr WM",
+    "addressed_to": "Minister of International Relations and Cooperation",
+    "topic": "Economic value generated by DIRCO",
+    "reply_summary": "DIRCO says it does not calculate or report a consolidated monetary value generated through all its interventions.",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-question/41978/",
+    "document_url": "https://pmg.org.za/files/RNW4979-261124.docx"
+   },
+   {
+    "code": "NW4523",
+    "date": "2026-11-24",
+    "type": "National Assembly written",
+    "questioner": "Litchfield-Tshabalala, Dr K",
+    "addressed_to": "Minister of International Relations and Cooperation",
+    "topic": "African Union dialogue on migration",
+    "reply_summary": "DIRCO lists African Union meetings at which South Africa raised the need for a continent-wide dialogue on migration.",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-question/41973/",
+    "document_url": "https://pmg.org.za/files/RNW4523-261124.docx"
+   },
+   {
+    "code": "NW4417",
+    "date": "2026-11-23",
+    "type": "National Assembly written",
+    "questioner": "Smith, Mr R",
+    "addressed_to": "Minister of International Relations and Cooperation",
+    "topic": "Minister's official travel and accompanying family",
+    "reply_summary": "The reply lists 12 official trips since the start of the 7th administration on which the Minister was accompanied by his spouse. Travel costs for the Minister and delegation total R43,170,138, with some invoices still outstanding. The State bore no cost for the Minister's two dependents.",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-question/41985/",
+    "document_url": "https://pmg.org.za/files/RNW4417-261123.docx"
+   },
+   {
+    "code": "NW5474",
+    "date": "2026-11-19",
+    "type": "National Assembly written",
+    "questioner": "Smith, Mr R",
+    "addressed_to": "Minister of International Relations and Cooperation",
+    "topic": "Broad-based black economic empowerment in US discussions",
+    "reply_summary": "DIRCO describes the bilateral relationship with the United States as longstanding and currently strained, and says engagement on bilateral matters will continue.",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-question/41956/",
+    "document_url": "https://pmg.org.za/files/RNW5474-261119.docx"
+   },
+   {
+    "code": "NW5473",
+    "date": "2026-11-18",
+    "type": "National Assembly written",
+    "questioner": "Smith, Mr R",
+    "addressed_to": "Minister of International Relations and Cooperation",
+    "topic": "Condition assessments of properties in the United Kingdom and the Netherlands",
+    "reply_summary": "DIRCO lists the firms appointed for condition assessments and renovation work on properties in the United Kingdom and the Netherlands.",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-question/41906/",
+    "document_url": "https://pmg.org.za/files/RNW5473-261118.docx"
+   },
+   {
+    "code": "NW5682",
+    "date": "2026-11-16",
+    "type": "National Assembly written",
+    "questioner": "Mhlongo, Ms N",
+    "addressed_to": "Minister of International Relations and Cooperation",
+    "topic": "Support for South African businesses abroad",
+    "reply_summary": "DIRCO describes its economic diplomacy role as complementary to the Department of Trade, Industry and Competition and says the detailed questions on businesses assisted fall to that department.",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-question/41884/",
+    "document_url": "https://pmg.org.za/files/RNW5682-261116.docx"
+   },
+   {
+    "code": "NW5407",
+    "date": "2026-11-16",
+    "type": "National Assembly written",
+    "questioner": "Kumbaca, Ms AN",
+    "addressed_to": "Minister of International Relations and Cooperation",
+    "topic": "Agricultural outcomes of the 18th BRICS Summit",
+    "reply_summary": "DIRCO says it facilitated South African participation and points to the agriculture and food security content of the summit declaration.",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-question/41875/",
+    "document_url": "https://pmg.org.za/files/RNW5407-261116.docx"
+   },
+   {
+    "code": "NW5408",
+    "date": "2026-11-16",
+    "type": "National Assembly written",
+    "questioner": "Cloete, Mr EA",
+    "addressed_to": "Minister of International Relations and Cooperation",
+    "topic": "Undocumented crossings with Lesotho, Mozambique and Eswatini",
+    "reply_summary": "DIRCO says it facilitates diplomatic cooperation with the three neighbours, while the Border Management Authority leads operational border management.",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-question/41876/",
+    "document_url": "https://pmg.org.za/files/RNW5408-261116.docx"
+   },
+   {
+    "code": "NW5409",
+    "date": "2026-11-16",
+    "type": "National Assembly written",
+    "questioner": "Modise-Mpya, Ms M",
+    "addressed_to": "Minister of International Relations and Cooperation",
+    "topic": "Economic diplomacy to protect export markets",
+    "reply_summary": "DIRCO lists interventions with BRICS partners, the European Union and African Continental Free Trade Area counterparts, carried out with the trade department and missions abroad.",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-question/41877/",
+    "document_url": "https://pmg.org.za/files/RNW5409-261116.docx"
+   },
+   {
+    "code": "NW5475",
+    "date": "2026-11-16",
+    "type": "National Assembly written",
+    "questioner": "Smith, Mr R",
+    "addressed_to": "Minister of International Relations and Cooperation",
+    "topic": "Whether the Russian ambassador will be démarched",
+    "reply_summary": "DIRCO says it has received no communication about alleged Russian interference in South Africa's elections and that no démarche is contemplated.",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-question/41879/",
+    "document_url": "https://pmg.org.za/files/RNW5475-261116.docx"
+   },
+   {
+    "code": "NW5498",
+    "date": "2026-11-16",
+    "type": "National Assembly written",
+    "questioner": "Douglas, Mr WM",
+    "addressed_to": "Minister of International Relations and Cooperation",
+    "topic": "1997 arrangement and the Taipei office relocation",
+    "reply_summary": "DIRCO says the 1997 Exchange of Notes is confidential and that disclosing its contents would prejudice South Africa's international relations and economic interests.",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-question/41880/",
+    "document_url": "https://pmg.org.za/files/RNW5498-261116.docx"
+   },
+   {
+    "code": "NW5317",
+    "date": "2026-11-12",
+    "type": "National Assembly written",
+    "questioner": "Douglas, Mr WM",
+    "addressed_to": "Minister of International Relations and Cooperation",
+    "topic": "Enforcement of the Taipei Commercial Office relocation",
+    "reply_summary": "DIRCO says official engagement is directed to the Johannesburg office, but the office has not physically relocated and remains in Pretoria.",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-question/41816/",
+    "document_url": "https://pmg.org.za/files/RNW5317-261112.docx"
+   },
+   {
+    "code": "NW5318",
+    "date": "2026-11-12",
+    "type": "National Assembly written",
+    "questioner": "Douglas, Mr WM",
+    "addressed_to": "Minister of International Relations and Cooperation",
+    "topic": "Continued operation of the Taipei office in Pretoria",
+    "reply_summary": "DIRCO restates the One China Policy and says the office has not physically relocated from Pretoria.",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-question/41820/",
+    "document_url": "https://pmg.org.za/files/RNW5318-261112.docx"
+   },
+   {
+    "code": "NW5212",
+    "date": "2026-11-09",
+    "type": "National Assembly written",
+    "questioner": "Chetty, Mr M",
+    "addressed_to": "Minister of International Relations and Cooperation",
+    "topic": "NCOP Chairperson's visit to Russia",
+    "reply_summary": "DIRCO says it was informed of the visit, which followed an invitation from the Chairperson of Russia's Federation Council.",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-question/41721/",
+    "document_url": "https://pmg.org.za/files/RNW5212-261109.docx"
+   },
+   {
+    "code": "NW5196",
+    "date": "2026-11-09",
+    "type": "National Assembly written",
+    "questioner": "Mogale, Mr T",
+    "addressed_to": "Minister of International Relations and Cooperation",
+    "topic": "Meetings with the US Ambassador",
+    "reply_summary": "DIRCO lists engagements with the US Ambassador, including a courtesy call on the President on 27 August 2026, and engagements with Cabinet ministers.",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-question/41718/",
+    "document_url": "https://pmg.org.za/files/RNW5196-261109.docx"
+   },
+   {
+    "code": "NW4654",
+    "date": "2026-11-09",
+    "type": "National Assembly written",
+    "questioner": "Smith, Mr R",
+    "addressed_to": "Minister of International Relations and Cooperation",
+    "topic": "Cost of hosting the 46th SADC Summit",
+    "reply_summary": "DIRCO's cost was R397 million: R394 million for logistics and R3 million for protocol. Security costs sit with the security cluster departments.",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-question/41698/",
+    "document_url": "https://pmg.org.za/files/RNW4654-261109.docx"
+   },
+   {
+    "code": "NW5339",
+    "date": "2026-11-09",
+    "type": "National Assembly written",
+    "questioner": "Muhammad, Ms MB",
+    "addressed_to": "Minister of International Relations and Cooperation",
+    "topic": "Strengthening the UN system and applying international law",
+    "reply_summary": "DIRCO says South Africa supports reform of the UN Security Council and takes part in the intergovernmental negotiations on that reform.",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-question/41726/",
+    "document_url": "https://pmg.org.za/files/RNW5339-261109.docx"
+   },
+   {
+    "code": "NW4335",
+    "date": "2026-11-09",
+    "type": "National Assembly written",
+    "questioner": "Zungula, Mr V",
+    "addressed_to": "Minister of International Relations and Cooperation",
+    "topic": "Agreements with the UN refugee agency",
+    "reply_summary": "DIRCO lists agreements with UNHCR, including two concluded in 2003 and 2021 and others concluded before 1994.",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-question/41696/",
+    "document_url": "https://pmg.org.za/files/RNW4335-261109.docx"
+   },
+   {
+    "code": "CW1081",
+    "date": "2026-11-09",
+    "type": "National Council of Provinces written",
+    "questioner": "Siwisa, Ms AM",
+    "addressed_to": "Minister of International Relations and Cooperation",
+    "topic": "Screening of visitors entering South Africa",
+    "reply_summary": "DIRCO says Turkish nationals do not need visas for visits of 30 days or less and that entry decisions are made by Home Affairs and the Border Management Authority.",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-question/42384/",
+    "document_url": "https://pmg.org.za/files/RCW1081-2026-11-09.docx"
+   },
+   {
+    "code": "NW5194",
+    "date": "2026-11-09",
+    "type": "National Assembly written",
+    "questioner": "Mogale, Mr T",
+    "addressed_to": "Minister of International Relations and Cooperation",
+    "topic": "International representations about South Africa by organisations",
+    "reply_summary": "The government says it is concerned about inaccurate representations of South Africa abroad, while freedom of expression and association must be respected.",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-question/41717/",
+    "document_url": "https://pmg.org.za/files/RNW5194-261109.docx"
+   },
+   {
+    "code": "NW5067",
+    "date": "2026-11-09",
+    "type": "National Assembly written",
+    "questioner": "Mulder, Dr CP",
+    "addressed_to": "Minister of International Relations and Cooperation",
+    "topic": "Programmes sending people to Cuba",
+    "reply_summary": "The reply describes the Nelson Mandela Fidel Castro medical training programme and gives participant numbers and costs.",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-question/41715/",
+    "document_url": "https://pmg.org.za/files/RNW5067-261109.docx"
+   },
+   {
+    "code": "NW5066",
+    "date": "2026-11-09",
+    "type": "National Assembly written",
+    "questioner": "Mulder, Dr CP",
+    "addressed_to": "Minister of International Relations and Cooperation",
+    "topic": "Cooperation arrangements with Cuba",
+    "reply_summary": "DIRCO says sector-specific agreements and programmes with Cuba are the responsibility of the relevant departments, provinces and entities.",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-question/41714/",
+    "document_url": "https://pmg.org.za/files/RNW5066-261109.docx"
+   },
+   {
+    "code": "NW5045",
+    "date": "2026-11-09",
+    "type": "National Assembly written",
+    "questioner": "Niehaus, Mr CG",
+    "addressed_to": "Minister of International Relations and Cooperation",
+    "topic": "Questions on the President's engagements concerning the late Daniel Perez",
+    "reply_summary": "DIRCO says matters about the President's engagements and diary fall mainly to The Presidency and that it cannot confirm the precise dates or circumstances.",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-question/41712/",
+    "document_url": "https://pmg.org.za/files/RNW5045-261109.docx"
+   },
+   {
+    "code": "NW4827",
+    "date": "2026-11-09",
+    "type": "National Assembly written",
+    "questioner": "Niehaus, Mr CG",
+    "addressed_to": "Minister of International Relations and Cooperation",
+    "topic": "Return of the remains of Daniel Perez",
+    "reply_summary": "DIRCO says the government engaged with actors in Gaza, and that the return of the remains was facilitated through negotiations on the exchange of hostages, remains and prisoners.",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-question/41703/",
+    "document_url": "https://pmg.org.za/files/RNW4827-261109.docx"
+   },
+   {
+    "code": "NW4747",
+    "date": "2026-11-09",
+    "type": "National Assembly written",
+    "questioner": "Douglas, Mr WM",
+    "addressed_to": "Minister of International Relations and Cooperation",
+    "topic": "Performance against targets over two financial years",
+    "reply_summary": "DIRCO reports 29 of 29 targets achieved in 2024/25 and 32 of 34 (94%) in 2025/26. The two missed targets concern the Audit Action Plan and SACU statutory meetings.",
+    "label": "Proven",
+    "source_url": "https://pmg.org.za/committee-question/41701/",
+    "document_url": "https://pmg.org.za/files/RNW4747-261109.docx"
+   }
+  ]
+ }
+}
