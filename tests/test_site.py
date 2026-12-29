@@ -96,6 +96,9 @@ META = '<meta name="robots" content="noindex, nofollow">'
     ("manifest.json", '"indexable": false', '"indexable": true'),
     ("manifest.json", "{", ""),
     ("llms.txt", "DRAFT", "LIVE"),
+    ("index.html", "Software: AGPL-3.0. Data and text: CC BY-SA 4.0.", ""),
+    ("index.html", "Part of the Watch network — watch.grokforum.site", ""),
+    ("index.html", "Our methodology is published on the", ""),
 ])
 def test_site_gate_catches(site, rel, old, new):
     edit(site, rel, old, new)
