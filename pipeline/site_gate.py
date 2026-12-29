@@ -44,7 +44,10 @@ HTML_PAGES = tuple(p.lstrip("/") + "index.html" for p in PAGES)
 NOT_FOUND_PAGE = "404.html"
 REQUIRED_FILES = HTML_PAGES + (NOT_FOUND_PAGE, "robots.txt", "sitemap.xml", "llms.txt", "manifest.json", "assets/site.css")
 # Standard footer notice (owner rule t70u, shared site kit RFC-WD-006).
-FOOTER_NOTICE = "confirmed errors will be retracted."
+FOOTER_NOTICE = ("E&OE. Findings are subject to the source data. Our methodology is published on the Method page. "
+                 f"Report errors to {PRIVACY_EMAIL}; confirmed errors will be retracted.")
+WATCH_NETWORK_TEXT = "Part of the Watch network — watch.grokforum.site"
+LICENCE_LINE = "Software: AGPL-3.0. Data and text: CC BY-SA 4.0."
 OLD_FOOTER_WORDING = "confirmed errors will be corrected"
 TEXT_SUFFIXES = {".html", ".css", ".txt", ".json", ".xml"}
 SCRIPT_TAG_RE = re.compile(r"<\s*/?\s*script\b", re.I)
@@ -191,8 +194,13 @@ def check_html(rel: str, text: str) -> tuple:
             failures.append(f"{rel}: an indexable robots meta is present")
     if not any(t.upper().startswith("DRAFT") for t in p.draft_texts):
         failures.append(f"{rel}: visible DRAFT banner missing")
-    if FOOTER_NOTICE not in " ".join(" ".join(p.text_parts).split()):
+    visible_text = " ".join("".join(p.text_parts).split())
+    if FOOTER_NOTICE not in visible_text:
         failures.append(f"{rel}: standard footer notice '{FOOTER_NOTICE}' missing")
+    if WATCH_NETWORK_TEXT not in visible_text:
+        failures.append(f"{rel}: watch network link '{WATCH_NETWORK_TEXT}' missing")
+    if LICENCE_LINE not in visible_text:
+        failures.append(f"{rel}: licence line '{LICENCE_LINE}' missing")
     if OLD_FOOTER_WORDING in " ".join(text.split()).lower():
         failures.append(f"{rel}: footer uses the old wording '{OLD_FOOTER_WORDING}'")
     if re.search(r"http-equiv\s*=\s*[\"']?refresh", text, re.I):

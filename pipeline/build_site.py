@@ -48,6 +48,9 @@ CSP = "default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; fo
 SECTION_TEXT = {"country": "Countries and territories", "international_organisation": "International organisations", "other": "Other"}
 HEAD_TEXT = {"vacant": "Vacant", "not_listed": "Not listed"}
 USE_TEXT = {"wave1": "Used in this build", "wave2": "Wave 2", "spending": "Spending", "reference": "Reference"}
+WATCH_NETWORK_URL = "https://watch.grokforum.site/"
+WATCH_NETWORK_TEXT = "Part of the Watch network — watch.grokforum.site"
+LICENCE_LINE = "Software: AGPL-3.0. Data and text: CC BY-SA 4.0."
 
 CSS = """body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.5;margin:0;color:#1b1b1b;background:#fff}
 .skip{position:absolute;left:-9999px}
@@ -130,7 +133,9 @@ def page(path: str, title: str, body: str) -> str:
 <footer><p>Fact labels: Proven, Established, Alleged, Disputed, Not established (<a href="/method/">Method</a>). <a href="/privacy/">Privacy notice</a>.</p>
 <p>Privacy contact: <a href="mailto:{PRIVACY_EMAIL}">{PRIVACY_EMAIL}</a>.</p>
 <p>Sister sites: {siblings}</p>
-<p>E&amp;OE. Findings are subject to the source data. Report errors to <a href="mailto:{PRIVACY_EMAIL}">{PRIVACY_EMAIL}</a>; confirmed errors will be retracted.</p></footer>
+<p>{link(WATCH_NETWORK_URL, WATCH_NETWORK_TEXT)}</p>
+<p>{e(LICENCE_LINE)}</p>
+<p><abbr title="Errors and omissions excepted">E&amp;OE</abbr>. Findings are subject to the source data. Our methodology is published on the <a href="/method/">Method</a> page. Report errors to <a href="mailto:{PRIVACY_EMAIL}">{PRIVACY_EMAIL}</a>; confirmed errors will be retracted.</p></footer>
 </body>
 </html>
 """
