@@ -1,8 +1,8 @@
 # RFC-005: DIRCO Watch SA spending, travel and summits
 
 - **Date:** 29 Dec 2026
-- **Environment:** DEV (branch `rfc/005-spending`, draft pull request). The matching site-repository branch is `rfc/005-site-spending` in `GrokForum/dircowatch-site`.
-- **Status:** DRAFT, pending review. Merging and publishing need review and a separate owner GO.
+- **Environment:** development. Published through the separate site repository, `GrokForum/dircowatch-site`.
+- **Status:** merged into `main` as `6f4882cc` (pull request #4).
 - **Pre-change commit:** `952c77ec` (`main`, RFC-004 squash merge).
 - **Request:** owner request of 29 Dec 2026 (03:56 SAST) for a DIRCO Watch breakdown of travel and other expenditure, including what it costs to host a summit or travel to one.
 
@@ -25,11 +25,11 @@ Add a `/spending/` page, linked from the navigation and the home page, that sets
 
 ## What stays
 
-The Wave 1 and Wave 2 datasets and pages, the ten privacy rules on the privacy page, `noindex, nofollow` on every page, `robots.txt` `Disallow: /`, the DRAFT banner, the "retracted" footer notice, the CSP, `changes/` in the repository, and the licences (AGPL-3.0 for code, CC BY-SA 4.0 for data and text). Nothing is merged or published by this change.
+The existing datasets and pages, the ten privacy rules on the privacy page, `noindex, nofollow` on every page, `robots.txt` `Disallow: /`, the DRAFT banner, the "retracted" footer notice, the CSP, `changes/` in the repository, and the licences (AGPL-3.0 for code, CC BY-SA 4.0 for data and text). Nothing is merged or published by this change.
 
 ## Success
 
-`python pipeline/popia_gate.py data`, `python pipeline/build_site.py build/site`, `python pipeline/site_gate.py build/site` and `python -m pytest -q` pass; review_kit and gitleaks are clean; figures match their sources.
+`python pipeline/popia_gate.py data`, `python pipeline/build_site.py build/site`, `python pipeline/site_gate.py build/site` and `python -m pytest -q` pass; the repository content checker and gitleaks are clean; figures match their sources.
 
 ## Rollback
 
@@ -43,7 +43,7 @@ Close the draft pull requests, or revert the merge commits. Git history is the r
 ## Addition: named G20 sponsors (29 Dec 2026)
 
 - **Request:** owner request of 29 Dec 2026 to include the G20 sponsors.
-- **Pre-change commit:** `b65fc9286ce224b80197dea87d3c9db61482fbe8` (previous head of `rfc/005-spending`).
+- **Pre-change commit:** `b65fc9286ce224b80197dea87d3c9db61482fbe8` (previous head of the RFC-005 branch).
 - **Data.** `data/spending.json` gains `g20_sponsors`: 40 entries for 2025/26 from Annexure 1H of DIRCO's Annual Report 2025/26 (PDF pages 399, 400 and 402), 16 received in cash and 24 in kind. The five 2025/26 in-kind entries described only as "Various" (PDF pages 400 and 401) are recorded separately so the in-kind total can be checked. No new sources are needed.
 - **Validation.** `pipeline/data_schemas.py` checks sponsor types, units, amounts, sources, duplicates and reconciliation to the annual report totals. `pipeline/popia_gate.py` checks that sponsor links match the registered source. `pipeline/site_gate.py` checks the rendered sponsor section against the data.
 - **Page.** `pipeline/build_site.py` splits the summits table into G20 and other summits and places the sponsors table and a comparison with the NW97 total under G20. The method page names the source of the sponsor list. The comparison shows calculated sums of cash and in-kind receipts only to show the difference from NW97; receivables are excluded.

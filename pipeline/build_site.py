@@ -3,7 +3,7 @@
 Usage: python pipeline/build_site.py [out_dir]   (default: build/site)
 
 Every page carries a visible DRAFT banner and a noindex, nofollow robots meta;
-robots.txt disallows all crawling. The build writes nothing if the data gate fails.
+robots.txt disallows all crawling. The build writes nothing if the data gate or the public wording gate fails.
 """
 import hashlib
 import html
@@ -15,6 +15,7 @@ from pathlib import Path
 
 import data_schemas as ds
 import popia_gate
+import public_wording
 from dw_common import DATA_DIR, LABELS, PRIVACY_EMAIL, PRIVACY_RULES, ROOT, SIBLINGS, SITE_NAME, SITE_URL
 
 DEFAULT_OUT = ROOT / "build" / "site"
@@ -47,7 +48,7 @@ ROBOTS_TXT = "User-agent: *\nDisallow: /\n"
 CSP = "default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'"
 SECTION_TEXT = {"country": "Countries and territories", "international_organisation": "International organisations", "other": "Other"}
 HEAD_TEXT = {"vacant": "Vacant", "not_listed": "Not listed"}
-USE_TEXT = {"wave1": "Used in this build", "wave2": "Wave 2", "spending": "Spending", "reference": "Reference"}
+USE_TEXT = {"used": "Used on this site", "not_covered": "Not yet covered", "spending": "Spending", "reference": "Reference"}
 WATCH_NETWORK_URL = "https://watch.grokforum.site/"
 WATCH_NETWORK_TEXT = "Part of the Watch network — watch.grokforum.site"
 LICENCE_LINE = "Software: AGPL-3.0. Data and text: CC BY-SA 4.0."
@@ -599,6 +600,9 @@ def build(out: Path = DEFAULT_OUT, data_dir: Path = DATA_DIR) -> Path:
         "manifest.json": json.dumps(manifest(data_dir, as_of), indent=2) + "\n",
         "404.html": not_found_page(),
     })
+    wording = public_wording.check_generated(files) + public_wording.scan_repository(ROOT)
+    if wording:
+        raise SystemExit("public wording gate failed:\n" + "\n".join(wording))
     if out.exists():
         if not (out / "robots.txt").is_file() and any(out.iterdir()):
             raise SystemExit("output directory exists and does not look like a previous build")

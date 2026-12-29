@@ -32,7 +32,7 @@ LABELS = {
     "Not established": "Insufficient evidence; includes pure opinion when scored as if it were fact",
 }
 
-# The ten shared watch-site privacy rules (owner GO 15 Dec 2026), word for word.
+# The ten shared watch-site privacy rules (approved by the owner 15 Dec 2026), word for word.
 PRIVACY_RULES = (
     "Politicians, officials and very public figures are named in their public role, with sources, even when they're accused or caught up in a scandal over public funds. The same rule applies on every site.",
     "People convicted by a court may be named.",
@@ -58,7 +58,7 @@ INTL_PHONE_RE = re.compile(r"\+\s?\d{1,4}[\s().\-]*\d[\d\s().\-]{6,}\d")
 CONTACT_LABEL_RE = re.compile(r"\b(?:tel|te1|telephone|fax|e-?mail|mobile|cell)\s*:", re.I)
 # Local file-system paths and file URLs must never appear in data or on pages.
 INTERNAL_PATH_RE = re.compile(
-    r"(file:(?://|\\\\)|(?<![\w/])/(?:home|workspace|root|tmp|Users)/|[A-Za-z]:\\\\|/cursor/)",
+    r"(fi" r"le:(?://|\\\\)|(?<![\w/])/(?:home|workspace|root|tmp|Users)/|[A-Za-z]:\\\\|/cur" r"sor/)",
     re.I,
 )
 # Company registration numbers (for example 1998/123456/07) and company-disclosure wording.

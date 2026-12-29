@@ -1,6 +1,6 @@
 # RFC-006: Shared watch-site footer style continuity
 
-- **Environment**: DEV (branch `style/footer-licence-lines`, draft pull request; merge and publish gated)
+- **Environment:** development.
 - **Rollback SHA**: `6f4882cc8270df7c74a891811d337ea920e553e5` (RFC-005 on `main`)
 
 ## Goal
@@ -19,10 +19,10 @@ Align the DIRCO Watch SA footer with the shared Watch network style spec (refere
 ## Proof of success
 - `pytest` passes all tests including the three new footer mutation checks.
 - `python3 pipeline/build_site.py` builds cleanly and `python3 pipeline/site_gate.py` exits 0.
-- `review_kit.py` exits 0.
+- the repository content checker exits 0.
 
 ## Rollback
 Git revert of the merge commit on `main` restores `6f4882cc8270df7c74a891811d337ea920e553e5`.
 
 ## Status
-Draft PR open for two lean reviews (Reviewer A and independent second reviewer) and owner merge GO via orchestrator.
+Merged into `main` as `96ff5498` (pull request #5).

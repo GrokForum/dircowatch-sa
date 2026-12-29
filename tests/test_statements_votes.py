@@ -65,7 +65,7 @@ def test_unga_votes_counts_and_south_africa():
     assert all(x["source_id"] in registered for x in votes)
 
 
-def test_wave2_pages(built):
+def test_statements_votes_pages(built):
     statements = (built / "statements" / "index.html").read_text(encoding="utf-8")
     votes = (built / "votes" / "index.html").read_text(encoding="utf-8")
     assert "South Africa condemns US military strikes against Cuba" in statements

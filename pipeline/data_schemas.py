@@ -13,7 +13,7 @@ ALLOWED_HOSTS = {
     "static.pmg.org.za",
 }
 SOURCE_STATUSES = {"ok", "unavailable"}
-SOURCE_USES = {"wave1", "wave2", "spending", "reference"}
+SOURCE_USES = {"used", "not_covered", "spending", "reference"}
 MISSION_TYPES = {"Embassy", "High Commission", "Consulate", "Honorary consulate", "Permanent mission",
                  "Representative office", "Liaison office", "Other office"}
 HEAD_STATUSES = {"listed", "vacant", "not_listed"}

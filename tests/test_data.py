@@ -114,7 +114,7 @@ def test_schema_rejects_bad_data(name, fn):
 
 def test_repository_layout():
     for rel in ("LICENSE", "LICENSE-DATA", "COMMERCIAL.md", "README.md", "STATUS.md",
-                "changes/RFC-001-scoping.md", "changes/RFC-002-wave1-baseline.md"):
+                "changes/RFC-001-scoping.md", "changes/RFC-002-baseline.md"):
         assert (ROOT / rel).is_file(), rel
     assert "GNU AFFERO GENERAL PUBLIC LICENSE" in (ROOT / "LICENSE").read_text(encoding="utf-8")
     assert "Attribution-ShareAlike 4.0" in (ROOT / "LICENSE-DATA").read_text(encoding="utf-8")
