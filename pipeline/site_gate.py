@@ -211,6 +211,23 @@ def check_html(rel: str, text: str) -> tuple:
     return failures, p
 
 
+
+def check_shared_privacy(site: Path) -> list:
+    import hashlib
+    shared_path = ROOT / "shared" / "watch-privacy-shared-section.html"
+    if not shared_path.is_file():
+        return ["shared/watch-privacy-shared-section.html: missing"]
+    raw = shared_path.read_bytes()
+    if hashlib.sha256(raw).hexdigest() != "53ed3da8555d18ea0f6153fb1f8546fcf74399561517f2995045c2c502a0896b":
+        return ["shared/watch-privacy-shared-section.html: sha256 mismatch"]
+    text = (site / "privacy" / "index.html").read_text(encoding="utf-8")
+    shared_text = raw.decode("utf-8")
+    if text.count(shared_text) != 1 or '<section id="about-this-site">' not in text:
+        return ["privacy/index.html: shared privacy section missing or duplicated"]
+    if text.index(shared_text) > text.index('<section id="about-this-site">'):
+        return ["privacy/index.html: shared privacy section must precede about-this-site"]
+    return []
+
 def check_privacy_rules(rel: str, p: PageParser) -> list:
     want = [normalise(r) for r in PRIVACY_RULES]
     for ol in p.ordered_lists:
@@ -259,7 +276,7 @@ def check_links(site: Path, rel: str, p: PageParser) -> list:
                 failures.append(f"{rel}: broken internal link {h}")
             continue
         parts = urlsplit(h)
-        if parts.scheme != "https" or parts.hostname not in EXTERNAL_HOSTS:
+        if parts.scheme != "https" or parts.hostname not in (set(EXTERNAL_HOSTS) | {"inforegulator.org.za", "www.goatcounter.com"}):
             failures.append(f"{rel}: link to an unexpected address")
     return failures
 
@@ -416,6 +433,7 @@ def check_site(site: Path = DEFAULT_SITE, changes_dir: Path = CHANGES_DIR) -> li
                 failures.append(f"{rel}: inline event handler present")
             if rel == "privacy/index.html":
                 failures.extend(check_privacy_rules(rel, p))
+                failures.extend(check_shared_privacy(site))
             if rel == "spending/index.html":
                 failures.extend(check_sponsors(text))
             failures.extend(check_links(site, rel, p))

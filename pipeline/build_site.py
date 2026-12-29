@@ -44,7 +44,7 @@ DATASETS = (
 DESCRIPTION = ("A fact-first, zero-bias public record of South Africa's Department of International Relations "
                "and Cooperation (DIRCO) as an institution.")
 ROBOTS_TXT = "User-agent: *\nDisallow: /\n"
-CSP = "default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'"
+CSP = "default-src 'none'; style-src 'self'; img-src 'self' https://grokforum.goatcounter.com; base-uri 'none'; form-action 'none'"
 SECTION_TEXT = {"country": "Countries and territories", "international_organisation": "International organisations", "other": "Other"}
 HEAD_TEXT = {"vacant": "Vacant", "not_listed": "Not listed"}
 USE_TEXT = {"wave1": "Used in this build", "wave2": "Wave 2", "spending": "Spending", "reference": "Reference"}
@@ -105,6 +105,17 @@ def quote(q: dict, by: str) -> str:
             f"<p>{e(by)}, {link(q['source_url'], 'Annual Report page ' + str(q['page']))}</p>")
 
 
+
+SHARED_PRIVACY_PATH = ROOT / "shared" / "watch-privacy-shared-section.html"
+
+def gc_pixel(path: str) -> str:
+    norm = "/404/" if path == "/404.html" else path
+    if not norm.startswith("/"):
+        norm = "/" + norm
+    if not norm.endswith("/"):
+        norm = norm + "/"
+    return f'<img src="https://grokforum.goatcounter.com/count?p=/dircowatch{norm}" alt="" width="1" height="1">'
+
 def page(path: str, title: str, body: str) -> str:
     nav = "".join(
         f'<li><a href="{href}"{" aria-current=\"page\"" if href == path else ""}>{e(name)}</a></li>'
@@ -135,7 +146,8 @@ def page(path: str, title: str, body: str) -> str:
 <p>Sister sites: {siblings}</p>
 <p>{link(WATCH_NETWORK_URL, WATCH_NETWORK_TEXT)}</p>
 <p>{e(LICENCE_LINE)}</p>
-<p><abbr title="Errors and omissions excepted">E&amp;OE</abbr>. Findings are subject to the source data. Our methodology is published on the <a href="/method/">Method</a> page. Report errors to <a href="mailto:{PRIVACY_EMAIL}">{PRIVACY_EMAIL}</a>; confirmed errors will be retracted.</p></footer>
+<p><abbr title="Errors and omissions excepted">E&amp;OE</abbr>. Findings are subject to the source data. Our methodology is published on the <a href="/method/">Method</a> page. Report errors to <a href="mailto:{PRIVACY_EMAIL}">{PRIVACY_EMAIL}</a>; confirmed errors will be retracted.</p>
+{gc_pixel(path)}</footer>
 </body>
 </html>
 """
@@ -511,16 +523,43 @@ def method_page(d: dict) -> str:
 
 
 def privacy_page() -> str:
-    rules = "\n".join(f"<li>{e(r)}</li>" for r in PRIVACY_RULES)
+    shared_html = SHARED_PRIVACY_PATH.read_text(encoding="utf-8")
+    per_site_html = """<section id="about-this-site">
+<h2>About this site</h2>
+
+<h3>What this site is</h3>
+<p>DIRCO Watch SA is a draft site about the Department of International Relations and Cooperation as an institution. It records what DIRCO does as an institution. It does not editorialise. Views of critics and defenders are attributed to whoever holds them. Our methodology is published on the <a href="/method/">Method</a> page.</p>
+
+<h3>Sources</h3>
+<ul>
+<li>Primary official records: the department's reports and pages, National Treasury, the Auditor-General and parliamentary records.</li>
+<li>Independent parliamentary monitors that publish the official record, such as PMG.</li>
+<li>Media reports, used only as leads and marked as secondary.</li>
+</ul>
+<p>For each covered category and period, every item in the source is included. Items are not chosen for being favourable or unfavourable.</p>
+
+<h3>What this site publishes and holds</h3>
+<p>Audits, budget and performance, oversight, leadership, missions abroad, statements, UN votes and spending of the department.</p>
+
+<h3>Names and masking on this site</h3>
+<p>The shared privacy rules above apply. The site's pages state no further masking rule specific to this site.</p>
+
+<h3>Scores, ratings and replies</h3>
+<p>This site does not publish scores or ratings.</p>
+
+<h3>Visitor counter on this site</h3>
+<p>This site uses the GoatCounter visitor counter on every page. No view count is shown on the pages.</p>
+
+<h3>How long information stays</h3>
+<p>Each build replaces the published pages. Earlier versions stay in the site's public repository history. E-mail sent to <a href="mailto:privacy@grokforum.site">privacy@grokforum.site</a> is kept in that mailbox while the request is handled.</p>
+
+<h3>Corrections on this site</h3>
+<p>Requests to correct or remove content, and privacy questions, go to <a href="mailto:privacy@grokforum.site">privacy@grokforum.site</a>.</p>
+</section>
+"""
     return f"""<h1>Privacy notice</h1>
-<p>{e(SITE_NAME)} is a draft site about the Department of International Relations and Cooperation as an institution. It does not ask visitors for personal information, set cookies or run scripts.</p>
-<h2>Privacy rules</h2>
-<p>These ten rules apply on every watch site.</p>
-<ol>
-{rules}
-</ol>
-<h2>Contact</h2>
-<p>Corrections, privacy questions and removal requests go to <a href="mailto:{PRIVACY_EMAIL}">{PRIVACY_EMAIL}</a>.</p>"""
+{shared_html}
+{per_site_html}"""
 
 
 def not_found_page() -> str:
