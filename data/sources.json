@@ -1,6 +1,6 @@
 {
  "schema": "dircowatch.sources/v1",
- "as_of": "2026-12-28",
+ "as_of": "2026-12-29",
  "sources": [
   {
    "id": "dirco-home",
@@ -94,7 +94,7 @@
    "http_status": 200,
    "status": "ok",
    "unavailable_reason": null,
-   "notes": "Official media statements."
+   "notes": "Official media statements listing. The 2026 timeline uses the Media Statement category archive."
   },
   {
    "id": "dirco-strategic-overview",
@@ -290,7 +290,7 @@
    "http_status": 202,
    "status": "unavailable",
    "unavailable_reason": "HTTP 202 with an empty body and an AWS WAF challenge header (bot check).",
-   "notes": "UN voting records."
+   "notes": "UN voting records. The search pages returned a bot check on 28 December 2026. Voting data records were read through the library OAI-PMH service."
   },
   {
    "id": "un-ga-voting",
@@ -333,6 +333,222 @@
    "status": "ok",
    "unavailable_reason": null,
    "notes": "Procurement data is held by the PublicFunds and TenderWatch sites and is not rebuilt here."
+  },
+  {
+   "id": "dirco-media-statement-archive",
+   "name": "DIRCO Media Statement category archive",
+   "url": "https://dirco.gov.za/media-statement/",
+   "extra_urls": [
+    "https://dirco.gov.za/media-statement/page/2/",
+    "https://dirco.gov.za/media-statement/page/3/",
+    "https://dirco.gov.za/media-statement/page/4/"
+   ],
+   "format": "HTML",
+   "cadence": "daily",
+   "used_in": "wave2",
+   "last_checked": "2026-12-29",
+   "http_status": 200,
+   "status": "ok",
+   "unavailable_reason": null,
+   "notes": "Category archive of DIRCO media statements and joint communiqués, 500 posts per page."
+  },
+  {
+   "id": "un-c1-80-inf3-add1",
+   "name": "UN First Committee, 80th session: sponsors and voting intentions (A/C.1/80/INF/3/Add.1)",
+   "url": "https://documents.un.org/api/symbol/access?s=A/C.1/80/INF/3/Add.1&l=en&t=pdf",
+   "extra_urls": [],
+   "format": "PDF",
+   "cadence": "yearly",
+   "used_in": "wave2",
+   "last_checked": "2026-12-29",
+   "http_status": 200,
+   "status": "ok",
+   "unavailable_reason": null,
+   "notes": "Secretariat addendum listing co-sponsors, voting results and voting intentions, including country lists."
+  },
+  {
+   "id": "un-c2-80-inf1-add1",
+   "name": "UN Second Committee, 80th session: sponsors and voting intentions (A/C.2/80/INF/1/Add.1)",
+   "url": "https://documents.un.org/api/symbol/access?s=A/C.2/80/INF/1/Add.1&l=en&t=pdf",
+   "extra_urls": [],
+   "format": "PDF",
+   "cadence": "yearly",
+   "used_in": "wave2",
+   "last_checked": "2026-12-29",
+   "http_status": 200,
+   "status": "ok",
+   "unavailable_reason": null,
+   "notes": "Secretariat addendum listing sponsors, voting results and voting intentions, including country lists."
+  },
+  {
+   "id": "un-c4-80-inf3-add1",
+   "name": "UN Fourth Committee, 80th session: sponsors and voting intentions (A/C.4/80/INF/3/Add.1)",
+   "url": "https://documents.un.org/api/symbol/access?s=A/C.4/80/INF/3/Add.1&l=en&t=pdf",
+   "extra_urls": [],
+   "format": "PDF",
+   "cadence": "yearly",
+   "used_in": "wave2",
+   "last_checked": "2026-12-29",
+   "http_status": 200,
+   "status": "ok",
+   "unavailable_reason": null,
+   "notes": "Secretariat addendum listing co-sponsors, voting results and voting intentions, including country lists."
+  },
+  {
+   "id": "un-c2-81-inf1-add1",
+   "name": "UN Second Committee, 81st session: sponsors and voting intentions (A/C.2/81/INF/1/Add.1)",
+   "url": "https://documents.un.org/api/symbol/access?s=A/C.2/81/INF/1/Add.1&l=en&t=pdf",
+   "extra_urls": [],
+   "format": "PDF",
+   "cadence": "yearly",
+   "used_in": "wave2",
+   "last_checked": "2026-12-29",
+   "http_status": 200,
+   "status": "ok",
+   "unavailable_reason": null,
+   "notes": "Secretariat addendum listing sponsors, voting results and voting intentions, including country lists."
+  },
+  {
+   "id": "un-a-80-pv2",
+   "name": "UN General Assembly, 80th session, 2nd plenary meeting (A/80/PV.2)",
+   "url": "https://documents.un.org/api/symbol/access?s=A/80/PV.2&l=en&t=pdf",
+   "extra_urls": [],
+   "format": "PDF",
+   "cadence": "yearly",
+   "used_in": "wave2",
+   "last_checked": "2026-12-29",
+   "http_status": 200,
+   "status": "ok",
+   "unavailable_reason": null,
+   "notes": "Verbatim record of the plenary meeting."
+  },
+  {
+   "id": "un-a-80-pv3",
+   "name": "UN General Assembly, 80th session, 3rd plenary meeting (A/80/PV.3)",
+   "url": "https://documents.un.org/api/symbol/access?s=A/80/PV.3&l=en&t=pdf",
+   "extra_urls": [],
+   "format": "PDF",
+   "cadence": "yearly",
+   "used_in": "wave2",
+   "last_checked": "2026-12-29",
+   "http_status": 200,
+   "status": "ok",
+   "unavailable_reason": null,
+   "notes": "Verbatim record of the plenary meeting."
+  },
+  {
+   "id": "un-digital-library-voting-4096559",
+   "name": "UN Digital Library voting data record 4096559 (A/RES/80/209)",
+   "url": "https://digitallibrary.un.org/oai2d?verb=GetRecord&metadataPrefix=marcxml&identifier=oai:digitallibrary.un.org:4096559",
+   "extra_urls": [],
+   "format": "MARCXML",
+   "cadence": "yearly",
+   "used_in": "wave2",
+   "last_checked": "2026-12-29",
+   "http_status": 200,
+   "status": "ok",
+   "unavailable_reason": null,
+   "notes": "Voting data record for General Assembly resolution 80/209, read through the UN Digital Library OAI-PMH service."
+  },
+  {
+   "id": "un-digital-library-voting-4136242",
+   "name": "UN Digital Library voting data record 4136242 (A/RES/81/141)",
+   "url": "https://digitallibrary.un.org/oai2d?verb=GetRecord&metadataPrefix=marcxml&identifier=oai:digitallibrary.un.org:4136242",
+   "extra_urls": [],
+   "format": "MARCXML",
+   "cadence": "yearly",
+   "used_in": "wave2",
+   "last_checked": "2026-12-29",
+   "http_status": 200,
+   "status": "ok",
+   "unavailable_reason": null,
+   "notes": "Voting data record for General Assembly resolution 81/141, read through the UN Digital Library OAI-PMH service."
+  },
+  {
+   "id": "un-c3-80-sr42",
+   "name": "UN Third Committee, 80th session, summary record of the 42nd meeting (A/C.3/80/SR.42)",
+   "url": "https://documents.un.org/api/symbol/access?s=A/C.3/80/SR.42&l=en&t=pdf",
+   "extra_urls": [],
+   "format": "PDF",
+   "cadence": "yearly",
+   "used_in": "wave2",
+   "last_checked": "2026-12-29",
+   "http_status": 200,
+   "status": "ok",
+   "unavailable_reason": null,
+   "notes": "Summary record listing the countries voting in favour, against and abstaining in recorded votes."
+  },
+  {
+   "id": "un-c3-80-sr43",
+   "name": "UN Third Committee, 80th session, summary record of the 43rd meeting (A/C.3/80/SR.43)",
+   "url": "https://documents.un.org/api/symbol/access?s=A/C.3/80/SR.43&l=en&t=pdf",
+   "extra_urls": [],
+   "format": "PDF",
+   "cadence": "yearly",
+   "used_in": "wave2",
+   "last_checked": "2026-12-29",
+   "http_status": 200,
+   "status": "ok",
+   "unavailable_reason": null,
+   "notes": "Summary record listing the countries voting in favour, against and abstaining in recorded votes."
+  },
+  {
+   "id": "un-c3-80-sr52",
+   "name": "UN Third Committee, 80th session, summary record of the 52nd meeting (A/C.3/80/SR.52)",
+   "url": "https://documents.un.org/api/symbol/access?s=A/C.3/80/SR.52&l=en&t=pdf",
+   "extra_urls": [],
+   "format": "PDF",
+   "cadence": "yearly",
+   "used_in": "wave2",
+   "last_checked": "2026-12-29",
+   "http_status": 200,
+   "status": "ok",
+   "unavailable_reason": null,
+   "notes": "Summary record listing the countries voting in favour, against and abstaining in a recorded vote."
+  },
+  {
+   "id": "un-a-80-568",
+   "name": "UN Fifth Committee, 80th session, report (A/80/568)",
+   "url": "https://documents.un.org/api/symbol/access?s=A/80/568&l=en&t=pdf",
+   "extra_urls": [],
+   "format": "PDF",
+   "cadence": "yearly",
+   "used_in": "wave2",
+   "last_checked": "2026-12-29",
+   "http_status": 200,
+   "status": "ok",
+   "unavailable_reason": null,
+   "notes": "Report of the Fifth Committee listing the countries voting in favour, against and abstaining in recorded votes."
+  },
+  {
+   "id": "un-a-80-568-add1",
+   "name": "UN Fifth Committee, 80th session, report, first resumed part (A/80/568/Add.1)",
+   "url": "https://documents.un.org/api/symbol/access?s=A/80/568/Add.1&l=en&t=pdf",
+   "extra_urls": [
+    "https://documents.un.org/api/symbol/access?s=A/C.5/80/SR.27&l=en&t=pdf"
+   ],
+   "format": "PDF",
+   "cadence": "yearly",
+   "used_in": "wave2",
+   "last_checked": "2026-12-29",
+   "http_status": 200,
+   "status": "ok",
+   "unavailable_reason": null,
+   "notes": "Report of the Fifth Committee listing the countries voting in favour, against and abstaining in recorded votes. The date of the 27th meeting (27 March 2026) is taken from its summary record A/C.5/80/SR.27, linked here."
+  },
+  {
+   "id": "un-a-80-568-add2",
+   "name": "UN Fifth Committee, 80th session, report, second resumed part (A/80/568/Add.2)",
+   "url": "https://documents.un.org/api/symbol/access?s=A/80/568/Add.2&l=en&t=pdf",
+   "extra_urls": [],
+   "format": "PDF",
+   "cadence": "yearly",
+   "used_in": "wave2",
+   "last_checked": "2026-12-29",
+   "http_status": 200,
+   "status": "ok",
+   "unavailable_reason": null,
+   "notes": "Report of the Fifth Committee listing the countries voting in favour, against and abstaining in recorded votes."
   }
  ]
 }

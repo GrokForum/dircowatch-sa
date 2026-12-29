@@ -24,6 +24,8 @@ PAGES = (
     ("/oversight/", "Oversight"),
     ("/leadership/", "Leadership"),
     ("/missions/", "Missions abroad"),
+    ("/statements/", "Statements"),
+    ("/votes/", "UN votes"),
     ("/sources/", "Sources"),
     ("/method/", "Method"),
     ("/privacy/", "Privacy"),
@@ -34,6 +36,8 @@ DATASETS = (
     ("oversight", "Parliamentary oversight"),
     ("leadership", "Leadership"),
     ("missions", "Missions abroad"),
+    ("statements", "Media statements timeline"),
+    ("unga_votes", "UN General Assembly votes"),
 )
 DESCRIPTION = ("A fact-first, zero-bias public record of South Africa's Department of International Relations "
                "and Cooperation (DIRCO) as an institution.")
@@ -41,7 +45,7 @@ ROBOTS_TXT = "User-agent: *\nDisallow: /\n"
 CSP = "default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'"
 SECTION_TEXT = {"country": "Countries and territories", "international_organisation": "International organisations", "other": "Other"}
 HEAD_TEXT = {"vacant": "Vacant", "not_listed": "Not listed"}
-USE_TEXT = {"wave1": "Used in this build", "wave2": "Planned for a later phase", "reference": "Reference"}
+USE_TEXT = {"wave1": "Used in this build", "wave2": "Wave 2", "reference": "Reference"}
 
 CSS = """body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.5;margin:0;color:#1b1b1b;background:#fff}
 .skip{position:absolute;left:-9999px}
@@ -153,6 +157,8 @@ def home_page(d: dict) -> str:
 <li><a href="/oversight/">Oversight</a>: {len(o['committee']['meetings'])} committee meetings and {len(o['questions']['items'])} parliamentary questions.</li>
 <li><a href="/leadership/">Leadership</a>: {len(d['leadership']['people'])} office holders.</li>
 <li><a href="/missions/">Missions abroad</a>: {len(missions)} listings across {len(m['entries'])} entries; {vacant} head posts marked vacant.</li>
+<li><a href="/statements/">Statements</a>: {len(d['statements']['items'])} DIRCO media statements and joint communiqués from {e(d['statements']['period_start'])} to {e(d['statements']['period_end'])}.</li>
+<li><a href="/votes/">UN votes</a>: {len(d['unga_votes']['votes'])} recorded General Assembly votes with South Africa's position.</li>
 <li><a href="/sources/">Sources</a>: {len(d['sources']['sources'])} registered, {unavailable} unavailable.</li>
 </ul>"""
 
@@ -248,6 +254,46 @@ def missions_page(m: dict) -> str:
     return "\n".join(parts)
 
 
+
+def statements_page(s: dict) -> str:
+    rows = []
+    for item in s["items"]:
+        src = link(item["source_url"], "DIRCO statement")
+        if item["document_url"]:
+            src += " · " + link(item["document_url"], "Attached PDF")
+        rows.append((e(item["date"]), e(item["title"]), e(item["kind"]), label(item["label"]), src))
+    return (f"<h1>Statements</h1><p>{e(s['coverage_note'])}</p>"
+            f"<p>{len(s['items'])} statements from {e(s['period_start'])} to {e(s['period_end'])}. "
+            f"Archive: {link(s['source_url'], 'DIRCO Media Statement category')}.</p>"
+            + table(("Date", "Title", "Type", "Label", "Source"), rows))
+
+
+def votes_page(v: dict) -> str:
+    counts = Counter(x["south_africa"] for x in v["votes"])
+    summary = table(("South Africa", "Recorded votes"), [(e(k), str(counts[k])) for k in ("In favour", "Against", "Abstaining", "Not listed") if counts[k]])
+    rows = []
+    for x in v["votes"]:
+        listed = f"{x['listed_in_favour']}-{x['listed_against']}-{x['listed_abstaining']}"
+        note = f"<br>{e(x['note'])}" if x["note"] else ""
+        part = "" if x["vote_part"] == "Whole proposal" else f"<br>{e(x['vote_part'])}"
+        rows.append((
+            e(x["date"]),
+            e(f"{x['session']} · {x['body']}"),
+            e(x["proposal"]) + part,
+            e(x["title"]),
+            e(x["outcome"]),
+            e(x["printed_tally"]),
+            e(listed),
+            e(x["south_africa"]),
+            label(x["label"]),
+            link(x["source_url"], x["source_id"]) + note,
+        ))
+    return (f"<h1>UN General Assembly votes</h1><p>{e(v['coverage_note'])}</p>"
+            f"<p>{len(v['votes'])} recorded votes. Tallies are shown as printed by the source, in the order in favour, against, abstaining, except where a note says the printed or stated figures are reversed. The listed counts are the countries named in the source lists.</p>"
+            + summary
+            + table(("Date", "Session and body", "Proposal", "Title", "Outcome", "Printed tally", "Listed counts", "South Africa", "Label", "Source"), rows))
+
+
 def sources_page(s: dict) -> str:
     rows = []
     for src in s["sources"]:
@@ -282,6 +328,8 @@ def method_page(d: dict) -> str:
 <li>Committee meetings: all listed from {e(o['committee']['period_start'])} to {e(o['committee']['period_end'])}.</li>
 <li>Parliamentary questions: all listed from {e(o['questions']['period_start'])} to {e(o['questions']['period_end'])}.</li>
 <li>Leadership and missions: every entry on the department's leadership page and missions list on the date checked.</li>
+<li>Statements: every post in the DIRCO Media Statement category archive dated in 2026, including joint communiqués in that archive. Media invites, media advisories and media alerts are not included.</li>
+<li>UN votes: every recorded vote in the official UN documents named on the <a href="/votes/">UN votes</a> page. Votes whose country lists could not be read are left out, not estimated.</li>
 </ul>
 <p>Audit and governance findings are the audit opinion, material irregularity and compliance matters stated in the Annual Report. The diplomatic and service activity list is a set of examples from the same report and is not exhaustive.</p>
 <h2>Findings and explanations</h2>
@@ -365,6 +413,8 @@ def build(out: Path = DEFAULT_OUT, data_dir: Path = DATA_DIR) -> Path:
         "/oversight/": oversight_page(d["oversight"]),
         "/leadership/": leadership_page(d["leadership"]),
         "/missions/": missions_page(d["missions"]),
+        "/statements/": statements_page(d["statements"]),
+        "/votes/": votes_page(d["unga_votes"]),
         "/sources/": sources_page(d["sources"]),
         "/method/": method_page(d),
         "/privacy/": privacy_page(),

@@ -353,12 +353,99 @@ def validate_missions(doc):
     return c.errors
 
 
+
+STATEMENT_KINDS = {"Media statement", "Joint communiqué"}
+VOTE_STAGES = {"Committee", "Plenary"}
+SA_POSITIONS = {"In favour", "Against", "Abstaining", "Not listed"}
+TALLY_RE = re.compile(r"^\d+-\d+-\d+$")
+VOTE_ID_RE = re.compile(r"^V\d{3}$")
+
+
+def validate_statements(doc):
+    c = Checker("statements.json")
+    if not c.head(doc, "dircowatch.statements/v1", ("source_id", "source_url", "period_start", "period_end", "coverage_note", "items")):
+        return c.errors
+    c.text(doc["source_id"], ".source_id")
+    c.url(doc["source_url"], ".source_url")
+    c.text(doc["coverage_note"], ".coverage_note")
+    start, end = _period(c, doc, "")
+    urls = set()
+    prev = None
+    for w, item in c.items(doc["items"], ".items"):
+        if not c.obj(item, w, ("date", "title", "kind", "document_url", "label", "source_id", "source_url")):
+            continue
+        c.date(item["date"], f"{w}.date")
+        if isinstance(item["date"], str) and not start <= item["date"] <= end:
+            c.err(w, "date outside the covered period")
+        if isinstance(item["date"], str) and prev is not None and item["date"] > prev:
+            c.err(w, "items are not in newest-first order")
+        if isinstance(item["date"], str):
+            prev = item["date"]
+        c.text(item["title"], f"{w}.title")
+        c.one_of(item["kind"], f"{w}.kind", STATEMENT_KINDS)
+        if item["document_url"] is not None:
+            c.url(item["document_url"], f"{w}.document_url")
+        c.label(item["label"], f"{w}.label")
+        c.text(item["source_id"], f"{w}.source_id")
+        c.url(item["source_url"], f"{w}.source_url")
+        if item["source_url"] in urls:
+            c.err(w, "duplicate source URL")
+        urls.add(item["source_url"])
+    return c.errors
+
+
+def validate_unga_votes(doc):
+    c = Checker("unga_votes.json")
+    if not c.head(doc, "dircowatch.unga_votes/v1", ("coverage_note", "votes")):
+        return c.errors
+    c.text(doc["coverage_note"], ".coverage_note")
+    ids = set()
+    keys = ("id", "session", "body", "stage", "date", "meeting", "agenda_item", "proposal", "title",
+            "vote_part", "outcome", "printed_tally", "listed_in_favour", "listed_against", "listed_abstaining",
+            "south_africa", "note", "label", "source_id", "source_url")
+    for w, v in c.items(doc["votes"], ".votes"):
+        if not c.obj(v, w, keys):
+            continue
+        if not isinstance(v["id"], str) or not VOTE_ID_RE.match(v["id"]):
+            c.err(w, "bad vote id")
+        elif v["id"] in ids:
+            c.err(w, "duplicate vote id")
+        ids.add(v["id"])
+        if isinstance(v["session"], bool) or not isinstance(v["session"], int) or v["session"] not in (80, 81):
+            c.err(w, "session must be 80 or 81")
+        c.text(v["body"], f"{w}.body")
+        c.one_of(v["stage"], f"{w}.stage", VOTE_STAGES)
+        c.date(v["date"], f"{w}.date")
+        for k in ("meeting", "agenda_item", "note"):
+            c.text(v[k], f"{w}.{k}", nullable=True)
+        for k in ("proposal", "title", "vote_part", "outcome", "source_id"):
+            c.text(v[k], f"{w}.{k}")
+        if not isinstance(v["printed_tally"], str) or not TALLY_RE.match(v["printed_tally"]):
+            c.err(w, "printed tally must be in favour-against-abstaining figures")
+        for k in ("listed_in_favour", "listed_against", "listed_abstaining"):
+            if isinstance(v[k], bool) or not isinstance(v[k], int) or v[k] < 0:
+                c.err(f"{w}.{k}", "expected a non-negative whole number")
+        c.one_of(v["south_africa"], f"{w}.south_africa", SA_POSITIONS)
+        c.label(v["label"], f"{w}.label")
+        c.url(v["source_url"], f"{w}.source_url")
+        listed = (v["listed_in_favour"], v["listed_against"], v["listed_abstaining"])
+        if isinstance(v["printed_tally"], str) and TALLY_RE.match(v["printed_tally"]) and all(isinstance(n, int) and not isinstance(n, bool) for n in listed):
+            printed = tuple(int(n) for n in v["printed_tally"].split("-"))
+            if printed != listed and printed != (listed[1], listed[0], listed[2]):
+                c.err(w, "printed tally does not match the listed country counts")
+            if printed != listed and not v["note"]:
+                c.err(w, "tally difference needs a note")
+    return c.errors
+
+
 VALIDATORS = {
     "sources.json": validate_sources,
     "audits_budget.json": validate_audits,
     "oversight.json": validate_oversight,
     "leadership.json": validate_leadership,
     "missions.json": validate_missions,
+    "statements.json": validate_statements,
+    "unga_votes.json": validate_unga_votes,
 }
 
 

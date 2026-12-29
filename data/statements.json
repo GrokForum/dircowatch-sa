@@ -1,0 +1,1037 @@
+{
+ "schema": "dircowatch.statements/v1",
+ "as_of": "2026-12-29",
+ "source_id": "dirco-media-statement-archive",
+ "source_url": "https://dirco.gov.za/media-statement/",
+ "period_start": "2026-01-03",
+ "period_end": "2026-12-28",
+ "coverage_note": "Every post in the DIRCO Media Statement category archive dated in 2026, from 3 January 2026 to 28 December 2026, checked on 29 December 2026. The archive lists 110 posts in the Media Statement category and 4 posts also in the Joint Communiqué category. Media invites, media advisories and media alerts listed elsewhere on the department site are not included. Titles are the titles on each post page. Eight posts have no text on the page and publish the statement as an attached PDF; those rows link the PDF.",
+ "items": [
+  {
+   "date": "2026-12-28",
+   "title": "South Africa condemns US military strikes against Cuba",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/south-africa-condemns-us-military-strikes-against-cuba/"
+  },
+  {
+   "date": "2026-12-26",
+   "title": "South Africa expresses grave concern over threats of the use of force against Cuba",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/south-africa-expresses-grave-concern-over-threats-of-the-use-of-force-against-cuba/"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "Luggage security for travellers to Seychelles",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/luggage-security-for-travellers-to-seychelles/"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "DIRCO provides ongoing support and updates to grieving families on Pakistan repatriation",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/dirco-provides-ongoing-support-and-updates-to-grieving-families-on-pakistan-repatriation/"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Minister Lamola describes High-Level Conference on Humanity in War as a success, calls for concrete action to ensure humanitarian access",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/minister-lamola-describes-high-level-conference-on-humanity-in-war-as-a-success-calls-for-concrete-action-to-ensure-humanitarian-access/"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "President Ramaphosa receives message of condolence from Prime Minister Sharif",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/president-ramaphosa-receives-message-of-condolence-from-prime-minister-sharif/"
+  },
+  {
+   "date": "2026-12-05",
+   "title": "South Africa confirms the tragic killing of two nationals at Reko Diq Mining Project in Pakistan",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/south-africa-confirms-the-tragic-killing-of-two-nationals-at-reko-diq-mining-project-in-pakistan/"
+  },
+  {
+   "date": "2026-12-05",
+   "title": "Minister Lamola to represent President Ramaphosa at High-Level Conference on Humanity in War in Jordan",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/minister-lamola-to-represent-president-ramaphosa-at-high-level-conference-on-humanity-in-war-in-jordan/"
+  },
+  {
+   "date": "2026-12-05",
+   "title": "President Ramaphosa to attend High-Level Conference on Humanity in War in Jordan",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/president-ramaphosa-to-attend-high-level-conference-on-humanity-in-war-in-jordan/"
+  },
+  {
+   "date": "2026-11-26",
+   "title": "United Kingdom and South Africa agree ambitious new programme of cooperation at the 14th Session of the UK-SA Bilateral Forum, London, 26 November 2026",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/united-kingdom-and-south-africa-agree-ambitious-new-programme-of-cooperation-at-the-14th-session-of-the-uk-sa-bilateral-forum-london-26-november-2026/"
+  },
+  {
+   "date": "2026-11-25",
+   "title": "Reported capture of a pilot in the eastern Democratic Republic of the Congo",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/reported-capture-of-a-pilot-in-the-eastern-democratic-republic-of-the-congo/"
+  },
+  {
+   "date": "2026-11-25",
+   "title": "Statement on the Cabinet Meeting of Wednesday, 25 November 2026",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/statement-on-the-cabinet-meeting-of-wednesday-25-november-2026/"
+  },
+  {
+   "date": "2026-11-19",
+   "title": "South Africa calls for the full implementation of the ICJ judgment in The Gambia v. Myanmar under the Genocide Convention",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/south-africa-calls-for-the-full-implementation-of-the-icj-judgment-in-the-gambia-v-myanmar-under-the-genocide-convention/"
+  },
+  {
+   "date": "2026-11-17",
+   "title": "Director-General of DIRCO meets the High Commissioner of the Federal Republic of Nigeria",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/director-general-of-dirco-meets-the-high-commissioner-of-the-federal-republic-of-nigeria/"
+  },
+  {
+   "date": "2026-11-16",
+   "title": "South Africa re-elected to the International Telecommunication Union Council",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/south-africa-re-elected-to-the-international-telecommunication-union-council/"
+  },
+  {
+   "date": "2026-11-14",
+   "title": "President Ramaphosa arrives in California for high-level artificial intelligence learning visit to Silicon Valley",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/president-ramaphosa-arrives-in-california-for-high-level-artificial-intelligence-learning-visit-to-silicon-valley/"
+  },
+  {
+   "date": "2026-11-13",
+   "title": "Minister Lamola leads South African delegation to critical AU financing session in Ghana",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/minister-lamola-leads-south-african-delegation-to-critical-au-financing-session-in-ghana/"
+  },
+  {
+   "date": "2026-11-10",
+   "title": "President Ramaphosa to receive Letters of Credence from Heads of Mission-Designate",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/president-ramaphosa-to-receive-letters-of-credence-from-heads-of-mission-designate-6/"
+  },
+  {
+   "date": "2026-11-04",
+   "title": "Communiqué of the Commonwealth Heads of Government Meeting (CHOGM) 2026, “Accelerating Partnerships and Investment for a Prosperous Commonwealth”, Antigua and Barbuda, from 1 to 4 November 2026",
+   "kind": "Joint communiqué",
+   "document_url": "https://dirco.gov.za/wp-content/uploads/2026/11/CHOGM-2026-FINAL-Communique.pdf",
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/communique-of-the-commonwealth-heads-of-government-meeting-chogm-2026-accelerating-partnerships-and-investment-for-a-prosperous-commonwealth-antigua-and-barbuda-from-1-to-4-nove/"
+  },
+  {
+   "date": "2026-10-30",
+   "title": "Minister Lamola appoints new Spokesperson",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/minister-lamola-appoints-new-spokesperson/"
+  },
+  {
+   "date": "2026-10-26",
+   "title": "South Africa sends condolences to Jordan following violent attack on a church in Karak Governorate",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/south-africa-sends-condolences-to-jordan-following-violent-attack-on-a-church-in-karak-governorate/"
+  },
+  {
+   "date": "2026-10-26",
+   "title": "President Ramaphosa congratulates President Lula on his re-election",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/president-ramaphosa-congratulates-president-lula-on-his-re-election/"
+  },
+  {
+   "date": "2026-10-16",
+   "title": "South Africa joins other countries in rejecting Colombia’s inauguration of its embassy in Jerusalem",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/south-africa-joins-other-countries-in-rejecting-colombias-inauguration-of-its-embassy-in-jerusalem/"
+  },
+  {
+   "date": "2026-10-16",
+   "title": "DIRCO 04-2026/2027 – Catering Services Panel: fraudulent communication",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/dirco-04-2026-2027-catering-services-panel-fraudulent-communication/"
+  },
+  {
+   "date": "2026-10-15",
+   "title": "South Africa notes with serious concern the renewed attacks in the Red Sea region",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/south-africa-notes-with-serious-concern-the-renewed-attacks-in-the-red-sea-region/"
+  },
+  {
+   "date": "2026-10-09",
+   "title": "Department of International Relations and Cooperation congratulates Judge Navanethem Pillay as Laureate of the 2026 Nobel Peace Prize",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/department-of-international-relations-and-cooperation-congratulates-judge-navanethem-pillay-as-laureate-of-the-2026-nobel-peace-prize/"
+  },
+  {
+   "date": "2026-10-09",
+   "title": "President Ramaphosa congratulates Justice Navi Pillay as Laureate of the 2026 Nobel Peace Prize",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/president-ramaphosa-congratulates-justice-navi-pillay-as-laureate-of-the-2026-nobel-peace-prize/"
+  },
+  {
+   "date": "2026-10-07",
+   "title": "South African national released from captivity in Mozambique",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/south-african-national-released-from-captivity-in-mozambique/"
+  },
+  {
+   "date": "2026-10-07",
+   "title": "President Ramaphosa meets President Salva Kiir of South Sudan",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/president-ramaphosa-meets-president-salva-kiir-of-south-sudan/"
+  },
+  {
+   "date": "2026-10-06",
+   "title": "Joint Communiqué of the 11th South Africa–New Zealand Senior Officials’ Meeting, in Pretoria, Republic of South Africa",
+   "kind": "Joint communiqué",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/joint-communique-of-the-11th-south-africa-new-zealand-senior-officials-meeting-in-pretoria-republic-of-south-africa/"
+  },
+  {
+   "date": "2026-10-03",
+   "title": "President Ramaphosa arrives in Egypt to lead SADC participation at the African Union Mid-Year Coordination Meeting",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/president-ramaphosa-arrives-in-egypt-to-lead-sadc-participation-at-the-african-union-mid-year-coordination-meeting/"
+  },
+  {
+   "date": "2026-10-01",
+   "title": "President Ramaphosa to lead SADC participation at the African Union Mid-Year Coordination Meeting",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/president-ramaphosa-to-lead-sadc-participation-at-the-african-union-mid-year-coordination-meeting/"
+  },
+  {
+   "date": "2026-09-28",
+   "title": "President Ramaphosa convenes virtual AU C5 Meeting on South Sudan",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/president-ramaphosa-convenes-virtual-au-c5-meeting-on-south-sudan/"
+  },
+  {
+   "date": "2026-09-27",
+   "title": "South Africa welcomes the Promotion Mission of the African Commission on Human and Peoples’ Rights",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/south-africa-welcomes-the-promotion-mission-of-the-african-commission-on-human-and-peoples-rights/"
+  },
+  {
+   "date": "2026-09-23",
+   "title": "Full Statement on the Cabinet Meeting of 23 September 2026",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/full-statement-on-the-cabinet-meeting-of-23-september-2026/"
+  },
+  {
+   "date": "2026-09-23",
+   "title": "Joint Statement of the Global Initiative to Galvanise Political Commitment to International Humanitarian Law (The Global Initiative)",
+   "kind": "Media statement",
+   "document_url": "https://dirco.gov.za/wp-content/uploads/2026/09/Joint-Statement-23-Sept-2026-final-at-17-September.pdf",
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/joint-statement-of-the-global-initiative-to-galvanise-political-commitment-to-international-humanitarian-law-the-global-initiative/"
+  },
+  {
+   "date": "2026-09-16",
+   "title": "South Africa urges respect for democracy and sovereignty following latest US statements on domestic policy",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/south-africa-urges-respect-for-democracy-and-sovereignty-following-latest-us-statements-on-domestic-policy/"
+  },
+  {
+   "date": "2026-09-12",
+   "title": "New Delhi Declaration: Building for Resilience, Innovation, Cooperation and Sustainability, New Delhi, India, 12 September 2026",
+   "kind": "Media statement",
+   "document_url": "https://dirco.gov.za/wp-content/uploads/2026/09/New-Delhi-Declaration-2026.pdf",
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/new-delhi-declaration-building-for-resilience-innovation-cooperation-and-sustainability-new-delhi-india-12-september-2026/"
+  },
+  {
+   "date": "2026-09-11",
+   "title": "President Ramaphosa arrives in India for the 18th BRICS Summit",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/president-ramaphosa-arrives-in-india-for-the-18th-brics-summit/"
+  },
+  {
+   "date": "2026-09-10",
+   "title": "Update on the Nepal flash floods",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/update-on-the-nepal-flash-floods/"
+  },
+  {
+   "date": "2026-09-09",
+   "title": "President Ramaphosa to participate in 18th BRICS Summit in India",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/president-ramaphosa-to-participate-in-18th-brics-summit-in-india/"
+  },
+  {
+   "date": "2026-09-08",
+   "title": "SADC Chairperson President Ramaphosa extends condolences to President Hassan of Tanzania",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/sadc-chairperson-president-ramaphosa-extends-condolences-to-president-hassan-of-tanzania/"
+  },
+  {
+   "date": "2026-09-06",
+   "title": "King Misuzulu’s attendance at the SADC Summit",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/king-misuzulus-attendance-at-the-sadc-summit/"
+  },
+  {
+   "date": "2026-09-02",
+   "title": "Minister Lamola’s condolence message following the passing of Ambassador MKJ Nkosi",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/minister-lamolas-condolence-message-following-the-passing-of-ambassador-mkj-nkosi/"
+  },
+  {
+   "date": "2026-09-02",
+   "title": "Outcome of Consultations with SA High Commissioner to India on Haridwar Event",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/outcome-of-consultations-with-sa-high-commissioner-to-india-on-haridwar-event/"
+  },
+  {
+   "date": "2026-08-28",
+   "title": "South Africa submits dossier to the ICJ on Israel’s non-compliance with Provisional Measures Orders",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/south-africa-submits-dossier-to-the-icj-on-israels-non-compliance-with-provisional-measures-orders/"
+  },
+  {
+   "date": "2026-08-26",
+   "title": "Full Statement on the Cabinet Meeting of Wednesday, 26 August 2026",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/full-statement-on-the-cabinet-meeting-of-wednesday-26-august-2026/"
+  },
+  {
+   "date": "2026-08-17",
+   "title": "Communiqué of the 46th Ordinary Summit of SADC Heads of State and Government, Durban, Republic of South Africa, 17 August 2026",
+   "kind": "Joint communiqué",
+   "document_url": "https://dirco.gov.za/wp-content/uploads/2026/08/Communique-of-the-46th-SADC-Summit-Durban-South-Africa.pdf",
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/communique-of-the-46th-ordinary-summit-of-sadc-heads-of-state-and-government-durban-republic-of-south-africa-17-august-2026/"
+  },
+  {
+   "date": "2026-08-13",
+   "title": "President Cyril Ramaphosa – SADC Public Engagement Diary, 14 to 17 August 2026",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/president-cyril-ramaphosa-sadc-public-engagement-diary-14-to-17-august-2026/"
+  },
+  {
+   "date": "2026-07-30",
+   "title": "South Africa reaffirms support for a continental dialogue on migration",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/south-africa-reaffirms-support-for-a-continental-dialogue-on-migration/"
+  },
+  {
+   "date": "2026-07-29",
+   "title": "Full Statement on the Cabinet Meeting of 29 July 2026",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/full-statement-on-the-cabinet-meeting-of-29-july-2026/"
+  },
+  {
+   "date": "2026-07-27",
+   "title": "South Africa continues diplomatic engagements with Nigeria on migration, governance, and regional security",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/south-africa-continues-diplomatic-engagements-with-nigeria-on-migration-governance-and-regional-security/"
+  },
+  {
+   "date": "2026-07-23",
+   "title": "DIRCO reaffirms commitment to Pan-African solidarity, rule of law, and continental dialogue on migration following ECOWAS Communiqué",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/dirco-reaffirms-commitment-to-pan-african-solidarity-rule-of-law-and-continental-dialogue-on-migration-following-ecowas-communique/"
+  },
+  {
+   "date": "2026-07-17",
+   "title": "Joint Communiqué of the Fourth Session of the South Africa-Namibia Bi-National Commission (BNC), Pretoria, South Africa, 17 July 2026",
+   "kind": "Joint communiqué",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/joint-communique-of-the-fourth-session-of-the-south-africa-namibia-bi-national-commission-bnc-pretoria-south-africa-17-july-2026/"
+  },
+  {
+   "date": "2026-07-13",
+   "title": "President Ramaphosa mourns passing of former Amir of Qatar His Highness Sheikh Hamad Bin Khalifa Al Athani",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/president-ramaphosa-mourns-passing-of-former-amir-of-qatar-his-highness-sheikh-hamad-bin-khalifa-al-athani/"
+  },
+  {
+   "date": "2026-07-09",
+   "title": "President Ramaphosa to undertake Official Visit to France",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/president-ramaphosa-to-undertake-official-visit-to-france/"
+  },
+  {
+   "date": "2026-07-01",
+   "title": "Full Statement on the Cabinet Meeting of 1 July 2026",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/full-statement-on-the-cabinet-meeting-of-1-july-2026/"
+  },
+  {
+   "date": "2026-07-01",
+   "title": "President Ramaphosa to undertake an African Union Solidarity Visit to the Democratic Republic of Congo",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/president-ramaphosa-to-undertake-an-african-union-solidarity-visit-to-the-democratic-republic-of-congo/"
+  },
+  {
+   "date": "2026-06-26",
+   "title": "President Ramaphosa to undertake Working Visit to France",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/president-ramaphosa-to-undertake-working-visit-to-france/"
+  },
+  {
+   "date": "2026-06-26",
+   "title": "Deputy President Mashatile concludes Working Visit to the People’s Republic of China",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/deputy-president-mashatile-concludes-working-visit-to-the-peoples-republic-of-china/"
+  },
+  {
+   "date": "2026-06-25",
+   "title": "Non-alignment must not be conflated with neutrality",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/non-alignment-must-not-be-conflated-with-neutrality/"
+  },
+  {
+   "date": "2026-06-24",
+   "title": "Deputy Minister Moraka holds Bilateral Meeting with Iran’s Deputy Minister of Foreign Affairs responsible for the Iranian Foreign Ministry’s Institute for Political and International Studies",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/deputy-minister-moraka-holds-bilateral-meeting-with-irans-deputy-minister-of-foreign-affairs-responsible-for-the-iranian-foreign-ministrys-institute-for-political-and-international-s/"
+  },
+  {
+   "date": "2026-06-20",
+   "title": "Deputy President Mashatile arrives in the People’s Republic of China on a Working Visit",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/deputy-president-mashatile-arrives-in-the-peoples-republic-of-china-on-a-working-visit/"
+  },
+  {
+   "date": "2026-06-19",
+   "title": "Deputy President Mashatile to undertake a Working Visit to the People’s Republic of China",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/deputy-president-mashatile-to-undertake-a-working-visit-to-the-peoples-republic-of-china/"
+  },
+  {
+   "date": "2026-06-18",
+   "title": "South Africa welcomes the signing of a Memorandum of Understanding between the United States of America and the Islamic Republic of Iran",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/south-africa-welcomes-the-signing-of-a-memorandum-of-understanding-between-the-united-states-of-america-and-the-islamic-republic-of-iran/"
+  },
+  {
+   "date": "2026-06-13",
+   "title": "Deputy Minister Botes hosts roundtable discussions on South Africa’s solidarity work",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/deputy-minister-botes-hosts-roundtable-discussions-on-south-africas-solidarity-work/"
+  },
+  {
+   "date": "2026-06-03",
+   "title": "Statement on the Cabinet Meeting of 3 June 2026 and the Special Cabinet Meeting of 13 May 2026",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/statement-on-the-cabinet-meeting-of-3-june-2026-and-the-special-cabinet-meeting-of-13-may-2026/"
+  },
+  {
+   "date": "2026-05-27",
+   "title": "Deputy President Mashatile to undertake Working Visit to the Republic of India",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/deputy-president-mashatile-to-undertake-working-visit-to-the-republic-of-india/"
+  },
+  {
+   "date": "2026-05-24",
+   "title": "SADC Ministers of Foreign Affairs Retreat, Kruger National Park – Mpumalanga, Republic of South Africa, Skukuza Outcome Statement, 22–24 May 2026",
+   "kind": "Media statement",
+   "document_url": "https://dirco.gov.za/wp-content/uploads/2026/05/EN-Final-Statement-of-the-SADC-Ministers-of-Foriegn-Affairs-Retreat-24-May-2026.pdf",
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/sadc-ministers-of-foreign-affairs-retreat-kruger-national-park-mpumalanga-republic-of-south-africa-skukuza-outcome-statement-22-24-may-2026/"
+  },
+  {
+   "date": "2026-05-22",
+   "title": "Explanatory Note on the United Nations General Assembly (UNGA) Resolution – International Court of Justice (ICJ) Advisory Opinion on the Obligations of States in respect of Climate Change",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/explanatory-note-on-the-united-nations-general-assembly-unga-resolution-international-court-of-justice-icj-advisory-opinion-on-the-obligations-of-states-in-respect-of-climate-change/"
+  },
+  {
+   "date": "2026-05-21",
+   "title": "Statement on the situation regarding the return of South African Global Sumud Flotilla Activists abducted by the Israeli Government",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/statement-on-the-situation-regarding-the-return-of-south-african-global-sumud-flotilla-activists-abducted-by-the-israeli-government/"
+  },
+  {
+   "date": "2026-05-20",
+   "title": "Africa CDC strengthens the capacity and capability of Africa’s public health institutions as well as partnerships to detect and respond quickly and effectively to disease threats and outbreaks, based on data-driven interventions and programmes",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/africa-cdc-strengthens-the-capacity-and-capability-of-africas-public-health-institutions-as-well-as-partnerships-to-detect-and-respond-quickly-and-effectively-to-disease-threats-and-outbreaks/"
+  },
+  {
+   "date": "2026-05-19",
+   "title": "South Africa condemns Israel’s illegal abduction of South African nationals participating in the Global Sumud Flotilla bound for Gaza",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/south-africa-condemns-israels-illegal-abduction-of-south-african-nationals-participating-in-the-global-sumud-flotilla-bound-for-gaza/"
+  },
+  {
+   "date": "2026-05-19",
+   "title": "President Ramaphosa to undertake State Visit to Republic of Botswana",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/president-ramaphosa-to-undertake-state-visit-to-republic-of-botswana/"
+  },
+  {
+   "date": "2026-05-15",
+   "title": "15th Annual Canada-South Africa Consultations",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/15th-annual-canada-south-africa-consultations/"
+  },
+  {
+   "date": "2026-05-13",
+   "title": "SADC Ministers of Foreign Affairs to Chart a Unified Regional Response to Global Geopolitical Shifts",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/sadc-ministers-of-foreign-affairs-to-chart-a-unified-regional-response-to-global-geopolitical-shifts/"
+  },
+  {
+   "date": "2026-05-12",
+   "title": "Minister Lamola arrives in New Delhi, India for the High-Level BRICS Ministerial Meeting",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/minister-lamola-arrives-in-new-delhi-india-for-the-high-level-brics-ministerial-meeting/"
+  },
+  {
+   "date": "2026-05-11",
+   "title": "President Ramaphosa mourns passing of former President of Botswana His Excellency Festus Gontebanye Mogae",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/president-ramaphosa-mourns-passing-of-former-president-of-botswana-his-excellency-festus-gontebanye-mogae/"
+  },
+  {
+   "date": "2026-05-08",
+   "title": "South Africa’s response to the request by the Republic of Ghana for a debate at the AU on the “Xenophobic Attacks in the Republic of South Africa against African Nationals”",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/south-africas-response-to-the-request-by-the-republic-of-ghana-for-a-debate-at-the-au-on-the-xenophobic-attacks-in-the-republic-of-south-africa-against-african-nationals/"
+  },
+  {
+   "date": "2026-05-06",
+   "title": "Statement on the Cabinet Meeting of Wednesday, 6 May 2026",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/statement-on-the-cabinet-meeting-of-wednesday-6-may-2026/"
+  },
+  {
+   "date": "2026-04-30",
+   "title": "Joint Statement by the Foreign Ministers of Türkiye, Bangladesh, Brazil, Colombia, Jordan, Libya, Malaysia, Maldives, Mauritania, Pakistan, South Africa, and Spain regarding the Israeli assaults on the Global Sumud Flotilla, 30 April 2026",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/joint-statement-by-the-foreign-ministers-of-turkiye-bangladesh-brazil-colombia-jordan-libya-malaysia-maldives-mauritania-pakistan-south-africa-and-spain-regarding-the-israeli-assaults-on-th/"
+  },
+  {
+   "date": "2026-04-29",
+   "title": "South Africa participates in the 11th Review Conference of the Nuclear Non-Proliferation Treaty at the UN",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/south-africa-participates-in-the-11th-review-conference-of-the-nuclear-non-proliferation-treaty-at-the-un/"
+  },
+  {
+   "date": "2026-04-20",
+   "title": "South Africa and Lesotho to co-launch the Senqu Bridge",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/south-africa-and-lesotho-to-co-launch-the-senqu-bridge/"
+  },
+  {
+   "date": "2026-04-13",
+   "title": "Joint Press Statement on the occasion of the 12th Meeting of the German-South African Bi-National Commission, Berlin, Germany, 13 April 2026",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/joint-press-statement-on-the-occasion-of-the-12th-meeting-of-the-german-south-african-bi-national-commission-berlin-germany-13-april-2026/"
+  },
+  {
+   "date": "2026-04-06",
+   "title": "President Ramaphosa to receive Letters of Credence from Heads of Mission-Designate",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/president-ramaphosa-to-receive-letters-of-credence-from-heads-of-mission-designate-5/"
+  },
+  {
+   "date": "2026-03-25",
+   "title": "Statement on the Cabinet Meeting of 25 March 2026, and Special Cabinet Meeting of 1 April 2026",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/statement-on-the-cabinet-meeting-of-25-march-2026-and-special-cabinet-meeting-of-1-april-2026/"
+  },
+  {
+   "date": "2026-03-20",
+   "title": "Deputy President Mashatile concludes a successful Bilateral Meeting with President Salva Kiir of South Sudan",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/deputy-president-mashatile-concludes-a-successful-bilateral-meeting-with-president-salva-kiir-of-south-sudan/"
+  },
+  {
+   "date": "2026-03-15",
+   "title": "South Africa notes Israel’s response filing to the ICJ",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/south-africa-notes-israels-response-filing-to-the-icj/"
+  },
+  {
+   "date": "2026-03-09",
+   "title": "South Africa to participate in the Commonwealth Foreign Affairs Ministers Retreat and the Commonwealth Foreign Affairs Ministers Meeting (CFAMM)",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/south-africa-to-participate-in-the-commonwealth-foreign-affairs-ministers-retreat-and-the-commonwealth-foreign-affairs-ministers-meeting-cfamm/"
+  },
+  {
+   "date": "2026-03-08",
+   "title": "President Ramaphosa arrives in Brazil on a State Visit",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/president-ramaphosa-arrives-in-brazil-on-a-state-visit/"
+  },
+  {
+   "date": "2026-03-07",
+   "title": "President Ramaphosa to strengthen Brazil ties on State Visit",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/president-ramaphosa-to-strengthen-brazil-ties-on-state-visit/"
+  },
+  {
+   "date": "2026-03-06",
+   "title": "South Africa expresses deep concern over the escalating crisis in the Gulf",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/south-africa-expresses-deep-concern-over-the-escalating-crisis-in-the-gulf/"
+  },
+  {
+   "date": "2026-03-04",
+   "title": "Evacuation of South African citizens from the conflict zone in the Middle East",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/evacuation-of-south-african-citizens-from-the-conflict-zone-in-the-middle-east/"
+  },
+  {
+   "date": "2026-03-04",
+   "title": "Advisory to South African expatriates, citizens and residents living in the Hashemite Kingdom of Jordan and the Republic of Iraq, 4 March 2026, 11:00 Jordan time",
+   "kind": "Media statement",
+   "document_url": "https://dirco.gov.za/wp-content/uploads/2026/03/Advisory-to-South-African-Expatriates-4-March-2026-v-1.pdf",
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/advisory-to-south-african-expatriates-citizens-and-residents-living-in-the-hashemite-kingdom-of-jordan-and-the-republic-of-iraq-4-march-2026-1100-jordan-time/"
+  },
+  {
+   "date": "2026-03-04",
+   "title": "Co-Chairs’ Statement: The Hague Group Meeting on Accountability and the Enforcement of International Law in Palestine, The Hague, 4 March 2026",
+   "kind": "Media statement",
+   "document_url": "https://dirco.gov.za/wp-content/uploads/2026/03/STATEMENT_THG_04MARCH—ENG.pdf",
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/co-chairs-statement-the-hague-group-meeting-on-accountability-and-the-enforcement-of-international-law-in-palestine-the-hague-4-march-2026/"
+  },
+  {
+   "date": "2026-03-02",
+   "title": "Security Advisory and Travel Readiness Guidance for South African citizens in the State of Israel",
+   "kind": "Media statement",
+   "document_url": "https://dirco.gov.za/wp-content/uploads/2026/03/ED02.03.2026-SECURITY-ADVISORY-AND-TRAVEL-READINESS-GUIDANCE-FOR-SOUTH-AFRICAN-CITIZENS-IN-ISRAEL.pdf",
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/security-advisory-and-travel-readiness-guidance-for-south-african-citizens-in-the-state-of-israel/"
+  },
+  {
+   "date": "2026-02-28",
+   "title": "President Ramaphosa calls for dialogue in the Middle East and condemns international law violations",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/president-ramaphosa-calls-for-dialogue-in-the-middle-east-and-condemns-international-law-violations/"
+  },
+  {
+   "date": "2026-02-26",
+   "title": "Minister Lamola meets with families of repatriated citizens",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/minister-lamola-meets-with-families-of-repatriated-citizens/"
+  },
+  {
+   "date": "2026-02-25",
+   "title": "Statement on the Cabinet Meeting of 25 February 2026",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/statement-on-the-cabinet-meeting-of-25-february-2026/"
+  },
+  {
+   "date": "2026-02-24",
+   "title": "President Ramaphosa welcomes return of South African men from Russian frontlines",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/president-ramaphosa-welcomes-return-of-south-african-men-from-russian-frontlines/"
+  },
+  {
+   "date": "2026-02-23",
+   "title": "South Africa promotes human rights and nuclear disarmament at UN Human Rights Council",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/south-africa-promotes-human-rights-and-nuclear-disarmament-at-un-human-rights-council/"
+  },
+  {
+   "date": "2026-02-19",
+   "title": "President Ramaphosa mourns passing of Palestinian diplomat Leila Shahid",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/president-ramaphosa-mourns-passing-of-palestinian-diplomat-leila-shahid/"
+  },
+  {
+   "date": "2026-02-17",
+   "title": "President Ramaphosa pays tribute to eminent human rights campaigner Dr Jesse Louis Jackson Sr",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/president-ramaphosa-pays-tribute-to-eminent-human-rights-campaigner-dr-jesse-louis-jackson-sr/"
+  },
+  {
+   "date": "2026-02-14",
+   "title": "President Ramaphosa arrives in Addis Ababa, Federal Democratic Republic of Ethiopia",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/president-ramaphosa-arrives-in-addis-ababa-federal-democratic-republic-of-ethiopia/"
+  },
+  {
+   "date": "2026-02-11",
+   "title": "Media Statement on South Africa’s election to the Peace and Security Council of the African Union",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/media-statement-on-south-africas-election-to-the-peace-and-security-council-of-the-african-union/"
+  },
+  {
+   "date": "2026-02-10",
+   "title": "President Ramaphosa discusses peace and South Africa-Russia cooperation with President Putin",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/president-ramaphosa-discusses-peace-and-south-africa-russia-cooperation-with-president-putin/"
+  },
+  {
+   "date": "2026-01-30",
+   "title": "Israeli Chargé d’Affaires declared Persona Non Grata",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/israeli-charge-daffaires-declared-persona-non-grata/"
+  },
+  {
+   "date": "2026-01-22",
+   "title": "The Global International Humanitarian Law Initiative to hold a High-Level Conference on Humanity in War in Jordan in 2026",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/the-global-international-humanitarian-law-initiative-to-hold-a-high-level-conference-on-humanity-in-war-in-jordan-in-2026/"
+  },
+  {
+   "date": "2026-01-16",
+   "title": "President Ramaphosa receives briefing from Madagascar",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/president-ramaphosa-receives-briefing-from-madagascar/"
+  },
+  {
+   "date": "2026-01-15",
+   "title": "South Africa calls for restraint and dialogue in Iran",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/south-africa-calls-for-restraint-and-dialogue-in-iran/"
+  },
+  {
+   "date": "2026-01-14",
+   "title": "Minister Lamola leads African Union C5 Visit to South Sudan",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/minister-lamola-leads-african-union-c5-visit-to-south-sudan/"
+  },
+  {
+   "date": "2026-01-12",
+   "title": "President Ramaphosa arrives in the United Arab Emirates for an Official Visit",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/president-ramaphosa-arrives-in-the-united-arab-emirates-for-an-official-visit/"
+  },
+  {
+   "date": "2026-01-11",
+   "title": "President Ramaphosa to undertake an Official Visit to the United Arab Emirates",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/president-ramaphosa-to-undertake-an-official-visit-to-the-united-arab-emirates/"
+  },
+  {
+   "date": "2026-01-03",
+   "title": "South Africa urges UN Security Council Session following unilateral military action in Venezuela",
+   "kind": "Media statement",
+   "document_url": null,
+   "label": "Proven",
+   "source_id": "dirco-media-statement-archive",
+   "source_url": "https://dirco.gov.za/south-africa-urges-un-security-council-session-following-unilateral-military-action-in-venezuela/"
+  }
+ ]
+}
