@@ -128,7 +128,7 @@ def test_spending_page(built):
 
 
 # SHA-256 of the whole sponsor section, including names, purposes, units, types and sources.
-PINNED_SPONSORS = "8fb7d216a85965cf4c31232afae1fda88989e47328417e54943629bc7c76fbfd"
+PINNED_SPONSORS = "93b7e9fb2547ebe574b5c3bc82242171d6abd8e05be4abe74a5541523cbbda79"
 
 
 def sponsor_digest(doc):

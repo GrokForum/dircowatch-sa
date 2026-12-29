@@ -49,3 +49,4 @@ Close the draft pull requests, or revert the merge commits. Git history is the r
 - **Page.** `pipeline/build_site.py` splits the summits table into G20 and other summits and places the sponsors table and a comparison with the NW97 total under G20. The method page names the source of the sponsor list. The comparison shows calculated sums of cash and in-kind receipts only to show the difference from NW97; receivables are excluded.
 - **Tests.** `tests/test_spending.py` pins the sponsor section and tests invalid data and altered rendered pages.
 - **Rollback.** Revert the commit that adds the sponsors. Licences, DRAFT status and `noindex, nofollow` stay unchanged.
+- **Correction (29 Dec 2026):** the excluded R60,000 "Various" in-kind entry on PDF page 400 is now attributed to Cotonou instead of Conakry, the pinned sponsor digest is updated, and the comparison with NW97 states that the difference includes the R1,968,000 in excluded entries.

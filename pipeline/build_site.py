@@ -204,7 +204,7 @@ def sponsors_section(s: dict) -> str:
     diff_text = ("Reported sponsorships higher by" if difference > 0 else
                  "Named sponsors higher by" if difference < 0 else "No difference")
     comp_rows.append((e(diff_text), f'<span class="num">{e(m(abs(difference)))}</span>',
-                      "Difference between the two figures above (calculated)"))
+                      f"Difference between the two figures above (calculated). This difference includes the {e(m(other))} in excluded entries."))
     notes = "".join(f"<li>{e(n)}</li>" for n in g["notes"])
     excluded = "; ".join(
         f'{e(r["name"])}: {e(money(r["amount_rand"]))} ({link(r["source_url"], "PDF page " + r["source_url"].rsplit("#page=", 1)[-1])})'
