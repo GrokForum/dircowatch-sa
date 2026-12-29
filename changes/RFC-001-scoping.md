@@ -1,10 +1,10 @@
 # RFC-001: DIRCO Watch SA repository scoping
 
 - **Date:** 28 Dec 2026
-- **Environment:** DEV (repository seed on `main`)
+- **Environment:** development.
 - **Status:** SUCCEEDED (repository seeded)
 - **Pre-change state:** new repository, no earlier commit.
-- **Owner GO:** GO DW-ALL (t1429u, 28 Dec 2026), covering DW-3 (create repositories) and DW-4 (Wave 1 scope and zero-bias mandate).
+- **Approval:** approved by the owner on 28 Dec 2026, covering the creation of the repositories, the initial scope and the zero-bias mandate.
 
 ## Goal
 
@@ -41,7 +41,7 @@ Git history. There is no earlier commit.
 
 ## Roadmap
 
-| Wave | Output |
+| Coverage | Output |
 |---|---|
-| Wave 1 | Source register; audits, budget, property, vacancies and performance; parliamentary oversight; leadership and missions abroad; method and privacy pages; draft site builder, gates and tests |
-| Wave 2 | Media statements timeline; UN General Assembly votes; treaties; diplomatic disputes log; cross-links to sister watch sites |
+| Initial coverage | Source register; audits, budget, property, vacancies and performance; parliamentary oversight; leadership and missions abroad; method and privacy pages; draft site builder, gates and tests |
+| Further coverage | Media statements timeline; UN General Assembly votes; treaties; diplomatic disputes log; cross-links to sister watch sites |

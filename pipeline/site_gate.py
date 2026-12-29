@@ -20,6 +20,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit
 
+import public_wording
 from data_schemas import ALLOWED_HOSTS
 from dw_common import (
     CHANGES_DIR,
@@ -43,7 +44,7 @@ PAGES = ("/", "/audits/", "/oversight/", "/leadership/", "/missions/", "/stateme
 HTML_PAGES = tuple(p.lstrip("/") + "index.html" for p in PAGES)
 NOT_FOUND_PAGE = "404.html"
 REQUIRED_FILES = HTML_PAGES + (NOT_FOUND_PAGE, "robots.txt", "sitemap.xml", "llms.txt", "manifest.json", "assets/site.css")
-# Standard footer notice (owner rule t70u, shared site kit RFC-WD-006).
+# Standard footer notice.
 FOOTER_NOTICE = ("E&OE. Findings are subject to the source data. Our methodology is published on the Method page. "
                  f"Report errors to {PRIVACY_EMAIL}; confirmed errors will be retracted.")
 WATCH_NETWORK_TEXT = "Part of the Watch network — watch.grokforum.site"
@@ -374,7 +375,15 @@ def check_sponsors(text: str, data_file: Path | None = None) -> list:
     return failures
 
 
-def check_site(site: Path = DEFAULT_SITE, changes_dir: Path = CHANGES_DIR) -> list:
+def check_site(site: Path = DEFAULT_SITE, changes_dir: Path = CHANGES_DIR,
+               repo_root: Path = ROOT) -> list:
+    failures = _check_site(site, changes_dir)
+    failures += public_wording.scan_tree(Path(site))
+    failures += public_wording.scan_repository(Path(repo_root))
+    return failures
+
+
+def _check_site(site: Path = DEFAULT_SITE, changes_dir: Path = CHANGES_DIR) -> list:
     site = Path(site)
     failures = check_changes(changes_dir)
     if not site.is_dir():

@@ -14,7 +14,7 @@ DIRCO Watch SA covers the department as an institution: leadership, missions abr
 
 ## Status
 
-Wave 1 adds the source register, the 2025/26 audit, budget and performance baseline, parliamentary oversight, and the leadership and missions directory. The generated site is a DRAFT and is not indexed.
+The site includes the source register, the 2025/26 audit, budget and performance baseline, parliamentary oversight, and the leadership and missions directory. The generated site is a DRAFT and is not indexed.
 
 ## Layout
 
