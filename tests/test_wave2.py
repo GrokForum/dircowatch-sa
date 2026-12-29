@@ -106,3 +106,12 @@ def test_new_sources_are_reachable_in_register():
                 "un-a-80-568-add1", "un-a-80-568-add2"):
         assert sources[sid]["status"] == "ok"
     assert popia_gate.check_tree(DATA) == []
+
+
+def test_vote_titles_have_no_layout_marker():
+    # A/C.1/80/INF/3/Add.1 prints a separate "OPEN" marker on its own line under three titles.
+    votes = load("unga_votes.json")["votes"]
+    assert not [x["id"] for x in votes if x["title"].endswith(" OPEN") or " OPEN " in x["title"]]
+    titles = {x["proposal"]: x["title"] for x in votes}
+    assert titles["A/C.1/80/L.43"] == "Comprehensive Nuclear-Test-Ban Treaty"
+    assert titles["A/C.1/80/L.26"] == "Ethical imperatives for a nuclear-weapon-free world"
