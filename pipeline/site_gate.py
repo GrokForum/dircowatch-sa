@@ -23,6 +23,7 @@ from urllib.parse import urlsplit
 from data_schemas import ALLOWED_HOSTS
 from dw_common import (
     CHANGES_DIR,
+    DATA_DIR,
     DIRECTOR_RE,
     PRIVACY_EMAIL,
     PRIVACY_RULES,
@@ -38,7 +39,7 @@ from dw_common import (
 )
 
 DEFAULT_SITE = ROOT / "build" / "site"
-PAGES = ("/", "/audits/", "/oversight/", "/leadership/", "/missions/", "/statements/", "/votes/", "/sources/", "/method/", "/privacy/")
+PAGES = ("/", "/audits/", "/oversight/", "/leadership/", "/missions/", "/statements/", "/votes/", "/spending/", "/sources/", "/method/", "/privacy/")
 HTML_PAGES = tuple(p.lstrip("/") + "index.html" for p in PAGES)
 NOT_FOUND_PAGE = "404.html"
 REQUIRED_FILES = HTML_PAGES + (NOT_FOUND_PAGE, "robots.txt", "sitemap.xml", "llms.txt", "manifest.json", "assets/site.css")
@@ -287,6 +288,84 @@ def check_groundwork(site: Path) -> list:
     return failures
 
 
+class SponsorParser(HTMLParser):
+    """Collect the tables within the G20 sponsors section."""
+
+    def __init__(self):
+        super().__init__()
+        self.active = False
+        self.sections = 0
+        self.tables = []
+        self.cell = None
+        self.row = None
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if tag in ("h2", "h3"):
+            self.active = tag == "h3" and a.get("id") == "g20-sponsors"
+            if self.active:
+                self.sections += 1
+        if not self.active:
+            return
+        if tag == "table":
+            self.tables.append([])
+        elif tag == "tr" and self.tables:
+            self.row = []
+            self.tables[-1].append(self.row)
+        elif tag == "td" and self.row is not None:
+            self.cell = {"text": "", "links": []}
+            self.row.append(self.cell)
+        elif tag == "a" and self.cell is not None:
+            self.cell["links"].append(a.get("href"))
+        elif tag == "br" and self.cell is not None:
+            self.cell["text"] += " "
+
+    def handle_endtag(self, tag):
+        if tag == "td":
+            self.cell = None
+
+    def handle_data(self, data):
+        if self.active and self.cell is not None:
+            self.cell["text"] += data
+
+
+def check_sponsors(text: str, data_file: Path | None = None) -> list:
+    data_file = data_file or DATA_DIR / "spending.json"
+    try:
+        s = json.loads(data_file.read_text(encoding="utf-8"))
+        rows = s["g20_sponsors"]["rows"]
+        expected = []
+        from build_site import SPONSOR_TYPE_TEXT, money, published, sponsors_section
+
+        for r in rows:
+            source = r["reference"] + (f" {r['note']}" if r["note"] else "")
+            values = [r["sponsor"], r["purpose"], r["period"],
+                      f"{money(r['amount_rand'])} {published(r)}", SPONSOR_TYPE_TEXT[r["amount_type"]], source]
+            expected.append(([normalise(v) for v in values], [r["source_url"]]))
+        want_section = sponsors_section(s)
+    except (OSError, ValueError, KeyError, TypeError) as exc:
+        return [f"spending/index.html: sponsor data unreadable ({exc.__class__.__name__})"]
+    p = SponsorParser()
+    p.feed(text)
+    failures = []
+    if p.sections != 1 or len(p.tables) != 2:
+        return ["spending/index.html: G20 sponsors section or its tables missing"]
+    actual = []
+    for row in p.tables[0]:
+        if row:
+            actual.append(([normalise(c["text"]) for c in row], [u for c in row for u in c["links"]]))
+    if actual != expected:
+        failures.append("spending/index.html: G20 sponsors table does not match the sponsor data")
+    if want_section not in text:
+        failures.append("spending/index.html: G20 sponsors section differs from the rendered data")
+    g20 = text.find('id="g20"')
+    sponsors = text.find('id="g20-sponsors"')
+    others = text.find('id="other-summits"')
+    if not (0 <= g20 < sponsors < others):
+        failures.append("spending/index.html: G20 sponsors must follow the G20 figures and precede other summits")
+    return failures
+
+
 def check_site(site: Path = DEFAULT_SITE, changes_dir: Path = CHANGES_DIR) -> list:
     site = Path(site)
     failures = check_changes(changes_dir)
@@ -329,6 +408,8 @@ def check_site(site: Path = DEFAULT_SITE, changes_dir: Path = CHANGES_DIR) -> li
                 failures.append(f"{rel}: inline event handler present")
             if rel == "privacy/index.html":
                 failures.extend(check_privacy_rules(rel, p))
+            if rel == "spending/index.html":
+                failures.extend(check_sponsors(text))
             failures.extend(check_links(site, rel, p))
             scan = text + "\n" + "\n".join(p.text_parts) + "\n" + "\n".join(p.attrs_values)
         decoded = decode_text(scan)

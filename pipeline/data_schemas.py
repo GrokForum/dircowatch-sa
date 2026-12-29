@@ -1,5 +1,6 @@
 """Schema checks for the DIRCO Watch SA data files."""
 import re
+from decimal import Decimal, InvalidOperation
 from urllib.parse import urlsplit
 
 from dw_common import LABELS
@@ -9,9 +10,10 @@ ALLOWED_HOSTS = {
     "dirco.gov.za", "www.dirco.gov.za", "treaties.dirco.gov.za", "pmg.org.za",
     "www.treasury.gov.za", "www.agsa.co.za", "treaties.un.org", "documents.un.org",
     "digitallibrary.un.org", "www.un.org", "dataverse.harvard.edu", "www.etenders.gov.za",
+    "static.pmg.org.za",
 }
 SOURCE_STATUSES = {"ok", "unavailable"}
-SOURCE_USES = {"wave1", "wave2", "reference"}
+SOURCE_USES = {"wave1", "wave2", "spending", "reference"}
 MISSION_TYPES = {"Embassy", "High Commission", "Consulate", "Honorary consulate", "Permanent mission",
                  "Representative office", "Liaison office", "Other office"}
 HEAD_STATUSES = {"listed", "vacant", "not_listed"}
@@ -438,6 +440,210 @@ def validate_unga_votes(doc):
     return c.errors
 
 
+
+YEAR_RE = re.compile(r"^20\d{2}/\d{2}$")
+SPENDING_TYPES = {"budget", "appropriated", "actual", "received", "receivable"}
+SPENDING_UNITS = {"rand", "rand million", "rand billion", "R'000"}
+ANNUAL_LINES = ("final_appropriation", "actual_expenditure", "travel_total", "travel_local", "travel_foreign",
+                "operating_leases", "consultants", "catering", "venues", "transfers_intl")
+ANNUAL_YEARS = ("2020/21", "2021/22", "2022/23", "2023/24", "2024/25", "2025/26")
+
+
+def _amount(c, row, w, allowed_types=None):
+    """Every spending row needs a source, an amount type, a year or period, a currency and an amount."""
+    for k in ("source_id", "reference"):
+        c.text(row[k], f"{w}.{k}")
+    c.url(row["source_url"], f"{w}.source_url")
+    c.one_of(row["amount_type"], f"{w}.amount_type", SPENDING_TYPES if allowed_types is None else allowed_types)
+    c.one_of(row["source_unit"], f"{w}.source_unit", SPENDING_UNITS)
+    if row["currency"] != "ZAR":
+        c.err(f"{w}.currency", "currency must be ZAR")
+    if not c.num(row["amount_rand"], f"{w}.amount_rand"):
+        return
+    if row["amount_rand"] < 0:
+        c.err(f"{w}.amount_rand", "amount must not be negative")
+    c.text(row["amount_as_published"], f"{w}.amount_as_published")
+    c.text(row["note"], f"{w}.note", nullable=True)
+    c.label(row["label"], f"{w}.label")
+
+
+SPONSOR_TYPES = {"received", "in-kind", "pledged"}
+
+
+def _sponsor_amount(c, r, w):
+    """Check the published thousands figure against the rand amount."""
+    if r["source_unit"] != "R'000":
+        c.err(f"{w}.source_unit", "annual report sponsorships must use R'000")
+    pub = r["amount_as_published"]
+    if not isinstance(pub, str) or not re.fullmatch(r"[0-9]{1,3}(,[0-9]{3})*|[0-9]+", pub):
+        c.err(f"{w}.amount_as_published", "expected a published thousands figure")
+    elif isinstance(r["amount_rand"], (int, float)) and not isinstance(r["amount_rand"], bool):
+        try:
+            if Decimal(pub.replace(",", "")) * 1000 != Decimal(str(r["amount_rand"])):
+                c.err(w, "amount does not match the published figure and unit")
+        except InvalidOperation:
+            c.err(w, "invalid amount")
+    if r["period"] != "2025/26":
+        c.err(f"{w}.period", "expected 2025/26")
+    if r["source_id"] != "pmg-dirco-ar-2025-26":
+        c.err(f"{w}.source_id", "expected the 2025/26 annual report")
+    url = r["source_url"]
+    m = re.fullmatch(r"https://static\.pmg\.org\.za/DIRCO_ANNUAL_REPORT_2025-2026\.pdf#page=(399|400|401|402)",
+                     url) if isinstance(url, str) else None
+    if not m:
+        c.err(f"{w}.source_url", "expected Annexure 1H on PDF pages 399 to 402")
+    elif r["reference"] != f"Annexure 1H, statement of gifts, donations and sponsorships received, PDF page {m.group(1)}":
+        c.err(f"{w}.reference", "reference does not match the source page")
+    elif "amount_type" in r:
+        expected = "received" if m.group(1) == "399" else "in-kind"
+        if r["amount_type"] != expected:
+            c.err(f"{w}.amount_type", f"this page of Annexure 1H records {expected} sponsorships")
+
+
+def _validate_g20_sponsors(c, doc, ident):
+    g = doc["g20_sponsors"]
+    keys = ("event", "comparison_id", "cash_total_id", "in_kind_total_id", "earlier_id", "receivable_id",
+            "intro", "notes", "other_in_kind", "rows")
+    if not c.obj(g, ".g20_sponsors", keys):
+        return
+    c.text(g["event"], ".g20_sponsors.event")
+    c.text(g["intro"], ".g20_sponsors.intro")
+    for w, n in c.items(g["notes"], ".g20_sponsors.notes"):
+        c.text(n, w)
+    summits = {r.get("id"): r for r in doc["summits"] if isinstance(r, dict) and isinstance(r.get("id"), str)} \
+        if isinstance(doc["summits"], list) else {}
+    required = {
+        "comparison_id": ("g20-sponsorships", "received"),
+        "cash_total_id": ("g20-sponsorship-cash-2025-26", "received"),
+        "in_kind_total_id": ("g20-sponsorship-kind-2025-26", "received"),
+        "earlier_id": ("g20-sponsorship-2024-25", "received"),
+        "receivable_id": ("g20-sponsorship-receivable-2025-26", "receivable"),
+    }
+    refs = {}
+    for k, (rid, typ) in required.items():
+        r = summits.get(rid)
+        if g[k] != rid or r is None or r.get("amount_type") != typ or r.get("event") != g["event"]:
+            c.err(f".g20_sponsors.{k}", f"expected summit row {rid} of type {typ} for the same event")
+        else:
+            refs[k] = r
+
+    row_keys = ("id", "sponsor", "purpose", "period", "amount_rand", "amount_as_published", "source_unit",
+                "amount_type", "currency", "source_id", "source_url", "reference", "note", "label")
+    seen = set()
+    sums = {"received": [], "in-kind": []}
+    for w, r in c.items(g["rows"], ".g20_sponsors.rows"):
+        if not c.obj(r, w, row_keys):
+            continue
+        ident(r, w)
+        for k in ("sponsor", "purpose", "period"):
+            c.text(r[k], f"{w}.{k}")
+        _amount(c, r, w, SPONSOR_TYPES)
+        _sponsor_amount(c, r, w)
+        key = tuple(str(r[k]).strip().casefold() for k in ("sponsor", "purpose", "period", "amount_type"))
+        if key in seen:
+            c.err(w, "duplicate sponsorship")
+        seen.add(key)
+        if isinstance(r["amount_type"], str) and r["amount_type"] in sums and c.num(r["amount_rand"], f"{w}.amount_rand"):
+            sums[r["amount_type"]].append(r["amount_rand"])
+
+    other_keys = ("name", "purpose", "period", "amount_rand", "amount_as_published", "source_unit",
+                  "source_id", "source_url", "reference")
+    for w, r in c.items(g["other_in_kind"], ".g20_sponsors.other_in_kind", allow_empty=True):
+        if not c.obj(r, w, other_keys):
+            continue
+        for k in ("name", "purpose", "period", "source_id", "reference"):
+            c.text(r[k], f"{w}.{k}")
+        c.url(r["source_url"], f"{w}.source_url")
+        _sponsor_amount(c, r, w)
+        if c.num(r["amount_rand"], f"{w}.amount_rand"):
+            if r["amount_rand"] < 0:
+                c.err(f"{w}.amount_rand", "amount must not be negative")
+            sums["in-kind"].append(r["amount_rand"])
+
+    for typ, k in (("received", "cash_total_id"), ("in-kind", "in_kind_total_id")):
+        total = refs.get(k, {}).get("amount_rand")
+        if isinstance(total, (int, float)) and not isinstance(total, bool):
+            if all(isinstance(v, (int, float)) for v in sums[typ]) and abs(sum(sums[typ]) - total) > 0.005:
+                c.err(".g20_sponsors", f"{typ} sponsorships do not add up to the annual report total")
+
+
+def validate_spending(doc):
+    c = Checker("spending.json")
+    if not c.head(doc, "dircowatch.spending/v1", ("nominal_note", "types_note", "annual", "summits", "travel", "g20_sponsors", "not_published")):
+        return c.errors
+    c.text(doc["nominal_note"], ".nominal_note")
+    if isinstance(doc["nominal_note"], str) and "nominal" not in doc["nominal_note"]:
+        c.err(".nominal_note", "must state that amounts are nominal")
+    c.text(doc["types_note"], ".types_note")
+    ids = set()
+
+    def ident(row, w):
+        c.text(row["id"], f"{w}.id")
+        if row["id"] in ids:
+            c.err(w, "duplicate id")
+        ids.add(row["id"])
+
+    annual_keys = ("id", "line", "item", "year", "amount_rand", "amount_as_published", "source_unit", "amount_type",
+                   "currency", "source_id", "source_url", "reference", "note", "label")
+    seen = set()
+    values = {}
+    for w, r in c.items(doc["annual"], ".annual"):
+        if not c.obj(r, w, annual_keys):
+            continue
+        ident(r, w)
+        c.one_of(r["line"], f"{w}.line", set(ANNUAL_LINES))
+        c.text(r["item"], f"{w}.item")
+        if not isinstance(r["year"], str) or not YEAR_RE.match(r["year"]):
+            c.err(f"{w}.year", "expected a financial year such as 2024/25")
+        _amount(c, r, w)
+        if (r["line"], r["year"]) in seen:
+            c.err(w, "duplicate line and year")
+        seen.add((r["line"], r["year"]))
+        values[(r["line"], r["year"])] = r["amount_rand"]
+        expected = "appropriated" if r["line"] == "final_appropriation" else "actual"
+        if r["amount_type"] != expected:
+            c.err(f"{w}.amount_type", f"{r['line']} must be {expected}")
+    for line in ANNUAL_LINES:
+        for year in ANNUAL_YEARS:
+            if (line, year) not in seen:
+                c.err(".annual", f"missing {line} for {year}")
+    for year in ANNUAL_YEARS:
+        parts = [values.get((k, year)) for k in ("travel_local", "travel_foreign", "travel_total")]
+        if all(isinstance(v, (int, float)) and not isinstance(v, bool) for v in parts):
+            if abs(parts[0] + parts[1] - parts[2]) > 0.005:
+                c.err(".annual", f"local and foreign travel do not add up to the total for {year}")
+
+    summit_keys = ("id", "event", "item", "period", "amount_rand", "amount_as_published", "source_unit", "amount_type",
+                   "currency", "scope", "source_id", "source_url", "reference", "note", "label")
+    for w, r in c.items(doc["summits"], ".summits"):
+        if not c.obj(r, w, summit_keys):
+            continue
+        ident(r, w)
+        for k in ("event", "item", "period", "scope"):
+            c.text(r[k], f"{w}.{k}")
+        _amount(c, r, w)
+
+    travel_keys = ("id", "traveller", "trip", "dates", "destination", "amount_rand", "amount_as_published", "source_unit",
+                   "amount_type", "currency", "delegation", "source_id", "source_url", "reference", "note", "label")
+    for w, r in c.items(doc["travel"], ".travel"):
+        if not c.obj(r, w, travel_keys):
+            continue
+        ident(r, w)
+        for k in ("traveller", "trip", "dates", "destination", "delegation"):
+            c.text(r[k], f"{w}.{k}")
+        _amount(c, r, w)
+        if r["amount_type"] != "actual":
+            c.err(f"{w}.amount_type", "travel rows must be actual")
+
+    _validate_g20_sponsors(c, doc, ident)
+
+    for w, r in c.items(doc["not_published"], ".not_published"):
+        if c.obj(r, w, ("item", "detail", "looked_in")):
+            for k in ("item", "detail", "looked_in"):
+                c.text(r[k], f"{w}.{k}")
+    return c.errors
+
+
 VALIDATORS = {
     "sources.json": validate_sources,
     "audits_budget.json": validate_audits,
@@ -446,6 +652,7 @@ VALIDATORS = {
     "missions.json": validate_missions,
     "statements.json": validate_statements,
     "unga_votes.json": validate_unga_votes,
+    "spending.json": validate_spending,
 }
 
 
