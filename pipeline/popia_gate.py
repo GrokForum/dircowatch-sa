@@ -94,6 +94,14 @@ def check_tree(data_dir: Path = DATA_DIR) -> list:
             for sid in ds.source_ids_used(doc):
                 if known.get(sid) != "ok":
                     failures.append(f"{name}: source_id {sid} is not a reachable registered source")
+        spending = docs.get("spending.json")
+        if spending:
+            registered = {s["id"]: s for s in register["sources"]}
+            sponsors = spending["g20_sponsors"]
+            for r in sponsors["rows"] + sponsors["other_in_kind"]:
+                s = registered.get(r["source_id"])
+                if s and r["source_url"].split("#", 1)[0] not in [s["url"], *s["extra_urls"]]:
+                    failures.append(f"spending.json: sponsor source URL does not match registered source {r['source_id']}")
     return failures
 
 

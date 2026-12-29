@@ -6,6 +6,7 @@ from pathlib import Path
 
 import data_schemas as ds
 import popia_gate
+import site_gate
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -124,3 +125,101 @@ def test_spending_page(built):
     assert "<svg" in page
     assert "Not published" in page
     assert 'content="noindex, nofollow"' in page and "DRAFT" in page
+
+
+# SHA-256 of the whole sponsor section, including names, purposes, units, types and sources.
+PINNED_SPONSORS = "8fb7d216a85965cf4c31232afae1fda88989e47328417e54943629bc7c76fbfd"
+
+
+def sponsor_digest(doc):
+    canon = json.dumps(doc["g20_sponsors"], ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+    return hashlib.sha256(canon.encode()).hexdigest()
+
+
+def test_g20_sponsors_are_pinned():
+    doc = load("spending.json")
+    sponsors = doc["g20_sponsors"]["rows"]
+    assert len(sponsors) == 40
+    cash = [r for r in sponsors if r["amount_type"] == "received"]
+    kind = [r for r in sponsors if r["amount_type"] == "in-kind"]
+    assert (len(cash), sum(r["amount_rand"] for r in cash)) == (16, 182300000)
+    assert (len(kind), sum(r["amount_rand"] for r in kind)) == (24, 85275000)
+    assert sum(r["amount_rand"] for r in doc["g20_sponsors"]["other_in_kind"]) == 1968000
+    assert (sponsors[0]["sponsor"], sponsors[0]["amount_as_published"]) == ("Peoples Republic of China", "41,400")
+    assert (sponsors[-1]["sponsor"], sponsors[-1]["amount_as_published"]) == ("United Arab Emerates", "34,302")
+    assert sponsor_digest(doc) == PINNED_SPONSORS
+    doc["g20_sponsors"]["rows"][1]["sponsor"] = "Another company"
+    assert sponsor_digest(doc) != PINNED_SPONSORS
+
+
+def test_invalid_g20_sponsors_rejected():
+    cases = [
+        ("amount_rand", 1),
+        ("source_unit", "rand"),
+        ("amount_as_published", "41,401"),
+        ("amount_type", "pledged"),
+        ("amount_type", "in-kind"),
+        ("amount_type", "actual"),
+        ("currency", "USD"),
+        ("period", "2024/25"),
+        ("sponsor", ""),
+        ("source_url", "http://static.pmg.org.za/DIRCO_ANNUAL_REPORT_2025-2026.pdf#page=399"),
+        ("source_url", "https://static.pmg.org.za/DIRCO_ANNUAL_REPORT_2025-2026.pdf#page=400"),
+        ("reference", "Annexure 1H, PDF page 400"),
+        ("id", "g20-sponsorships"),
+    ]
+    for key, value in cases:
+        doc = load("spending.json")
+        doc["g20_sponsors"]["rows"][0][key] = value
+        assert ds.validate_spending(doc), (key, value)
+    doc = load("spending.json")
+    duplicate = copy.deepcopy(doc["g20_sponsors"]["rows"][0])
+    duplicate["id"] = "g20-sponsor-copy"
+    doc["g20_sponsors"]["rows"].append(duplicate)
+    assert any("duplicate sponsorship" in e for e in ds.validate_spending(doc))
+    doc = load("spending.json")
+    doc["g20_sponsors"]["rows"].pop(0)
+    assert any("do not add up" in e for e in ds.validate_spending(doc))
+    doc = load("spending.json")
+    del doc["g20_sponsors"]
+    assert ds.validate_spending(doc)
+    doc = load("spending.json")
+    doc["g20_sponsors"]["comparison_id"] = "g20-dirco-cost"
+    assert ds.validate_spending(doc)
+
+
+def test_g20_sponsor_source_fails_data_gate(data_copy):
+    p = data_copy / "spending.json"
+    doc = load("spending.json")
+    doc["g20_sponsors"]["rows"][0]["source_id"] = "not-registered"
+    p.write_text(json.dumps(doc), encoding="utf-8")
+    assert any("rows[0].source_id" in f for f in popia_gate.check_tree(data_copy))
+
+    p.write_text(json.dumps(load("spending.json")), encoding="utf-8")
+    register_path = data_copy / "sources.json"
+    register = json.loads(register_path.read_text(encoding="utf-8"))
+    for src in register["sources"]:
+        if src["id"] == "pmg-dirco-ar-2025-26":
+            src["url"] = "https://static.pmg.org.za/another-report.pdf"
+    register_path.write_text(json.dumps(register), encoding="utf-8")
+    assert any("sponsor source URL does not match" in f for f in popia_gate.check_tree(data_copy))
+
+
+def test_g20_sponsors_page(built):
+    page = (built / "spending" / "index.html").read_text(encoding="utf-8")
+    start = page.index('id="g20-sponsors"')
+    end = page.index('id="other-summits"')
+    assert page.index('id="g20"') < start < end
+    section = page[start:end]
+    for text in ("Peoples Republic of China", "Absa", "MUZP (Pty) Ltd", "Hyndai Korea", "United Arab Emerates",
+                 "R182,300,000", "R85,275,000", "R267,575,000", "R290,556,901.41", "R22,981,901.41",
+                 "do not add up", "In-kind (received)", "Received (cash)"):
+        assert text in section, text
+    assert site_gate.check_sponsors(page) == []
+
+
+def test_changed_g20_sponsors_fail_site_gate(built):
+    page = (built / "spending" / "index.html").read_text(encoding="utf-8")
+    assert site_gate.check_sponsors(page.replace("<td>Absa</td>", "<td>Other Bank</td>"))
+    assert site_gate.check_sponsors(page.replace("R22,981,901.41", "R0"))
+    assert site_gate.check_sponsors(page.replace('id="g20-sponsors"', 'id="removed"'))

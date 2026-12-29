@@ -163,6 +163,61 @@ def source_cell(row: dict) -> str:
     return cell
 
 
+SPONSOR_TYPE_TEXT = {"received": "Received (cash)", "in-kind": "In-kind (received)", "pledged": "Pledged"}
+
+
+def sponsors_section(s: dict) -> str:
+    from decimal import Decimal
+
+    g = s["g20_sponsors"]
+    by = {r["id"]: r for r in s["summits"]}
+
+    def dec(v):
+        return Decimal(str(v))
+
+    rows = []
+    for r in g["rows"]:
+        rows.append((e(r["sponsor"]), e(r["purpose"]), e(r["period"]),
+                     f'<span class="num">{money(r["amount_rand"])}</span><br><span class="num">{e(published(r))}</span>',
+                     f'<span class="label">{e(SPONSOR_TYPE_TEXT[r["amount_type"]])}</span>', source_cell(r)))
+    cash = sum((dec(r["amount_rand"]) for r in g["rows"] if r["amount_type"] == "received"), Decimal(0))
+    kind = sum((dec(r["amount_rand"]) for r in g["rows"] if r["amount_type"] == "in-kind"), Decimal(0))
+    combined = cash + kind
+    reported = by[g["comparison_id"]]
+    difference = dec(reported["amount_rand"]) - combined
+    earlier = by[g["earlier_id"]]
+    receivable = by[g["receivable_id"]]
+    other = sum((dec(r["amount_rand"]) for r in g["other_in_kind"]), Decimal(0))
+
+    def m(v):
+        n = int(v) if v == v.to_integral_value() else float(v)
+        return money(n)
+
+    comparison = [
+        ("Named sponsors, cash received in 2025/26", cash),
+        ("Named sponsors, in-kind received in 2025/26", kind),
+        ("Named sponsors, cash and in-kind combined (calculated)", combined),
+    ]
+    comp_rows = [(e(name), f'<span class="num">{e(m(v))}</span>', "Sum of the sponsors table") for name, v in comparison]
+    comp_rows.append((e(reported["item"]), f'<span class="num">{e(money(reported["amount_rand"]))}</span>',
+                      link(reported["source_url"], reported["reference"])))
+    diff_text = ("Reported sponsorships higher by" if difference > 0 else
+                 "Named sponsors higher by" if difference < 0 else "No difference")
+    comp_rows.append((e(diff_text), f'<span class="num">{e(m(abs(difference)))}</span>',
+                      "Difference between the two figures above (calculated)"))
+    notes = "".join(f"<li>{e(n)}</li>" for n in g["notes"])
+    excluded = "; ".join(
+        f'{e(r["name"])}: {e(money(r["amount_rand"]))} ({link(r["source_url"], "PDF page " + r["source_url"].rsplit("#page=", 1)[-1])})'
+        for r in g["other_in_kind"])
+    return f"""<h3 id="g20-sponsors">G20 sponsors named by DIRCO</h3>
+<p>{e(g["intro"])}</p>
+{table(("Sponsor", "Purpose (as published)", "Period", "Amount (as published)", "Type", "Source"), rows)}
+<h4 id="g20-sponsors-comparison">Named sponsors compared with the reported total</h4>
+{table(("Figure", "Amount", "Basis"), comp_rows)}
+<ul>{notes}</ul>
+<p>Excluded 2025/26 entries described as "Various": {excluded}; total {e(m(other))}. Earlier unnamed G20 sponsorship: {e(money(earlier["amount_rand"]))} ({link(earlier["source_url"], earlier["reference"])}). G20 sponsorship receivable: {e(money(receivable["amount_rand"]))} ({link(receivable["source_url"], receivable["reference"])}).</p>"""
+
+
 def spending_page(s: dict) -> str:
     years = ds.ANNUAL_YEARS
     by = {(r["line"], r["year"]): r for r in s["annual"]}
@@ -200,7 +255,11 @@ def spending_page(s: dict) -> str:
 <p>Operating leases: the notes to the 2020/21, 2021/22 and 2022/23 financial statements say operating leases are rental payments made in missions abroad for office space and accommodation for officials transferred abroad, paid in foreign currency.</p>
 <h2 id="summits">Summits hosted</h2>
 <p>Budgeted, appropriated, reported actual and sponsorship figures are listed separately and are not added together. They cover different scopes: the Leaders&#x27; Summit only, DIRCO&#x27;s part of the presidency, or all national departments.</p>
-{table(("Event", "Figure", "Period", "Scope", "Amount (as published)", "Type", "Source"), summit_rows)}
+<h3 id="g20">{e(s["g20_sponsors"]["event"])}</h3>
+{table(("Event", "Figure", "Period", "Scope", "Amount (as published)", "Type", "Source"), [row for row, r in zip(summit_rows, s["summits"]) if r["event"] == s["g20_sponsors"]["event"]])}
+{sponsors_section(s)}
+<h3 id="other-summits">Other summits hosted</h3>
+{table(("Event", "Figure", "Period", "Scope", "Amount (as published)", "Type", "Source"), [row for row, r in zip(summit_rows, s["summits"]) if r["event"] != s["g20_sponsors"]["event"]])}
 <h2 id="travel">Travel to summits and missions abroad</h2>
 <p>Trip costs as reported in parliamentary replies. A trip that combined a summit with other engagements is shown as one cost, as the reply gives it. Delegation descriptions count the people listed in the reply and do not name support staff.</p>
 {table(("Dates", "Trip", "Destination", "Traveller", "Delegation", "Amount (as published)", "Type", "Source"), travel_rows)}
@@ -434,7 +493,7 @@ def method_page(d: dict) -> str:
 <li>Parliamentary questions: all listed from {e(o['questions']['period_start'])} to {e(o['questions']['period_end'])}.</li>
 <li>Leadership and missions: every entry on the department's leadership page and missions list on the date checked.</li>
 <li>Statements: every post in the DIRCO Media Statement category archive dated in 2026, including joint communiqués in that archive. Media invites, media advisories and media alerts are not included.</li>
-<li>Spending: for each financial year from 2020/21 to 2025/26, the final appropriation, actual expenditure, travel and subsistence (total, local and foreign), operating leases, consultants, catering, venues and facilities, and transfers to foreign governments and international organisations, from the annual reports. Summit and travel figures are those published in the National Treasury Vote 6 estimates and adjusted estimates and in parliamentary replies to the Minister on PMG that give a cost. Budgeted, appropriated and reported actual figures are kept apart and never added together.</li>
+<li>Spending: for each financial year from 2020/21 to 2025/26, the final appropriation, actual expenditure, travel and subsistence (total, local and foreign), operating leases, consultants, catering, venues and facilities, and transfers to foreign governments and international organisations, from the annual reports. Summit and travel figures are those published in the National Treasury Vote 6 estimates and adjusted estimates and in parliamentary replies to the Minister on PMG that give a cost. Budgeted, appropriated and reported actual figures are kept apart and never added together. Named G20 sponsors and their cash and in-kind contributions are taken from Annexure 1H of DIRCO&#x27;s Annual Report 2025/26.</li>
 <li>UN votes: every recorded vote in the official UN documents named on the <a href="/votes/">UN votes</a> page. Votes whose country lists could not be read are left out, not estimated.</li>
 </ul>
 <p>Audit and governance findings are the audit opinion, material irregularity and compliance matters stated in the Annual Report. The diplomatic and service activity list is a set of examples from the same report and is not exhaustive.</p>

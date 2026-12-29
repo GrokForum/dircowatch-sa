@@ -39,3 +39,13 @@ Close the draft pull requests, or revert the merge commits. Git history is the r
 
 - Wide tables on phones still scroll sideways, as noted in RFC-003.
 - `cadence_days` stays `null`; no refresh routine is scheduled.
+
+## Addition: named G20 sponsors (29 Dec 2026)
+
+- **Request:** owner request of 29 Dec 2026 to include the G20 sponsors.
+- **Pre-change commit:** `b65fc9286ce224b80197dea87d3c9db61482fbe8` (previous head of `rfc/005-spending`).
+- **Data.** `data/spending.json` gains `g20_sponsors`: 40 entries for 2025/26 from Annexure 1H of DIRCO's Annual Report 2025/26 (PDF pages 399, 400 and 402), 16 received in cash and 24 in kind. The five 2025/26 in-kind entries described only as "Various" (PDF pages 400 and 401) are recorded separately so the in-kind total can be checked. No new sources are needed.
+- **Validation.** `pipeline/data_schemas.py` checks sponsor types, units, amounts, sources, duplicates and reconciliation to the annual report totals. `pipeline/popia_gate.py` checks that sponsor links match the registered source. `pipeline/site_gate.py` checks the rendered sponsor section against the data.
+- **Page.** `pipeline/build_site.py` splits the summits table into G20 and other summits and places the sponsors table and a comparison with the NW97 total under G20. The method page names the source of the sponsor list. The comparison shows calculated sums of cash and in-kind receipts only to show the difference from NW97; receivables are excluded.
+- **Tests.** `tests/test_spending.py` pins the sponsor section and tests invalid data and altered rendered pages.
+- **Rollback.** Revert the commit that adds the sponsors. Licences, DRAFT status and `noindex, nofollow` stay unchanged.
