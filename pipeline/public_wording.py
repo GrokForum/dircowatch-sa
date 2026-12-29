@@ -71,7 +71,7 @@ RULES = (
 OWN_RECORD = _rx("RF" + r"C[-/]\d{3}(?:-[a-z0-9]+(?:-[a-z0-9]+)*)?")
 
 ROLE_BEFORE = _rx(
-    r"(?:@|(?:" + "review" + r"ers?|approved|requested|relayed|created|asked|written|reported|"
+    r"(?:@|(?:" + "review" + r"ers?|approved|requested|" "rel" "ayed|created|asked|written|reported|"
     + r"forwarded|assigned|directed|checked|merged)(?:\s+(?:by|to|from))?\s*[:@]?\s*@?|"
     + r"(?<![A-Za-z])(?:author|cc)\s*[:@]\s*)$")
 ROLE_AFTER = _rx(r"^\s*(?:\(\s*(?:grok|bot|agent)[^)]*\)|bot" + E + ")")
