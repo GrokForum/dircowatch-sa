@@ -38,7 +38,7 @@ from dw_common import (
 )
 
 DEFAULT_SITE = ROOT / "build" / "site"
-PAGES = ("/", "/audits/", "/oversight/", "/leadership/", "/missions/", "/statements/", "/votes/", "/sources/", "/method/", "/privacy/")
+PAGES = ("/", "/audits/", "/oversight/", "/leadership/", "/missions/", "/statements/", "/votes/", "/spending/", "/sources/", "/method/", "/privacy/")
 HTML_PAGES = tuple(p.lstrip("/") + "index.html" for p in PAGES)
 NOT_FOUND_PAGE = "404.html"
 REQUIRED_FILES = HTML_PAGES + (NOT_FOUND_PAGE, "robots.txt", "sitemap.xml", "llms.txt", "manifest.json", "assets/site.css")

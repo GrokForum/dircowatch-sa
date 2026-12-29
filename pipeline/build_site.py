@@ -26,6 +26,7 @@ PAGES = (
     ("/missions/", "Missions abroad"),
     ("/statements/", "Statements"),
     ("/votes/", "UN votes"),
+    ("/spending/", "Spending"),
     ("/sources/", "Sources"),
     ("/method/", "Method"),
     ("/privacy/", "Privacy"),
@@ -38,6 +39,7 @@ DATASETS = (
     ("missions", "Missions abroad"),
     ("statements", "Media statements timeline"),
     ("unga_votes", "UN General Assembly votes"),
+    ("spending", "Spending on travel, summits and other expenditure"),
 )
 DESCRIPTION = ("A fact-first, zero-bias public record of South Africa's Department of International Relations "
                "and Cooperation (DIRCO) as an institution.")
@@ -45,7 +47,7 @@ ROBOTS_TXT = "User-agent: *\nDisallow: /\n"
 CSP = "default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'"
 SECTION_TEXT = {"country": "Countries and territories", "international_organisation": "International organisations", "other": "Other"}
 HEAD_TEXT = {"vacant": "Vacant", "not_listed": "Not listed"}
-USE_TEXT = {"wave1": "Used in this build", "wave2": "Wave 2", "reference": "Reference"}
+USE_TEXT = {"wave1": "Used in this build", "wave2": "Wave 2", "spending": "Spending", "reference": "Reference"}
 
 CSS = """body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.5;margin:0;color:#1b1b1b;background:#fff}
 .skip{position:absolute;left:-9999px}
@@ -134,6 +136,108 @@ def page(path: str, title: str, body: str) -> str:
 """
 
 
+TYPE_TEXT = {"budget": "Budget", "appropriated": "Appropriated", "actual": "Actual", "received": "Received", "receivable": "Receivable"}
+
+
+def money(value) -> str:
+    if float(value).is_integer():
+        return f"R{value:,.0f}"
+    return f"R{value:,.2f}"
+
+
+def published(row: dict) -> str:
+    text = row["amount_as_published"]
+    if row["source_unit"] == "R'000":
+        return f"{text} (R'000)"
+    return text
+
+
+def amount_type(value: str) -> str:
+    return f'<span class="label">{e(TYPE_TEXT[value])}</span>'
+
+
+def source_cell(row: dict) -> str:
+    cell = link(row["source_url"], row["reference"])
+    if row["note"]:
+        cell += f"<br>{e(row['note'])}"
+    return cell
+
+
+def spending_page(s: dict) -> str:
+    years = ds.ANNUAL_YEARS
+    by = {(r["line"], r["year"]): r for r in s["annual"]}
+
+    def annual_table(lines) -> str:
+        rows = []
+        for line in lines:
+            cells = [e(by[(line, years[0])]["item"])]
+            for y in years:
+                r = by[(line, y)]
+                cells.append(f'<span class="num">{money(r["amount_rand"])}</span><br>{link(r["source_url"], r["reference"].split(", ")[-1] if "printed" not in r["reference"] else "PDF page " + r["source_url"].rsplit("#page=", 1)[-1])}')
+            rows.append(tuple(cells))
+        return table(("Line", *years), rows)
+
+    chart = travel_chart(by, years)
+    summit_rows = [(e(r["event"]), e(r["item"]), e(r["period"]), e(r["scope"]),
+                    f'<span class="num">{money(r["amount_rand"])}</span><br><span class="num">{e(published(r))}</span>',
+                    amount_type(r["amount_type"]), source_cell(r)) for r in s["summits"]]
+    travel_rows = [(e(r["dates"]), e(r["trip"]), e(r["destination"]), e(r["traveller"]), e(r["delegation"]),
+                    f'<span class="num">{money(r["amount_rand"])}</span><br><span class="num">{e(r["amount_as_published"])}</span>',
+                    amount_type(r["amount_type"]), source_cell(r)) for r in s["travel"]]
+    missing = [(e(r["item"]), e(r["detail"]), e(r["looked_in"])) for r in s["not_published"]]
+    return f"""<h1>Spending: travel, summits and other expenditure</h1>
+<p>{e(s["nominal_note"])}</p>
+<p>{e(s["types_note"])}</p>
+<p>Amounts are shown in rand, converted from the source unit where needed. The amount as published is shown under the rand amount. Annual Report figures are published in thousands of rand.</p>
+<h2 id="annual">DIRCO spending by financial year</h2>
+<p>Final appropriation and actual expenditure are the totals in each year&#x27;s appropriation statement. Travel and subsistence, operating leases, consultants, catering, and venues and facilities are actual expenditure from the goods and services note. Transfers to foreign governments and international organisations are actual expenditure from the appropriation statement by economic classification. The 2025/26 figures come from the copy of the Annual Report published by PMG, which includes the financial statements.</p>
+{annual_table(("final_appropriation", "actual_expenditure"))}
+<h3 id="travel-subsistence">Travel and subsistence</h3>
+{annual_table(("travel_total", "travel_local", "travel_foreign"))}
+{chart}
+<h3 id="other-lines">Other expenditure lines</h3>
+{annual_table(("operating_leases", "consultants", "catering", "venues", "transfers_intl"))}
+<p>Operating leases: the notes to the 2020/21, 2021/22 and 2022/23 financial statements say operating leases are rental payments made in missions abroad for office space and accommodation for officials transferred abroad, paid in foreign currency.</p>
+<h2 id="summits">Summits hosted</h2>
+<p>Budgeted, appropriated, reported actual and sponsorship figures are listed separately and are not added together. They cover different scopes: the Leaders&#x27; Summit only, DIRCO&#x27;s part of the presidency, or all national departments.</p>
+{table(("Event", "Figure", "Period", "Scope", "Amount (as published)", "Type", "Source"), summit_rows)}
+<h2 id="travel">Travel to summits and missions abroad</h2>
+<p>Trip costs as reported in parliamentary replies. A trip that combined a summit with other engagements is shown as one cost, as the reply gives it. Delegation descriptions count the people listed in the reply and do not name support staff.</p>
+{table(("Dates", "Trip", "Destination", "Traveller", "Delegation", "Amount (as published)", "Type", "Source"), travel_rows)}
+<h2 id="not-published">Not published</h2>
+{table(("Item", "What was found", "Where we looked"), missing)}
+<p>Data checked on {e(s["as_of"])}.</p>"""
+
+
+def travel_chart(by: dict, years) -> str:
+    series = (("travel_local", "Local", "#4c78a8"), ("travel_foreign", "Foreign", "#f58518"))
+    top = max(by[("travel_total", y)]["amount_rand"] for y in years)
+    width, height, left, bottom, top_pad = 640, 260, 70, 40, 20
+    plot_h = height - bottom - top_pad
+    group = (width - left - 20) / len(years)
+    parts = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" role="img" '
+             f'aria-labelledby="travel-chart-title" width="100%">',
+             '<title id="travel-chart-title">Travel and subsistence, local and foreign, by financial year, nominal rand</title>']
+    for frac in (0, 0.5, 1):
+        y = top_pad + plot_h * (1 - frac)
+        parts.append(f'<line x1="{left}" y1="{y:.1f}" x2="{width - 20}" y2="{y:.1f}" stroke="#ccc"/>')
+        parts.append(f'<text x="{left - 6}" y="{y + 4:.1f}" font-size="11" text-anchor="end">{top * frac / 1_000_000:,.0f}</text>')
+    parts.append(f'<text x="8" y="12" font-size="11">R million</text>')
+    for i, yr in enumerate(years):
+        for j, (line, name, colour) in enumerate(series):
+            v = by[(line, yr)]["amount_rand"]
+            h = plot_h * v / top
+            x = left + i * group + group * (0.15 + 0.35 * j)
+            parts.append(f'<rect x="{x:.1f}" y="{top_pad + plot_h - h:.1f}" width="{group * 0.32:.1f}" height="{h:.1f}" fill="{colour}"><title>{e(yr)} {name}: {money(v)}</title></rect>')
+        parts.append(f'<text x="{left + i * group + group / 2:.1f}" y="{height - bottom + 18}" font-size="12" text-anchor="middle">{e(yr)}</text>')
+    for j, (line, name, colour) in enumerate(series):
+        parts.append(f'<rect x="{left + j * 90}" y="{height - 14}" width="12" height="10" fill="{colour}"/>')
+        parts.append(f'<text x="{left + j * 90 + 16}" y="{height - 5}" font-size="12">{name}</text>')
+    parts.append("</svg>")
+    return ('<figure>' + "".join(parts) + '<figcaption>Travel and subsistence, local and foreign, by financial year. '
+            'Nominal rand, not adjusted for inflation. The figures are in the table above.</figcaption></figure>')
+
+
 def home_page(d: dict) -> str:
     a, o, m = d["audits_budget"], d["oversight"], d["missions"]
     perf = a["performance"]
@@ -159,6 +263,7 @@ def home_page(d: dict) -> str:
 <li><a href="/missions/">Missions abroad</a>: {len(missions)} listings across {len(m['entries'])} entries; {vacant} head posts marked vacant.</li>
 <li><a href="/statements/">Statements</a>: {len(d['statements']['items'])} DIRCO media statements and joint communiqués from {e(d['statements']['period_start'])} to {e(d['statements']['period_end'])}.</li>
 <li><a href="/votes/">UN votes</a>: {len(d['unga_votes']['votes'])} recorded General Assembly votes with South Africa's position.</li>
+<li><a href="/spending/">Spending</a>: DIRCO spending by year from 2020/21 to 2025/26, including travel and subsistence, the cost of summits hosted, and reported costs of travel to summits.</li>
 <li><a href="/sources/">Sources</a>: {len(d['sources']['sources'])} registered, {unavailable} unavailable.</li>
 </ul>"""
 
@@ -329,6 +434,7 @@ def method_page(d: dict) -> str:
 <li>Parliamentary questions: all listed from {e(o['questions']['period_start'])} to {e(o['questions']['period_end'])}.</li>
 <li>Leadership and missions: every entry on the department's leadership page and missions list on the date checked.</li>
 <li>Statements: every post in the DIRCO Media Statement category archive dated in 2026, including joint communiqués in that archive. Media invites, media advisories and media alerts are not included.</li>
+<li>Spending: for each financial year from 2020/21 to 2025/26, the final appropriation, actual expenditure, travel and subsistence (total, local and foreign), operating leases, consultants, catering, venues and facilities, and transfers to foreign governments and international organisations, from the annual reports. Summit and travel figures are those published in the National Treasury Vote 6 estimates and adjusted estimates and in parliamentary replies to the Minister on PMG that give a cost. Budgeted, appropriated and reported actual figures are kept apart and never added together.</li>
 <li>UN votes: every recorded vote in the official UN documents named on the <a href="/votes/">UN votes</a> page. Votes whose country lists could not be read are left out, not estimated.</li>
 </ul>
 <p>Audit and governance findings are the audit opinion, material irregularity and compliance matters stated in the Annual Report. The diplomatic and service activity list is a set of examples from the same report and is not exhaustive.</p>
@@ -415,6 +521,7 @@ def build(out: Path = DEFAULT_OUT, data_dir: Path = DATA_DIR) -> Path:
         "/missions/": missions_page(d["missions"]),
         "/statements/": statements_page(d["statements"]),
         "/votes/": votes_page(d["unga_votes"]),
+        "/spending/": spending_page(d["spending"]),
         "/sources/": sources_page(d["sources"]),
         "/method/": method_page(d),
         "/privacy/": privacy_page(),
