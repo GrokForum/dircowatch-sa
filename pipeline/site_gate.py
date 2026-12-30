@@ -211,6 +211,23 @@ def check_html(rel: str, text: str) -> tuple:
     return failures, p
 
 
+
+def check_shared_privacy(site: Path) -> list:
+    import hashlib
+    shared_path = ROOT / "shared" / "watch-privacy-shared-section.html"
+    if not shared_path.is_file():
+        return ["shared/watch-privacy-shared-section.html: missing"]
+    raw = shared_path.read_bytes()
+    if hashlib.sha256(raw).hexdigest() != "53ed3da8555d18ea0f6153fb1f8546fcf74399561517f2995045c2c502a0896b":
+        return ["shared/watch-privacy-shared-section.html: sha256 mismatch"]
+    text = (site / "privacy" / "index.html").read_text(encoding="utf-8")
+    shared_text = raw.decode("utf-8")
+    if text.count(shared_text) != 1 or '<section id="about-this-site">' not in text:
+        return ["privacy/index.html: shared privacy section missing or duplicated"]
+    if text.index(shared_text) > text.index('<section id="about-this-site">'):
+        return ["privacy/index.html: shared privacy section must precede about-this-site"]
+    return []
+
 def check_privacy_rules(rel: str, p: PageParser) -> list:
     want = [normalise(r) for r in PRIVACY_RULES]
     for ol in p.ordered_lists:
@@ -259,7 +276,7 @@ def check_links(site: Path, rel: str, p: PageParser) -> list:
                 failures.append(f"{rel}: broken internal link {h}")
             continue
         parts = urlsplit(h)
-        if parts.scheme != "https" or parts.hostname not in EXTERNAL_HOSTS:
+        if parts.scheme != "https" or parts.hostname not in (set(EXTERNAL_HOSTS) | {"inforegulator.org.za", "www.goatcounter.com"}):
             failures.append(f"{rel}: link to an unexpected address")
     return failures
 
@@ -374,6 +391,30 @@ def check_sponsors(text: str, data_file: Path | None = None) -> list:
     return failures
 
 
+def check_visitor_counter(rel: str, text: str) -> list:
+    if rel == "index.html":
+        canon = "/"
+    elif rel == "404.html":
+        canon = "/404/"
+    elif rel.endswith("/index.html"):
+        canon = "/" + rel[: -len("index.html")]
+    else:
+        canon = "/" + rel
+    expected = f'<img src="https://grokforum.goatcounter.com/count?p=/dircowatch{canon}" alt="" width="1" height="1">'
+    visible = re.sub(r"<!--.*?-->", "", text, flags=re.S)
+    if expected not in visible:
+        return [f"{rel}: must have exactly one GoatCounter count pixel for {canon}"]
+    images = [m.group(0) for m in re.finditer(r"<img\b[^>]*>", text, re.I)]
+    if text.count(expected) != 1 or images != [expected] or text.count("/count?p=") != 1:
+        return [f"{rel}: must have exactly one GoatCounter count pixel for {canon}"]
+    failures = []
+    if "count.js" in text or "gc.zgo.at" in text:
+        failures.append(f"{rel}: has a GoatCounter script")
+    if "goatcounter.com/counter" in text:
+        failures.append(f"{rel}: must not have a GoatCounter SVG badge")
+    return failures
+
+
 def check_site(site: Path = DEFAULT_SITE, changes_dir: Path = CHANGES_DIR) -> list:
     site = Path(site)
     failures = check_changes(changes_dir)
@@ -410,12 +451,14 @@ def check_site(site: Path = DEFAULT_SITE, changes_dir: Path = CHANGES_DIR) -> li
         if suffix == ".html":
             page_failures, p = check_html(rel, text)
             failures.extend(page_failures)
+            failures.extend(check_visitor_counter(rel, text))
             if not text.lower().startswith("<!doctype html>") or p.stack or p.mismatched or not p.seen_body:
                 failures.append(f"{rel}: HTML is not well formed")
             if HANDLER_RE.search(text):
                 failures.append(f"{rel}: inline event handler present")
             if rel == "privacy/index.html":
                 failures.extend(check_privacy_rules(rel, p))
+                failures.extend(check_shared_privacy(site))
             if rel == "spending/index.html":
                 failures.extend(check_sponsors(text))
             failures.extend(check_links(site, rel, p))
